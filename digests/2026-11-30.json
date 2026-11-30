@@ -1,0 +1,528 @@
+[
+  {
+    "id": "2611.37309",
+    "title": "MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces",
+    "abstract": "Large language models reason step by step in mathematics and code, but in clinical differential diagnosis (DDx) they still map notes straight to answers. One reason is that the supervision needed to teach clinical reasoning is largely missing, because clinical notes record conclusions rather than the reasoning traces behind them. We present a four-stage generator-verifier pipeline that builds this supervision. It generates diagnostic reasoning traces over real hospital admissions and checks the structured answer of every intermediate step against an external clinical reference (WikiDoc) and the recorded patient outcome (MIMIC-IV). The result is MERLIN-DDx, a dataset of 124,510 stage records over 10,400 admissions whose discharge diagnosis WikiDoc covers, of which 117,580 carry a verifier score; clinicians confirm the reference diagnosis in 77% of reviewed cases (inter-rater kappa = 0.91). We evaluate two admission-time tasks, differential diagnosis and ICD coding, predicting discharge codes from what was known on arrival. This is harder than coding finished discharge summaries, and closer to real decision support. Fine-tuning Qwen3 models (0.6B-32B) on MERLIN-DDx improves long-tail ICD performance (macro-F1) over the untuned base at every scale. Case-matched label-only controls, trained on the same cases and gold codes without traces, isolate what the traces add: 1.7 to 6.9 macro-F1 points at every scale, though not consistently on micro-F1. A data ablation at 8B shows macro-F1 rising with verifier-filter strictness, although stricter filtering retains fewer traces. An error analysis shows the gain reaches every frequency stratum and is especially large on low-frequency codes, which are improved but not solved. We release the dataset, pipeline, and prompts.",
+    "authors": [
+      "Jan Frick",
+      "Dennis Fast",
+      "Conor Fallon",
+      "Konstantin Schlüter",
+      "Roseli Neuschäfer",
+      "Jonas Antonio Cittadino"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37309",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 13,
+    "tldr_zh": "针对临床诊断推理监督缺失，提出参考过滤生成轨迹的数据集构建方法，取得长尾ICD编码性能提升。"
+  },
+  {
+    "id": "2611.37906",
+    "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+    "abstract": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models. It is a multi-agent system with chronological clinical memory that coordinates ICU-specific tools and draws on clinical guidelines to support proactive monitoring and free-text interaction with clinicians. In time-gated replay evaluation with 317.5 patient-days (7,742 hourly decision points) from MIMIC-IV, eICU-CRD and NWICU, ICUGuardian achieved the highest F1 for intervention anticipation and deterioration detection among rule-based, machine-learning and five single-agent LLM baselines. Compared with the GPT-5.5 single-agent baseline with basic memory support, Qwen3.5-based ICUGuardian increased intervention recall from 54.1% to 78.7% with 43.9% fewer alerts and reduced question-answering hard failures from 16.9% to 7.6%, alongside consistent improvements over the same-backbone Qwen3.5 baseline. In source-blinded manual review, ICU physicians judged 82.6% of alert times appropriate, typically hours before treatment, and in interactive use rated 93.7% of answers usable and 97.6% free of safety concerns. These results support language-model agents with persistent memory as clinician-supervised assistants for ICU monitoring.",
+    "authors": [
+      "Qian Yang",
+      "Pengcheng Qiu",
+      "Qiaoyu Zheng",
+      "Kai Wang",
+      "Shanhua Tang",
+      "Yue Qiu"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37906",
+    "tags": [
+      "🤖 Agent",
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 9,
+    "tldr_zh": "针对ICU报警冗余且缺上下文，提出LLM纵向多智能体助手，取得更高干预召回、更少报警与医师可用评价。"
+  },
+  {
+    "id": "2611.37871",
+    "title": "Evaluating the Diagnostic Contribution of Learned Myocardial Motion Beyond Volumetric Indices in Cine MRI",
+    "abstract": "Recent deep learning models for cardiac diagnosis from cine MRI encode myocardial motion and measure its benefit by classification accuracy on the ACDC benchmark. However, ACDC defines its diagnostic classes by thresholds on ejection fraction (EF), ventricular volume, and wall thickness, and among the disease classes, only infarction also requires abnormal myocardial contraction. Therefore, a motion representation can improve ACDC accuracy only by adding label information that these indices do not capture. We test this with DyMRL (which combines diffeomorphic registration, a learned motion encoder, a selective state-space model with optional cardiac-phase conditioning, and eight clinical indices) against a clinical-only model on the same folds and seeds, with last-epoch evaluation and paired tests. Clinical indices alone reach 92.5% four-class accuracy. Across two motion encoders and two phase-conditioning mechanisms, no configuration with learned motion exceeds this (joint fusion 82.5-85.0%, late fusion 87.9-91.7%, motion alone 50.0-61.2%). For infarction versus dilated cardiomyopathy, pre-specified regional strain features add +2.5 points [0.0, +7.5], which is not statistically significant (p=1.00), and correlate with EF (Spearman |rho| up to 0.78). Selecting the epoch by held-out-fold accuracy picks an epoch before the registration network is trained in 11-13 of 15 folds (3-class, with clinical indices), so high accuracy need not come from learned motion. Therefore, accuracy on volumetrically defined labels cannot separate the contribution of motion from that of the indices.",
+    "authors": [
+      "Chou Mo",
+      "Shiyi Wang",
+      "Ruochen Sun",
+      "Fangxu Xing"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37871",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 10,
+    "tldr_zh": "针对ACDC体积标签难分离运动贡献，提出DyMRL对照临床指数，取得学习运动未提升准确率的结果。"
+  },
+  {
+    "id": "2611.37274",
+    "title": "Intern-Med: Step-Level Credit Assignment for Medical Reasoning",
+    "abstract": "Clinical reasoning is inherently structured: physicians gather evidence, form hypotheses, compare alternatives, and commit to decisions under uncertainty. Yet most approaches to medical specialization of large language models treat reasoning as flat text, supervising and optimizing it only at the trajectory level. We present Intern-Med, a medicine-specialized language model initialized from Intern-S2-Preview and developed through a progressive pipeline that brings structure to both supervision and optimization. Rather than modifying the underlying architecture, we construct knowledge-complete, step-delimited training data at scale, and optimize medical reasoning with MedState-GPO, a reinforcement learning algorithm that tracks the reasoning state of sampled responses against prompt-specific clinical checkpoints and assigns step-level credit according to each step's contribution to reasoning progress. On MedBench, a comprehensive benchmark for medical capability, Intern-Med attains a score of 62.4, a 10.6% relative improvement over its base model (56.4); as of November 2026, this score would place fourth on the official MedBench open-source leaderboard for large language models. On six additional medical benchmarks, it reaches an average accuracy of 84.1%, comparable to or exceeding the external models across the board. On general-purpose and math benchmarks, Intern-Med remains comparable to its base model, with a remaining gap to external models on MATH. These results indicate that explicitly structured supervision and optimization can deliver strong medical specialization without compromising general competence. This technical report details the full development process of Intern-Med. By sharing our practical insights, we aim to establish a data-centric and structure-aware development methodology that advances healthcare AI.",
+    "authors": [
+      "Shuyun Yang",
+      "Rongzhao Zhang",
+      "Tao Yang",
+      "Yiran Wang",
+      "Xiangyu Li",
+      "Lantian Zhang"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37274",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 10,
+    "tldr_zh": "针对医学推理监督缺乏步骤结构，提出步骤级信用分配强化学习，取得MedBench62.4分、提升10.6%。"
+  },
+  {
+    "id": "2611.37692",
+    "title": "Neuro-Duo-MIL: A Dual-Branch DINOv3 Framework for Leakage-Aware Alzheimer's Disease Classification Using 2D MRI and Clinical Data",
+    "abstract": "Alzheimer's Disease (AD) is one of the most challenging neurodegenerative disorders to diagnose early. Most automated methods rely on a single modality, or on full 3D MRI volumes whose computational cost limits large-scale deployment. We present a subject-level multimodal framework combining axial and coronal 2D MRI slices with clinical and cognitive data. Two separate DINOv3 branches extract features from both views, while multi-instance learning and attention mechanisms identify informative slices and fuse imaging with clinical features. Evaluated on 842 baseline ADNI1 participants under a subject-level split that prevents data leakage, the model achieved 94.49% test accuracy and a macro F1-score of approximately 0.94 for three-class CN-MCI-AD classification, showing that complementary 2D views combined with clinical information give strong subject-level performance without full 3D volumes.",
+    "authors": [
+      "Rafiul Arefeen Islam",
+      "Rihila Sumayya",
+      "Adib Ahmed",
+      "Md. Hasanul Kabir",
+      "Rafsanjany Kushol"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37692",
+    "tags": [
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🖼️ 多模态医疗",
+    "medical_score": 9,
+    "tldr_zh": "针对阿尔茨海默病早期诊断依赖单模态或三维影像，提出双分支视觉模型融合二维切片与临床数据，取得94.49%三分类准确率。"
+  },
+  {
+    "id": "2611.37125",
+    "title": "EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis",
+    "abstract": "Clinicians increasingly ask language models what the evidence says about a treatment, and agents that search the literature are now practical. Whether their answers match the best available synthesis, and state its certainty correctly, is rarely measured. EvidenceAgentBench is a benchmark of 65 clinical PICO questions from 50 Cochrane systematic reviews published between July and October 2026, newer than the published training cut-offs of major commercial models. An agent searches PubMed and Europe PMC and submits a structured answer, which an LLM judge grades criterion by criterion against an item-specific rubric: direction, estimate, GRADE certainty and its wording, harms, and penalties such as unretrieved citations and overclaiming. All inference and grading run locally. For four open-weight agents (780 Open and 160 Clean-room rollouts), mean Open scores, where the review can be found, were 0.839 to 0.895; no pair of agents could be ranked, and certainty-matched wording was the most frequent loss (19% to 33% of rollouts), worded too strongly in 78% of those answers. Answers that read the review failed in 2.3% of cases, against 29.8% of those that never retrieved it. With the review hidden and the tools stopped at its search date, scores fell to 0.320 to 0.570, and a run with twice the message budget showed that the Clean-room ranking depends on the budget. A second judge from another model family agreed with the first on 94% of Open criterion decisions and left the wording result unchanged; one penalty, for citing an irrelevant source, carried most of the disagreement and moved agent rankings. The rubrics are author-drafted: their physician review is under way and blinded physician grading of 52 answers frozen in advance is planned, under a pre-specified protocol; both will be reported in a revised version. Code, items, rubrics and most transcripts are openly released.",
+    "authors": [
+      "Abdurrahman Gumus"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37125",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent",
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 6,
+    "tldr_zh": "针对大模型文献检索代理临床证据综合评测不足，提出基于系统综述和评分细则的基准，取得代理得分较高但确定性表述易过强的发现。"
+  },
+  {
+    "id": "2611.37538",
+    "title": "Manekko: Training Small but Foundational 3D Medical Models by Mimicking Natural Vision Model Features",
+    "abstract": "Self-supervised learning (SSL) for 3D medical imaging typically learns representations directly from unlabelled volumes. We study whether features from pretrained 2D natural-image models provide effective targets to train 3D medical vision foundation models. Our method, Manekko, extracts features from axial, coronal, and sagittal slices, normalizes them using foreground statistics, and trains a 3D encoder to regress to the resulting patch and affinity statistics. We pretrain separate models on brain MRI and multi-anatomy CT and evaluate over various anatomies, modalities and tasks. Across 15 segmentation datasets, Manekko achieves matches or exceeds in mean DSC among the evaluated encoders, both frozen and after full fine-tuning, with approximately 8x fewer encoder parameters and 18x fewer medical pretraining volumes compared to larger encoders. Additional frozen classification, regression, and retrieval evaluations demonstrate the utility of Manekko's global representations. We find that across seven reference models to regress from, in-context scene understanding on natural images strongly correlates with frozen segmentation evaluation providing a recipe to choose a reference model pre-hoc. These results support natural-image features as effective targets for training 3D medical foundation models.",
+    "authors": [
+      "Puru Vaish",
+      "Michael Baumgartner",
+      "Tobias Heimann",
+      "Jelmer M. Wolterink",
+      "Christoph Brune"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37538",
+    "tags": [
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🖼️ 多模态医疗",
+    "medical_score": 6,
+    "tldr_zh": "针对3D医学基础模型预训练需求大，提出以自然图像模型特征为目标训练小型3D编码器，取得少参数少数据下的良好分割与泛化。"
+  },
+  {
+    "id": "2611.37310",
+    "title": "Thermocontrolled drug uptake and release by a microgel via mesoscale simulations",
+    "abstract": "We employ dissipative particle dynamics to study the uptake and release of a hydrophobic therapeutic agent by a thermoresponsive microgel. Disordered polymer network of a microgel is formed in explicit solvent by permanently crosslinking reactive sites on linear precursor chains, and is subsequently equilibrated without further bond formation. We find that drug hydrophobicity governs the balance between uptake and release: weak hydrophobicity limits uptake, whereas strong hydrophobicity favors drug retention after microgel collapse. Within the present coarse-grained framework, an intermediate drug hydrophobicity provides the most favorable compromise between drug loading and release.",
+    "authors": [
+      "Ostap Kalyuzhnyi",
+      "Jaroslav Ilnytskyi"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cond-mat.soft"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37310",
+    "tags": [
+      "🤖 Agent"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 6,
+    "tldr_zh": "针对热响应微凝胶载药与释放平衡问题，提出耗散粒子动力学模拟，取得中等疏水药物最优平衡。"
+  },
+  {
+    "id": "2611.37896",
+    "title": "Patient Learning in Endogenous Environments",
+    "abstract": "In learning problems that generalize multi-armed bandits, we give conditions under which the regret of Bayesian-optimal policies vanishes uniformly over the true parameter as the agent becomes patient. Uniformity matters when the parameter being learned itself depends on patience, as in our three applications. In steady-state learning in games, play approaches Nash equilibrium as agents become patient and long-lived, at any relative rates. This extends earlier results that required lifetimes to grow faster than patience. As buyers become patient, the optimal profit of a seller whose product characteristics buyers cannot observe approaches what she could earn against informed buyers, and optimal product designs maximize social surplus in the limit. In congestion networks, stationary learning flows approach Wardrop equilibrium as travelers become patient and long-lived. For affine mean delays, we also bound welfare losses and show that fixed marginal-cost tolls yield efficiency in the limit.",
+    "authors": [
+      "Drew Fudenberg",
+      "Kevin He"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "econ.TH",
+      "cs.GT"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37896",
+    "tags": [
+      "🤖 Agent"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 5,
+    "tldr_zh": "针对内生环境中参数随耐心变化的学习问题，提出贝叶斯最优策略一致遗憾消失条件，取得博弈、定价与拥堵网络趋近均衡的结果。"
+  },
+  {
+    "id": "2611.37877",
+    "title": "EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents",
+    "abstract": "Quantitative echocardiography requires synthesizing multiple cine views, executing guideline equations, and deferring when an exam cannot support a query. Multimodal large language models answer coarse visual questions, but end-to-end measurement regression and formula chaining remain unreliable. Tool-augmented agents delegate measurement to specialist cardiac encoders, yet frozen encoders drift and conflict unnoticed, clinical experience is rarely reusable across planners, and stochastic LLM critics miss deterministic execution errors. We present EchoMERIT (Memory-Enhanced Reasoning with Integrated Tool Verification), a closed-loop echocardiography agent framework with three components. An asymmetric deterministic verification harness audits tool outputs, physiological consistency, formulas, units, and evidence citations through bounded self-correction, refuses out-of-scope queries, and supplies process signals for policy learning, all without an auxiliary verifier LLM. Embedded in the harness, attribution-conditioned visual error calibration (Attr-Corr) pairs frozen-encoder gradient attribution maps with raw predictions to correct residual errors without retraining foundation models. A read-only clinical experience memory distills calibration priors and workflow playbooks offline. On a four-scope benchmark we construct from MIMIC-IV-Echo and EchoNet, these modules improve local and frontier planners without weight updates; with verification-guided training, an 8B planner rises from 56.6% to 70.3% concept-grounded Study accuracy, matching frontier configurations, while invalid tool calls drop from 0.56 to 0.01 per query. On EchoNet-Dynamic, Attr-Corr outperforms scalar and shuffled-attribution controls and reduces ejection-fraction error 5.2 times more than LoRA-tuned VLMs. EchoMERIT further generalizes to held-out tasks while reliably refusing unsupported queries.",
+    "authors": [
+      "Xinyue Liang",
+      "Yue Zhou",
+      "Dianye Huang",
+      "Zhongliang Jiang"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37877",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 3,
+    "tldr_zh": "针对超声心动图智能体测量与公式链不可靠，提出确定性验证、归因校正与经验记忆框架，取得准确率提升、无效工具调用下降。"
+  },
+  {
+    "id": "2611.37405",
+    "title": "MRBench: Evaluating Robustness and Generalization of MRI Reconstruction Foundation Models in Cardiovascular MR",
+    "abstract": "Foundation models are emerging for MRI reconstruction, aiming to support diverse acquisition settings within a single model. However, differences in training data, preprocessing, and evaluation protocols make it difficult to assess and compare their generalization and operating limits directly. To solve this problem, we developed MRBench, a standardized, reproducible, and extensible framework for evaluating MRI reconstruction models under controlled test conditions. The primary evaluation was conducted on an in-house cardiac cine MRI dataset including 65 patients, with additional experiments using public CMRxRecon cardiac and fastMRI brain and knee data. The evaluated foundation models showed distinct performance and robustness profiles across test conditions. Some changes led to gradual degradation in reconstruction quality, whereas other variations exposed model-specific inference failures when key acquisition or preprocessing requirements were not satisfied. Models with higher reconstruction accuracy under a given condition were not necessarily more stable as the test conditions changed. In addition, current foundation models still showed limited generalization. Reconstruction performance decreased substantially when models were applied outside their development domains, particularly to different anatomies.",
+    "authors": [
+      "Siying Xu",
+      "Sergios Gatidis",
+      "Thomas Küstner"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "eess.IV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37405",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 4,
+    "tldr_zh": "针对MRI重建基础模型难以比较鲁棒性与泛化，提出MRBench标准化评估框架，取得精度与稳定性不一致、跨域泛化有限的结论"
+  },
+  {
+    "id": "2611.37235",
+    "title": "VESTIGE: What De-identification Leaves Behind in Multilingual Healthcare Communication",
+    "abstract": "We present VESTIGE, a multilingual benchmark for evaluating automated de-identification and auditing re-identification risk in healthcare-related free text. The dataset comprises 508 synthetic documents in German, French, and English across eight clinically relevant genres in ambulatory care (e.g., medical dictation, consultation-assistant dialogue), generated via a two-stage LLM pipeline: a structured blueprint of the document content is sampled, then rendered into natural language under genre- and language-specific style constraints. All documents are annotated with direct (PII) and indirect (IPI) identifier spans (IAA with alpha = 0.91 and alpha = 0.58, respectively), and each identifier type is assigned a multi-dimensional re-identification risk profile grounded in GDPR and HIPAA. We report baseline de-identification performance of F1 = 0.72 and present a prototype tool that links missed identifiers to their risk profiles to support manual inspection of residual risk. The benchmark thus combines three European languages, eight healthcare genres, and a fine-grained, regulation-grounded risk taxonomy for every identifier type. Data, models and code are open-source and can be found on Hugging Face and GitHub.",
+    "authors": [
+      "Christoph Otto",
+      "Antonin Meyer",
+      "Vera Czehmann",
+      "Matthieu Le Cauchois",
+      "Adèle Lutun",
+      "Katharina Kersting"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37235",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对多语言医疗文本去标识化后重识别风险，提出VESTIGE基准，获F1=0.72基线并支持残余风险审计。"
+  },
+  {
+    "id": "2611.37363",
+    "title": "Value-grounded schema-graph reasoning for auditable Text-to-SQL in electronic medical records",
+    "abstract": "Electronic medical records (EMRs) store longitudinal patient data in relational databases, which are queried with structured query language (SQL), a language unfamiliar to most clinicians. While large language models (LLMs) can generate SQL from natural language questions, clinicians without SQL expertise still lack the means to audit how a generated query is grounded. We therefore address this gap with VGSG-CoT (Value-Grounded Schema-Graph Chain-of-Thought), a knowledge-grounded Text-to-SQL framework whose explicit chain of thought (CoT) exposes table, column, value, join, and aggregation decisions as auditable steps. Because explicit CoT can degrade accuracy in compact models, VGSG-CoT couples the CoT with a grounded evidence module (GEM) that retrieves value- and schema-level evidence from the database, and leverages grounded CoT distillation to train 1.5B and 7B generators that jointly produce the CoT and SQL. On MIMICSQL, VGSG-CoT achieves execution accuracies of 0.943 and 0.956 using the 1.5B and 7B generators, respectively, while the reasoning steps remain consistent with the final SQL. These results indicate that database-grounded evidence can offset the accuracy cost of explicit reasoning and enable auditable decision support for EMRs.",
+    "authors": [
+      "Weikuan Qiu",
+      "Chongzhao Xu",
+      "Xijian Zhuo",
+      "Jinlian Ma"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.CL"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37363",
+    "tags": [
+      "🔍 RAG"
+    ],
+    "primary_tag": "🔍 RAG",
+    "medical_score": 3,
+    "tldr_zh": "针对EMR文本转SQL难审计, 提出价值接地模式图思维链与证据模块训练小模型, 取得0.943/0.956准确率且推理一致"
+  },
+  {
+    "id": "2611.37515",
+    "title": "GALA-3D: Self-Supervised Global and Local Anatomical Pretraining for Label-Efficient 3D Medical Image Segmentation",
+    "abstract": "Annotating three-dimensional medical images for segmentation is labour-intensive, and self-supervised pretraining on unlabelled images can reduce this burden. However, existing objectives either reconstruct voxel intensities, favouring local appearance over anatomical semantics, or rely on momentum teachers and other anti-collapse mechanisms that add training complexity. We propose GALA-3D, a teacher-free framework that extends the joint-embedding objective of LeJEPA to 3D images with two components. First, anatomy-aware multi-view sampling draws global and local views from a shared foreground-anchored region, so that positive views depict related anatomy. Second, a dense branch predicts the latent representations of masked patches from their visible context. Because teacher-free dense prediction is prone to collapse, we stabilize it with a patch-level isotropic Gaussian regularizer. The dense branch adds only 5% to the computational cost. Pretrained on a single GPU with 25,414 abdominal CT images disjoint from all evaluation datasets, GALA-3D obtains the highest mean Dice among state-of-the-art methods on seven public CT segmentation datasets at every label budget, and GALA-B exceeds the strongest external model by 2.2 to 3.1 Dice points from one labelled case to 10% of the labels. A masked autoencoder pretrained on the same images with the same encoders trails GALA-3D by 2.3 to 5.8 points at these budgets, which attributes the gain over masked reconstruction to the pretraining framework rather than to the data. Pretrained on a head CT cohort, GALA-3D also becomes the best method on an intracerebral haemorrhage dataset with limited labels. Code and weights will be released at https://github.com/aloyspx/GALA-3D.",
+    "authors": [
+      "Aloys Portafaix",
+      "Laurent Létourneau-Guillon",
+      "Samuel Kadoury"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37515",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 2,
+    "tldr_zh": "针对3D医学图像分割标注成本高，提出无教师全局-局部解剖预训练方法，在七个CT数据集少标签下获最高平均Dice。"
+  },
+  {
+    "id": "2611.37495",
+    "title": "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
+    "abstract": "We present CytoCoScientist, an autonomous biological research system built for long-horizon scientific exploration that realizes within-task recursive self-improvement (RSI) under fixed model parameters across bioinformatics algorithm development and open-ended bioinformatics inquiry. During a multi-stage investigation, retrieved literature and empirical outcomes continually reshape how hypotheses, computational methods, and analytical workflows are judged and revised, separating whether a result was produced from whether it is admissible to support a conclusion. A central main agent sustains this self-correcting loop over a persistent research state through three coupled mechanisms: multi-branch evolution in explicit candidate search spaces that decouples branch selection from critique-guided revision; evidence-based control spanning pre-execution checks, layered post-execution review, completion gating, and independent outer-loop meta-review; and isolated subagent execution paired with a revisable timeline, hierarchical provenance-linked memory, and on-demand domain skills that update superseded interpretations while accumulating reusable experience. CytoCoScientist reduced three-tissue MSE by 4.7% versus MAGIC on OpenProblems and improved C-index by 0.0508 over matched DeepProg on the fixed TCGA-LUAD split. It traced within-patient sepsis trajectories, distinguished memory B-cell TOP2A elevation from compositional shifts, and examined CXCL13 origin in paired ESCC nodes. In acute aortic dissection, it aligned five blood modalities, found a cross-material SMAD3 association, and retracted an unsupported chromatin-contact claim. By coupling open-ended exploration with empirical admissibility control, CytoCoScientist enables autonomous systems to refine not only computational implementations, but also the underlying biological hypotheses, analytical designs, and scientific conclusions.",
+    "authors": [
+      "Jun Huo",
+      "Junjie Pang",
+      "Kai Liao",
+      "Ruofan Jin",
+      "Chuan Wang",
+      "Yue Wang"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.AI",
+      "q-bio.BM"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37495",
+    "tags": [
+      "🤖 Agent",
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 1,
+    "tldr_zh": "针对自主生物研究中结果可采性与长周期自我改进不足，提出任务内递归自改进与证据控制机制，提升预测指标并支持假设修正。"
+  },
+  {
+    "id": "2611.37418",
+    "title": "AMoRE: An agentic framework for end-to-end metamorphic testing of web applications",
+    "abstract": "Web applications are widely used in everyday activities such as e-commerce, banking, transportation, and healthcare, therefore ensuring their reliability is essential. End-to-end testing allows developers to validate complete workflows from the user's perspective, but designing and maintaining these tests remains costly. While interaction flows can be clearly defined, determining their expected outcomes is challenging when interfaces depend on dynamic data, session state, or external services. This challenge, known as the oracle problem, can be addressed through metamorphic testing, which verifies relations between related executions instead of requiring explicit expected results. However, metamorphic relations are typically defined manually and tailored to individual pages, limiting their applicability to generic web interfaces and their scalability in the context of increasingly prevalent AI-generated code. To address these limitations, we present \\emph{AMoRE} (Agentic Metamorphic Relation Explorer), an agentic tool for automatically discovering and generating metamorphic tests for websites supplied at test time. AMoRE follows a hybrid architecture that combines vision-language model-based UI exploration with deterministic test compilation, execution, and evaluation. A vision-language model explores the interface using a Set-of-Mark inventory and proposes structured metamorphic relations. These relations are then compiled into Playwright tests and evaluated through paired executions by a deterministic engine, without requiring further model calls. In a preliminary evaluation across five commercial websites, AMoRE generated and compiled 63 metamorphic relations from 100 exploration attempts, with 48 tests executing successfully.",
+    "authors": [
+      "Andrei Coman",
+      "José Luis Fernández Alemán",
+      "Begoña Moros Valle"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.SE"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37418",
+    "tags": [
+      "🤖 Agent",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 1,
+    "tldr_zh": "针对网页端到端测试预期难、变形关系手工定义受限，提出智能体探索界面并编译执行，取得初步结果：63条关系、48项执行成功。"
+  },
+  {
+    "id": "2611.37328",
+    "title": "Schema-Guided LLM Verification and Conflict Resolution between LLM-Based and Data-Driven Causal Discovery",
+    "abstract": "Learning causal structure from observational data requires more than statistical association. Data-driven causal discovery methods can recover unsupported edges when their assumptions are violated, or samples are limited. Large language models (LLMs) can interpret variable semantics but may produce judgments unsupported by the data. We introduce LLM-based conflict resolution (LLM-CR), a hybrid causal discovery framework that reconciles these complementary sources of evidence. LLM-CR separately constructs a schema-guided, verified LLM graph and a data-driven causal graph, retains agreed edges, and evaluates disputed directions using an uncertainty-aware conflict-resolution score that combines statistical fit, nonlinear dependence evidence, and an LLM prior calibrated by semantic entropy. It further revisits plausible missing edges while preserving acyclicity. We evaluate LLM-CR on five primary causal-structure benchmarks, one auxiliary benchmark treated as potentially contaminated (Sachs), and one clinical prediction dataset derived from MIMIC-IV. Extensive experiments show that LLM-CR generally improves causal structure recovery over data-driven, LLM-only, and hybrid baselines, while producing useful causal graphs for downstream clinical prediction.",
+    "authors": [
+      "Amana Batool",
+      "Zhangchi Qiu",
+      "Christopher P. Carty",
+      "Michael Schwartz",
+      "Alan Wee-Chung Liew"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.CL"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37328",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 2,
+    "tldr_zh": "针对数据驱动与LLM因果发现易误判, 提出LLM-CR混合框架, 取得因果结构恢复与临床预测改善。"
+  },
+  {
+    "id": "2611.37317",
+    "title": "Model Capacity and the Limits of Reconstruction Metrics in ECG and sEMG Denoising",
+    "abstract": "Deep neural denoisers for electrocardiography (ECG) and surface electromyography (sEMG) vary widely in parameter count, yet evaluations rarely isolate model capacity or establish whether reconstruction metrics predict downstream utility. Holding a depthwise-separable convolutional backbone and training recipe fixed, we sweep capacity across 392-40,262 parameters for ECG and 392-153,718 for sEMG alongside controlled baselines, conditional diffusion, noise-pool and budget controls, and hierarchical downstream evaluation across seven clinical ECG and sEMG cohorts. On beat-based ECG, correlation peaks at 3.2K-6.5K parameters and declines at 40.3K, with nested noise-pool restrictions indicating sensitivity to limited training-noise diversity; conversely, continuous-window mixed-noise ECG improves monotonically to 40.3K parameters. On sEMG, correlation shows diminishing returns beyond 3.2K parameters, whereas signal-to-distortion ratio (SDR) and mean-frequency error improve to 153.7K parameters for power-line interference and exhibit an optimization confound for cardiac interference. Downstream ECG gains on unmodified clinical recordings are modest and classifier- and cohort-dependent (aiding deterministic pipelines on PTB-XL and CinC 2017, with no supported gain for xresnet1d101 or CPSC2018). Under synthetic sEMG contamination at -10 dB signal-to-noise ratio (SNR), denoising improves gesture accuracy by 6.9-16.2 percentage points while satisfying non-inferiority on real GRABMyo recordings. For linear sEMG decoders, within-subject metric-utility slopes reverse from positive at -10 and 0 dB to negative at +10 dB. Compact models achieve competitive performance against much larger baselines, but benchmark design and downstream tasks must guide evaluation.",
+    "authors": [
+      "Jasmeet Singh Bindra",
+      "Siddharth Panwar"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "eess.SP",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37317",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 2,
+    "tldr_zh": "针对心电肌电去噪容量与重建指标预测下游效用不清，固定骨干扫参并评估临床合成任务，发现容量最优依任务而异且指标与效用脱节。"
+  },
+  {
+    "id": "2611.37284",
+    "title": "Evaluating Retrieval-Augmented Large Language Models for Causal Discovery in Cerebral Palsy",
+    "abstract": "Understanding how neuromuscular impairments affect gait and functional outcomes is a key goal of cerebral palsy research. Identifying these causal relationships requires careful interpretation of clinical data, domain knowledge, and modeling assumptions. Large language models (LLMs) offer a potential source of this background knowledge, but their responses may lack the specialized information and supporting evidence needed for reliable causal judgments. Retrieval from scientific literature provides supplementary domain knowledge and evidence to inform these judgments. We investigate this approach through a comparative study of retrieval-free LLMs, text-based retrieval, and graph-based retrieval, using a curated corpus of cerebral palsy literature and two causal discovery benchmarks involving metabolic power and gait kinematics. Results show that retrieval improves performance on the metabolic power task but does not outperform retrieval-free reasoning on the gait kinematics task, indicating improved causal discovery in some settings, but inconsistent benefits across tasks, and that additional context does not necessarily improve performance. These findings highlight both the value and limitations of scientific literature as a source of knowledge for LLM-based causal discovery in cerebral palsy.",
+    "authors": [
+      "Amana Batool",
+      "Zhangchi Qiu",
+      "Christopher P. Carty",
+      "Michael Schwartz",
+      "Alan Wee-Chung Liew"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.CL"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37284",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🔍 RAG"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对脑瘫因果发现中LLM缺乏领域证据，提出比较无检索、文本检索与图检索，取得代谢功率改善但步态收益不一致的结果。"
+  },
+  {
+    "id": "2611.37729",
+    "title": "PET-GeoM: Exact determination of two-photon geometric efficiency for arbitrary source positions in cylindrical PET scanners",
+    "abstract": "The sensitivity of a positron emission tomography (PET) scanner depends on the source position, yet closed-form results for the two-photon geometric efficiency exist only on the scanner axis, and the off-centre behaviour remains debated. We present PET-GeoM, an exact method for the two-photon geometric efficiency at an arbitrary source position. For a cylindrical scanner, the resulting surface integral reduces analytically to a one-dimensional integral. The method, released as an open-source Python library, was validated against a geometric Monte Carlo (MC) model, compared with GATE simulations and an independent exact model, and applied to point and line sources and to organ-like regions in four clinical scanner geometries. PET-GeoM agrees with the MC reference within its statistical uncertainty and with the independent exact model to $5\\times10^{-9}$, at about 50 $μ$s per evaluation. For a point source, the efficiency depends jointly on the transaxial and axial position: in the central plane it decreases with transaxial offset, by 12% at 10 cm for a scanner with the dimensions of the Philips Vereos. The reported increase for line sources is due to axial averaging. For organ-like regions, the sign of the change depends on the fraction of the axial field-of-view (AFOV) they cover. For a line source spanning the AFOV, geometry alone predicts an increase of only 0.6-1.7% at the NEMA 10 cm offset, comparable to detector effects. Approximations based on the nearer end cap hold only inside two cones spanned by the end-cap rims and the scanner centre, i.e. in one-third of the scanner volume. A transaxial offset therefore does not in general increase sensitivity.",
+    "authors": [
+      "Wojciech Zdeb",
+      "Mateusz Bała",
+      "Beatrix C. Hiesmayr",
+      "Konrad Klimaszewski",
+      "Michał Obara",
+      "Lech Raczyński"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "physics.med-ph",
+      "physics.ins-det"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37729",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 1,
+    "tldr_zh": "针对圆柱PET任意源位置效率计算，提出面积分转一维积分方法，取得快速准确验证并澄清离轴不必然增敏。"
+  },
+  {
+    "id": "2611.37346",
+    "title": "Promises & Perils of EEG Foundation Models: On the Role of Pretraining",
+    "abstract": "Foundation models for electroencephalography (EEG) typically rely on masked prediction, with the promise that pretraining on large unlabeled collections yields general-purpose representations. Yet published evaluations rarely isolate what pretraining itself contributes, leaving open whether reported gains come from representations learned from unlabeled EEG or from the encoder and adaptation protocol. We ask what pretraining contributes, whether its benefits are task-dependent, and whether the pretext task is aligned with all downstream tasks or only with some. Across 23 published encoder configurations and 34 datasets, evaluated with frozen weights, we find that pretraining gains are uneven: substantial for sleep staging and clinical EEG, but small or absent for motor imagery and event-related potentials, and almost entirely diminished once classifiers also receive handcrafted spectral and covariance features. To understand why, we pretrain encoders on transformed EEG that preserves only selected statistics of the original signals. Transformations retaining spectra and cross-spectra alone reproduce the benefits of original EEG pretraining, and published encoders keep their gains when they read such signals; yet the same transformation substantially impairs supervised motor-imagery and ERP decoding. Finally, adding a supervised term to reconstruction shows these representations to be learnable from the same data at negligible cost to the pretext objective; but removing supervision erodes most of the acquired decoding gains with little change in reconstruction loss. In the configurations studied, good reconstruction therefore does not assure the acquisition or retention of representations useful for motor-imagery and ERP decoding. These findings highlight objective-task alignment as a central challenge for EEG pretraining, motivating objectives better aligned with downstream tasks.",
+    "authors": [
+      "Tom Maye-Lasserre",
+      "Van-Tam Nguyen",
+      "Nikola Simidjievski"
+    ],
+    "published": "2026-11-27",
+    "categories": [
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2611.37346",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 1,
+    "tldr_zh": "针对EEG掩码预训练收益来源不清，提出冻结评估与统计保留变换分析，发现收益不均并强调目标-任务对齐。"
+  }
+]
