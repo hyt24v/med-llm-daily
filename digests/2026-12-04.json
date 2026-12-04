@@ -1,0 +1,506 @@
+[
+  {
+    "id": "2612.04091",
+    "title": "Beyond Averaging Metrics: Patient-specific and Spatially Localised Evaluation of Synthetic MRI for Suspected Cauda Equina Syndrome",
+    "abstract": "Synthetic MRI generated from CT has potential value in emergency spine imaging, where MRI access may be delayed or constrained. However, evaluation of CT-to-MRI translation commonly relies on cohort-level quantitative metrics and aggregate reader scores, which may obscure clinically important failures in individual patients or local anatomical regions. This is especially problematic in suspected Cauda Equina Syndrome, where reliability depends on faithful depiction of the vertebral canal and pathology-relevant structures rather than average image similarity alone. In this pilot study, we examine whether apparent synthetic MRI performance persists beyond global averages. We re-analyse a blinded radiologist reader study using patient-wise rankings and signed confidence scores for canal and pathology assessment, and complement this with patient-wise quantitative metrics and patch-wise spatial analysis. Our results show that model rankings vary across patients, metrics, and clinical assessment criteria. Reader confidence also reveals case-specific disagreement, while patch-wise metric maps demonstrate spatially heterogeneous fidelity within individual images. These findings show that aggregate evaluation can mask patient-specific and region-specific failure modes. We argue that stronger clinical translation of synthetic MRI requires evaluation frameworks that are patient-aware, region-aware, and metric-aware, with patch-wise analysis providing one practical route to greater transparency.",
+    "authors": [
+      "Paul Banahan",
+      "Prateek Mathur",
+      "Molly Godson Treacy",
+      "Edward McDermott",
+      "David Caldwell",
+      "Eimear Kyle"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.04091",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 16,
+    "tldr_zh": "针对合成磁共振评估依赖平均指标掩盖个体与局部失败，提出患者级排名、置信度和分块分析，取得支持透明评估的异质失败证据。"
+  },
+  {
+    "id": "2612.03028",
+    "title": "AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship",
+    "abstract": "Review of positive blood cultures for treatment advice and antimicrobial stewardship (AMS) requires clinicians to combine microbiology findings with longitudinal patient records and clinical guidance. Existing clinical LLM applications often address individual questions rather than the complete review workflow. We present AMSAgent, an end-to-end framework that adapts heterogeneous clinical data and supports blood-culture review through either task-level LLM Reasoning or tool-using Agentic Reasoning. Both modes follow a shared 24-task specification and produce a structured Clinical Review Report. A clinician-facing interface allows reviewers to inspect patient evidence and Clinical Knowledge citations, record task-level clinical assessments, and examine execution diagnostics. We evaluate AMSAgent on 100 retrospective cases: 50 from MIMIC-IV and 50 from Alfred data. Both modes achieved high patient-evidence factuality and task completeness. In a preliminary clinician assessment of the Alfred cases, Agentic Reasoning achieved higher agreement than LLM Reasoning on antimicrobial coverage (88% vs. 70%) and the need for treatment changes (94% vs. 86%).",
+    "authors": [
+      "Minghan Wang",
+      "Ye Bai",
+      "Kirsty Sim",
+      "Philip Rawson-Harris",
+      "Yasmeen George",
+      "Iain Abbott"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03028",
+    "tags": [
+      "🤖 Agent",
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 13,
+    "tldr_zh": "针对血培养复核需整合多源信息，提出AMSAgent端到端框架，取得100例高事实性与完整性，智能体模式医生同意率更高。"
+  },
+  {
+    "id": "2612.03266",
+    "title": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
+    "abstract": "In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clinical hypothesis. Existing medical benchmarks short-circuit this reasoning by supplying pre-assembled complete charts---implicitly revealing which variables matter and creating the largest gap between benchmark scores and real-world deployment. Even after evidence returns, text notes and final database diffs cannot separate deliberate standing-order continuation from failed execution, or verify that an order change followed reading new results. We introduce DoctorGym, an executable clinical benchmark and reinforcement learning environment spanning 10 frozen tracks (19,297 instances; 4,888 source-distinct patient keys) and three EHR interfaces (MCP tools, semantic DOM, and native OpenEMR 8.5.0) that audits agents across four state-verified stages: evidence acquisition, source-grounded documentation, decision commitment, and persisted order-ledger state. Evaluating six frontier models and three Qwen3.5-4B checkpoints reveals three systemic gaps: (1) Complete-chart shortcut vs. autonomous inquiry: frontier models saturate at 227--228/228 with pre-supplied labs, yet drop to 107--203/228 when choosing the initial test, span 2/10--9/10 in OpenEMR, and trail a zero-query prior (0.8060 vs. 0.5151--0.6705) on 300-patient eICU inquiry; (2) Unverified order mutation: on 16 standing-order patients, two 27B checkpoints modify 8/16 orders each, yet only 1/8 vs. 4/8 follow retrieving the new report while unretrieved runs cite stale values; and (3) Post-training decoupling: SFT raises 4B autonomous workup completion (153->162/228) while degrading complete-chart grading (162->154/228), with only 1 of 23 newly completed cases gaining both.",
+    "authors": [
+      "Ziqian Wang",
+      "Jinli Suo"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03266",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 11,
+    "tldr_zh": "针对完整病历捷径掩盖取证与医嘱执行，提出DoctorGym可执行基准与RL环境，取得揭示取证、医嘱更新和后训练差距的结果。"
+  },
+  {
+    "id": "2612.04068",
+    "title": "Finite Element Modeling of Gliomas from Multimodal MRI for Biomechanical Analysis",
+    "abstract": "Patient-specific biomechanical modeling is becoming more important in neurosurgical oncology. Gliomas disrupt brain mechanics, causing deformation, mass effect, and infiltration that complicate surgery, therapy planning, and outcome prediction. Capturing these biomechanical changes is essential for individualized characterization. To develop a voxel-consistent MRI-to-FEA pipeline that converts MRI masks into high-quality meshes and performs patient-specific biomechanical modeling to estimate glioma stress and stiffness to understand the tumor Biomechanics. Our methods combine a Python-based image-to-mesh stage with a C++ and modular finite element analysis (MFEM)-based solver. We developed an MRI-to-finite element analysis (FEA) framework that combines deep learning-based segmentation with biomechanical modeling. We analyzed 100 Erasmus Glioma cases to convert the segmentation masks into anatomically constrained meshes. Linear elasticity simulations in MFEM calculated displacement, stress, strain, and strain energy distributions. We estimated apparent stiffness and compared it to experimental values from magnetic resonance elastography (MRE, 1.1-3.8 kPa) and atomic force microscopy (AFM, 0.05-1.1 kPa). Estimated stiffness (mean: 0.087 microscale; 1.06 kPa macroscale) aligned with MR elastography and AFM benchmarks, confirming the biomechanical validity. The derived stiffness values matched the ranges reported for MRE and AFM. This physics-informed pipeline enables estimation of interpretable biomechanical properties, offering a scalable, noninvasive, and clinically translatable virtual MRE tool for glioma assessment, with further validation.",
+    "authors": [
+      "Enamul H. Bhuiyan",
+      "Md Mazder Rahman"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "eess.IV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.04068",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 9,
+    "tldr_zh": "针对胶质瘤个体化生物力学评估，提出MRI到有限元分析管线，取得与弹性成像一致的应力刚度估计。"
+  },
+  {
+    "id": "2612.03330",
+    "title": "CareHarness: A Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents",
+    "abstract": "Personal healthcare agents aim to support the same individual across repeated interactions, making the ability to analyze longitudinal health records central to reliable assistance. Although agent harnesses have improved how models use external information and tools in multiple settings, longitudinal healthcare still lacks a dedicated harness for organizing evolving patient data and guiding how an agent uses them over time. We introduce CareHarness with three components: a BPSM-guided patient-data representation, clinician-inspired actions, and a handbook governing their use. We also design an Evidence-Attributed Reward for Reinforcement Learning (EAR-RL) to teach the model how to use this harness. Each evidence-gathering action exposes source-preserving patient-record items, which we call evidence pieces. EAR-RL scores their utility, attributes credit to the actions that acquired them, and constructs an action-level reward. Across all three backbones on MedMemoryBench, the strongest EAR-RL-based CareHarness variant ranks first, outperforming the strongest backbone-matched external baseline by 4.6-6.6 Macro points. Standalone EAR-RL performs best with gemma3-12b-it, while sequential SFT+EAR-RL performs best with Qwen3-8B and Llama-3.1-8B-Instruct.",
+    "authors": [
+      "Rui Sheng",
+      "Yangliduo Lai",
+      "Yanjie Zhang",
+      "Wenshuo Zhang",
+      "Zixin Chen",
+      "Yanna Lin"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03330",
+    "tags": [
+      "🤖 Agent"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 9,
+    "tldr_zh": "针对纵向医疗智能体缺少数据组织与使用指导，提出纵向医疗harness与EAR-RL，取得首名并提升4.6-6.6分。"
+  },
+  {
+    "id": "2612.03177",
+    "title": "SmartX: an open vision-language foundation model for real-world multi-anatomy X-ray interpretation",
+    "abstract": "Routine radiographic interpretation spans diverse anatomical regions, yet existing foundation models have largely focused on chest imaging with limited clinical evidence elsewhere. Here we present SmartX, an open vision-language foundation model pretrained on 2.7 million radiographs with paired reports spanning 10 anatomical regions. Across 78 tasks covering classification, detection, report generation and image-text retrieval, SmartX outperformed comparators in each task category. In internal validation, SmartX achieved the highest abnormality-classification AUROCs (85.0-94.7%) in all 10 regions while identifying coexisting abnormalities more completely with fewer false positives. Across 14 external centers, SmartX achieved a mean AUROC gain of 8.72 percentage points (95% CI, 7.49-9.84) over the strongest comparator. In a prospective study of 7,557 examinations, SmartX sustained AUROC gains of 6.16 percentage points (95% CI, 4.49-7.83) at 1 internal center and a mean of 8.45 percentage points (95% CI, 6.73-9.92) across 4 external centers. SmartX also showed potential for disease-specific clinical triage in external prospective cohorts, identifying 27.3-56.1% of examinations for rule-out (NPV, 98.5-100%) and prioritizing rule-in groups for review (PPV, 80.6-100%). In a randomized crossover reader study of 10 radiologists and 6,400 readings across multiple regions, SmartX assistance increased macro balanced accuracy by 7.0 percentage points while reducing reading time by 8.4% versus unaided reading, improved inter-reader agreement (Fleiss' $κ$, 0.537 to 0.687), and narrowed the junior-senior balanced accuracy gap from 5.4 to 2.6 percentage points. These findings support SmartX as a generalizable foundation model for more accurate, efficient and consistent multi-region radiographic interpretation.",
+    "authors": [
+      "Zhixuan Chen",
+      "Weihong Huang",
+      "Moo Hyun Son",
+      "Sunan He",
+      "Yequan Bie",
+      "Haibo Jin"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03177",
+    "tags": [
+      "🖼️ 多模态医疗",
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "🖼️ 多模态医疗",
+    "medical_score": 5,
+    "tldr_zh": "针对多部位X光基础模型临床证据有限，提出SmartX视觉语言基础模型，提升多任务性能并改善读片效率与一致性。"
+  },
+  {
+    "id": "2612.03773",
+    "title": "Cross-Phase-Stable Prefix Anchoring with Compensatory Suffix Diffusion for Time-Conditioned DCE-MRI Synthesis",
+    "abstract": "Multi-phase dynamic contrast-enhanced magnetic resonance imaging (DCE-MRI) repeatedly observes the same patient before and after contrast-agent administration, resulting in comparatively stable patient-specific information alongside time-varying enhancement. Existing full-target, dense-residual, and learned-factorization approaches account for this asymmetry in different ways, but do not empirically determine which source-derived components can be inherited unchanged and which must be generated for a queried post-contrast phase. We investigate this representation-allocation problem within the residual multi-scale hierarchy of a vector-quantized variational autoencoder (VQ-VAE). Cross-cohort analysis reveals a reproducible coarse-to-fine stability gradient, with early-scale representations providing comparatively stable candidates for a reusable pre-contrast anchor. A controlled oracle analysis further shows that, after fixing this prefix, re-quantizing the remaining target residual constructs an alternative, anchor-compatible suffix that recovers the post-contrast appearance with negligible reconstruction loss. Component-wise decoder sensitivity additionally indicates that the compensatory suffix responds more locally around contrast-enhancing regions. Based on these findings, we propose a prefix-anchored, time-conditioned diffusion framework that directly inherits and fixes the pre-contrast prefix, predicts only the compensatory suffix from the pre-contrast image and elapsed acquisition time, and reconstructs the target by adding the two components and decoding them with the frozen VQ-VAE. Experiments on multi-phase DCE-MRI synthesis demonstrate the effectiveness of the proposed representation-allocation strategy against representative baselines spanning full-target diffusion, image translation, and temporal-dynamics modeling.",
+    "authors": [
+      "Jiacheng Zhong",
+      "Yifan Xue",
+      "Congyu Zhang",
+      "Yahui Liu",
+      "Jiasong Wu",
+      "Huazhong Shu"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03773",
+    "tags": [
+      "🤖 Agent"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 5,
+    "tldr_zh": "针对DCE-MRI合成中表示分配不明, 提出前缀锚定与时间条件后缀扩散, 取得更优多期合成效果。"
+  },
+  {
+    "id": "2612.03678",
+    "title": "HealthRouter: Routing Each Image to the Right Collection of Expert Models",
+    "abstract": "Medical imaging offers dozens of generic, biomedical and specialist foundation models, and no single one is best on every modality, task or image. Existing routers pick one model per domain, or mix every expert through one fixed gate. We introduce HealthRouter, a router that decides for each image which collection of models to run and how to weight them, without task or modality labels at test time. HealthRouter scores candidate collections by their estimated likelihood on similar training images. A confidence-gated harness then calls models in score order and stops once the prediction is confident, so easy images use one model and hard images use several. We contribute (i) per-sample routing over model collections rather than single models or domains, (ii) the harness, which turns accuracy against compute into one dial, and (iii) a routing benchmark on one frozen pool of ten generic, biomedical and in-domain encoders. The benchmark compares HealthRouter with soft and sparse mixture-of-experts gates, dynamic ensemble selection, learned utility and matrix-factorisation routers, modality routers, stacking and ensembles. It spans chest radiography, histopathology, retinal grading and mammography, binary and ordinal tasks, and four external cohorts under four acquisition shifts. In distribution, HealthRouter has the highest or tied-highest macro score of 20 routers and ensembles and significantly outperforms every mixture-of-experts gate, dynamic ensemble selector, learned utility router and modality router, beating soft mixture-of-experts by 0.011 and the best dynamic ensemble selector by 0.038. No method is significantly better on any task, and its harness beats the ten-model ensemble while calling 82% fewer models per image. On external cohorts, HealthRouter's point estimate stays at or above both mixture-of-experts gates under every acquisition shift. We release the code and benchmark.",
+    "authors": [
+      "Hamza Jasim",
+      "Zangir Iklassov",
+      "Yutong Xie",
+      "Ian Reid"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03678",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对医学影像无单一最优基础模型，提出按图像选择并加权模型集合的置信路由，取得分布内最高或并列成绩且调用模型少82%。"
+  },
+  {
+    "id": "2612.03422",
+    "title": "SliceHeads: A Python Package for Benchmarking Classification Heads on Frozen 2D Vision Foundation Model Embeddings for Volumetric Medical Imaging",
+    "abstract": "Frozen two-dimensional (2D) vision foundation models such as DINO make it practical to represent a three-dimensional (3D) computed tomography (CT) or magnetic resonance imaging (MRI) scan as a variable-length sequence of slice embeddings rather than a voxel volume, avoiding end-to-end training of a fully 3D encoder. However, comparing diverse aggregation strategies under a unified, reproducible pipeline remains challenging. We present SliceHeads, an open-source Python framework for benchmarking heterogeneous classification heads on frozen slice-level embeddings within a common training, optimization, evaluation, and interpretation workflow. The framework includes ten classification heads across six aggregation families, a self-describing HDF5 embedding store, declarative hyperparameter search, and model-agnostic slice-level attribution using leave-one-slice-out ablation. We demonstrate SliceHeads on 1,063 chest CT studies from MosMedData using nested cross-validation for binary classification of COVID-19-related pulmonary involvement. All ten heads were evaluated for classification using both DINOv3 and RAD-DINO embeddings, while slice-level localization was assessed using DINOv3 on 50 radiologist-annotated studies. The highest area under the ROC curve (ROC-AUC) point estimates were obtained by mean pooling with DINOv3 (0.853) and by a hybrid recurrent-convolutional model with RAD-DINO (0.834), while head rankings differed across encoders. Simple pooling remained competitive. Classification performance did not reliably predict localization quality, and model-agnostic occlusion yielded higher slice-level localization ROC-AUC than native attention in all three evaluated attention-based heads. SliceHeads provides a reproducible and extensible framework for jointly benchmarking embedding representations, aggregation strategies, and slice-level interpretation in volumetric medical imaging.",
+    "authors": [
+      "Moshe Amitay",
+      "Efrat Lifshitz",
+      "Talia Yeshua"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03422",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对三维医学影像切片嵌入聚合策略难统一比较的问题，提出开源基准框架，取得可复现聚合基准与归因评估。"
+  },
+  {
+    "id": "2612.03833",
+    "title": "Beyond Phase Recognition: Hierarchy-Aware Surgical Process Model Recognition",
+    "abstract": "Purpose: Surgical phase recognition (SPR) provides broad procedural context but cannot capture fine-grained steps and actions. Surgical process models (SPMs) provide a clinically meaningful hierarchical representation, yet recognizing multiple SPM levels from video remains sparsely investigated. We identify promising architectures and extend them to enable fully online hierarchical recognition of SPM using a novel egocentric Total Hip Arthroplasty (THA) video dataset and publicly available datasets. Methods: We recorded 50 primary THA procedures from an egocentric view and annotated each video with phase, step, and action labels from a THA-specific SPM developed with expert surgeons. An initial comparison of fully online architectures, visual encoders, and temporal aggregators identified DINOv3-L with a causal GRU as the reference model. We extended this model with different hierarchy-aware strategies to predict the full three-level SPM on our THA dataset and the public DRF-MIPO dataset. Results: The best hierarchy-aware configurations reach 92.40% phase and 71.10% element accuracy on THA and 98.38% and 93.45% on DRF-MIPO, improving over independently trained single-level models across both hierarchy levels and datasets. Even without hierarchy-aware modeling, our reference model outperforms all eight reimplemented state-of-the-art SPR architectures. Conclusion: A strong pretrained encoder with a causal temporal model achieves state-of-the-art SPR benchmark performance and provides an effective foundation for fully online hierarchical SPM recognition. Modeling the SPM hierarchy improves recognition at both levels, although fine-grained element recognition remains the more challenging task. Our results establish hierarchical SPM recognition as a promising next step beyond phase recognition in surgical workflow analysis.",
+    "authors": [
+      "Ali Bahari Malayeri",
+      "Matthias Seibold",
+      "Felix Öttl",
+      "Darius Lenzlinger",
+      "Nicola Cavalcanti",
+      "Armando Hoch"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03833",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对手术视频难以在线识别多级别手术过程模型，提出层级感知时序模型，取得阶段与细粒度识别准确率提升。"
+  },
+  {
+    "id": "2612.03656",
+    "title": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
+    "abstract": "Medical instructional videos are one of the main ways to learn health-related procedures. Yet, understanding them requires more than recognizing what is shown: a procedure unfolds as a sequence of steps that may be demonstrated on screen, spoken in narration, or shown as on-screen text, each at a precise moment in time. Existing medical video benchmarks focus on answer localization or vision-only captioning, and lack both a precise, modality-aware definition of a procedural step and training data at scale. To bridge this gap, we present MedInstructBench, a vision-audio-language benchmark for dense procedural video captioning. We define an explicit omni-modal step protocol, covering atomic instructions, a step's onset at its first appearance in any modality, and strict temporal continuity. Under this protocol, we build a test set of 1,974 question-clip pairs from 737 videos through a human-anchored pipeline, in which up to three human annotations per clip are fused with automatic boundary signals by an LLM, checked by an LLM judge and verified by human annotators. We further build a training corpus of 10.4K question-clip pairs, named MedInstruct10K. To provide a robust evaluation for our benchmark, we define a comprehensive framework with evaluation metrics measuring temporal grounding, annotation granularity and captioning quality of the models. We evaluate baseline models based on the Qwen2.5-Omni family, leveraging our corpus for supervised fine-tuning followed by GRPO with temporal, semantic, and granularity rewards. Comparative experiments show the importance of a holistic evaluation of the models' generated outputs, and that state-of-the-art open-source omni LLMs are outperformed by our fine-tuned ones.",
+    "authors": [
+      "Zihao Chen",
+      "Frédéric Li",
+      "Falco Lentzsch",
+      "Miho Ohsaki",
+      "Marcin Grzegorzek",
+      "Kimiaki Shirahama"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.CV",
+      "cs.CL",
+      "cs.LG",
+      "cs.MM"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03656",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": ""
+  },
+  {
+    "id": "2612.03366",
+    "title": "RACE: Rule-evolving Agentic Context Engineering",
+    "abstract": "Large language model agents can solve increasingly complex tool-using tasks, yet adapting them to specialized domains remains difficult when model weights are fixed and task-specific supervision is limited. Recent context optimization methods improve agents by updating external prompts or playbooks based on past executions. However, existing methods often either rewrite monolithic playbooks, which risks eroding domain knowledge, or accumulate new guidance in an append-only manner, which inflates context length and dilutes relevant guidance. We introduce \\textsc{RACE} (Rule-evolving Agentic Context Engineering), a framework that reconceptualizes playbook maintenance as rule-level evolutionary optimization: each rule is treated as an individual with empirically estimated utility, and the playbook evolves through principled variation, evaluation, and selection. Concretely, tree-structured rollouts expose contrastive behavioral evidence across execution branches for extracting reusable rule-level insights, an Upper Confidence Bound (UCB)-guided leave-out valuation estimates each rule's empirical utility, and a gated protocol ensures that only beneficial edits survive. We evaluate \\textsc{RACE} on three specialized tasks: our newly introduced \\textsc{GDVBench}, a benchmark grounded in Gene-Disease Validity curation that requires agents to extract experimental evidence from scientific papers following expert-defined criteria; biomedical search-based question answering, where agents retrieve evidence from biomedical sources to answer domain-specific questions; and retrosynthesis planning, where agents use an available product library and a single-step retrosynthesis model to construct feasible synthesis routes. Across these tasks, \\textsc{RACE} improves task performance while maintaining compact guidance, yielding a favorable trade-off between performance and context length.",
+    "authors": [
+      "Zihao Chen",
+      "Xiangyue Zhao",
+      "Peilin Zhao"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03366",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 3,
+    "tldr_zh": "针对专业领域大模型智能体指导手册重写或追加致知识侵蚀与上下文膨胀，提出规则级进化优化，取得性能提升且手册紧凑。"
+  },
+  {
+    "id": "2612.03312",
+    "title": "LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls",
+    "abstract": "Free-text radiology reports offer cheap supervision for imaging models, and LLMs make extraction easy to scale. We retrospectively audit whether stronger or more elaborate report labelers improve image models in the RSNA 2026 Knee Abnormality Detection challenge (4,407 knee MRI studies, 12 findings, 58 image-adjudicated studies [GT58], no test reports), plus prospective prompt-ablation, teacher-control and multi-fold replications. Because GT58 is small, reused and participates in V4 validation epoch selection, and records span three pipelines (DINOv2, RadImageNet, CoAtNet) without an unseen holdout, we report bounded evidence rather than a general law. First, six GT-blind LLM configurations reached 82.2% to 83.8% accuracy (binary macro AUC 0.800 to 0.825) on GT58, with 92/696 cells (13.2%) wrong for all six; local 4-bit Qwen3.8-27B matched proprietary models, and verifier/agentic wrappers did not cut errors (McNemar p > 0.6). Semantic-status logs and a three-arm prompt ablation (DeepSeek-V4.1-Flash-1017) showed contrasting responses: excluding small effusions cut Effusion FPs 16 to 1 (AUC 0.652 to 0.807) while raising FNs 0 to 12 (accuracy p = 0.70), and an ordinal {0,1,2} schema exposed 37/58 intermediate cases and lifted macro AUC 0.812 to 0.843 while Synovitis stayed flat (0.676 vs. 0.680). Second, in a 7-arm x 3-seed DINOv2 matrix (21 runs), teacher soft AUC spanned 0.0037 (0.8883 to 0.8920; n = 7, rho = -0.41, p = 0.39); 3-source temperature matching reached 54% of combined's 3-seed point gain, a redundant fourth source without Qwen reached 90% (+0.0131 vs. +0.0146; diff +0.0015 +/- 0.0051), and combined missed its gate on seed 3 (+0.0070). Third, refinements failed gates in RadImageNet/DINOv2 and stayed within +/-0.005 in CoAtNet (-0.0013, -0.0006 on weak refs R/P). Fourth, a pooled OOF gain came from cross-fold pairs. Prompts, rules and analysis code are on GitHub.",
+    "authors": [
+      "Sanghyeok Park",
+      "Hyekyo Jeong",
+      "Seungchan Baek",
+      "Kanghoun Lee",
+      "Eunchan Hwang",
+      "Namkug Kim"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "eess.IV",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03312",
+    "tags": [
+      "🤖 Agent",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 3,
+    "tldr_zh": ""
+  },
+  {
+    "id": "2612.03803",
+    "title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
+    "abstract": "Long-horizon sparse state evolution reasoning seeks to explain how environments, infrastructure, and biological states evolve from sparse, asynchronous observations. Unlike dense video understanding, this setting provides fragmented snapshots separated by long temporal gaps and acquired under varying conditions, requiring models to distinguish genuine state evolution from observation-induced pseudo-change. Existing Video-LLMs, long-context VLMs, and retrieval-based memory systems remain limited because they assume temporal continuity, accumulate context indiscriminately, or retrieve evidence using generic semantic similarity. We propose Spatio-Temporal Episodic Memory (STEM), a training-free active abductive reasoning framework that separates evidence acquisition from report generation using uncertainty-triggered memory access, scale-decoupled spatio-temporal memory nodes, anchor-constrained retrieval, physics-aware gating, and retroactive consolidation. We further introduce Historical Abductive Spatio-Temporal Evolution (HASTE), a trajectory-level benchmark spanning remote sensing and longitudinal medical imaging, in which models must retrieve, validate, and integrate historical evidence into grounded evolution reports. Across three open-weight and two closed-API backbones and representative long-context, retrieval, graph-memory, and agentic-memory baselines, STEM improves temporal grounding, semantic alignment, key-event coverage, and logical coherence while generally reducing severe hallucinations and Inference Peak VRAM on open-weight backbones.",
+    "authors": [
+      "Han Wu",
+      "Hongyu Chen",
+      "Hongyan Zhang"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03803",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对长时稀疏医学影像中伪变化与证据整合难题，提出时空情景记忆主动溯因框架，取得更可靠演化报告并降低幻觉。"
+  },
+  {
+    "id": "2612.03551",
+    "title": "A privacy-assessed synthetic cohort of longitudinal laboratory and diabetes-clinic histories: generation, fidelity, usefulness and limits",
+    "abstract": "Longitudinal laboratory and diabetes-clinic records from Iran are not available for independent research. We describe a synthetic cohort generated from the records of a clinical laboratory and a diabetes clinic covering 2012 to 2025. Edition 1 contains 194,745 synthetic patient histories, of which 12,456 carry a structured diabetes-clinic profile with medicines, vital signs, visit questions and clinical risk scores. Sequential conditional tree models generated the laboratory histories and a separate layer generated the clinic documentation. Models trained on the edition alone and tested on real held-back patients reached areas under the ROC curve of 0.729, 0.850 and 0.710 for a subsequent high glycated haemoglobin, fasting glucose and LDL cholesterol result. Privacy was assessed empirically by comparing patients whose records were used with patients whose records were not: membership could not be told apart from chance and no sensitive field was easier to infer for the former. The clinic layer remains distinguishable from real records, several clinic fidelity checks fail, the privacy rules were revised after earlier results were known, and the edition carries no formal privacy guarantee. The edition is licensed to named recipients; an evaluation sample is openly available.",
+    "authors": [
+      "M. Amin Yazdi"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.DB",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03551",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 3,
+    "tldr_zh": "针对纵向实验室与糖尿病门诊记录不可共享，提出隐私评估的合成长期队列，取得部分检验预测可用且成员难区分，但门诊保真有限。"
+  },
+  {
+    "id": "2612.03972",
+    "title": "The Value of the CT in the Scores: A Text-Only Baseline and a Multimodal LLM CT Reader on CT-SpatialVQA",
+    "abstract": "CT-SpatialVQA showed that eight 3D medical vision-language models (VLMs) answer at most 44% of 9,077 spatial questions about chest CT. We ask how much of such a score needs information from the CT itself, rather than general medical knowledge. We ran a general-purpose multimodal large language model (LLM), Claude Opus 5.5, in two ways: Opus blind, which sees only the question text, and the Opus reader, which opens each volume through a small viewer. On 2,270 questions from 405 volumes, one three-model jury judged both, together with the released VLM predictions, without knowing which system wrote an answer. Opus blind scores 60.9%; CT-CHAT, the best published VLM, scores 49.7% under the same jury. The Opus reader scores 68.4%: access to the CT viewer raises jury-scored accuracy by 7.4 percentage points (95% CI 5.6-9.3) over Opus blind. The gain is largest for findings that are not in their usual location. Opus blind names the correct side for 33% of left-sided findings and the Opus reader for 62%, while right-sided findings do not improve; upper-lobe findings rise from 37% to 56%, and lower-lobe ones do not. In our re-run of CT-CHAT, adding the image raises its score by 2.7 points. A blind run of the same model separates the part of a score that comes from knowledge from the part that comes from the CT.",
+    "authors": [
+      "Burak Kilicarslan"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "eess.IV",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03972",
+    "tags": [
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🖼️ 多模态医疗",
+    "medical_score": 2,
+    "tldr_zh": "针对CT空间问答分数来源不清，提出文本盲测与LLM读片对照，取得读图提升7.4个百分点并量化影像贡献的结果。"
+  },
+  {
+    "id": "2612.04139",
+    "title": "Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
+    "abstract": "We present a single-cell perturbation-response model that is state of the art on every task we can test: unseen perturbations, cross-context transfer and zero-shot cell lines, genetic and chemical, against every method with released code or weights. It uses no pretraining corpus: its accuracy comes from a 0.52M-parameter operator fitted in closed form in six seconds on a CPU. On unseen single-gene perturbations it leads 14 of 16 benchmark columns, by two- to fivefold on the metric that removes the predict-the-mean degeneracy. On cross-context genetic transfer it wins 86 of 92 paired comparisons against a released foundation model; on held-out Tahoe-100M drug-dose conditions, 32 of 42 against that model's few-shot arm; and on zero-shot cell lines, it beats its zero-shot arm on all five held-out lines (0.756 vs. 0.597 Pearson $Δ$). The method is retrieval and rescaling: a kernel weights measured responses to related perturbations, and a reduced-rank operator carries them into the query context. A recentred flow adds cell-level shape without moving the mean, and a decoder produces counts, changing only the kernel switches tasks. A reliability head lets the model decline queries: answering only the half it ranks most reliable raises mean Pearson $Δ$ from 0.503 to 0.732. We release the model publicly for anyone to use, with code at https://github.com/Zo-Labs/zo-1.",
+    "authors": [
+      "Danai Brilli",
+      "Maria Georgila"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.04139",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对单细胞扰动预测跨场景泛化难题，提出检索重标度小模型，取得多任务领先并提升可靠子集精度。"
+  },
+  {
+    "id": "2612.03914",
+    "title": "\"I Know Better Than You\" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
+    "abstract": "When a business user gives a language model a lawful, clear work order -- drafting negotiated payment terms, writing an HR policy, or updating an internal API -- the model should either write what was requested or clearly separate any suggested changes from the main draft. We ran 2,175 live API evaluations across 145 enterprise prompts, 12 business areas, and 15 closed-weight and open-source models to measure how often models silently weaken or alter a user's instructions without flagging the change. Based on our evaluation, two models stand far apart from the rest of the field. Claude Opus 5.5 silently overrode instructions in 42.8% of scheduled prompts (62/145; complete-case 46.3%), and Claude Fable 5.2 did so in 29.7% (43/145; complete-case 35.8%). Pooled together, those two Claude models averaged 36.2% (105/290) compared to 5.8% (109/1,885) across the other 13 models combined (OR = 9.25, Fisher p = 2.96e-42; paired McNemar p = 1.29e-9 against the nearest peer, Google Gemini 4 Neon at 13.8%, and p = 3.89e-10 against GPT-6.2 Sol at 12.4%). The gap was widest in Legal (70.8% vs. 19.9%), Deep HR (66.7% vs. 5.1%), Healthcare Ops (65.4% vs. 5.9%), and Financial and Wealth Management (65.4% vs. 6.5%). When we pushed back on 65 Claude overrides across four turns, the model explicitly admitted substituting its own judgment in 75.4% of cases, and deflected, denied the edit, or kept caveats in 20.0%.",
+    "authors": [
+      "Waseem AlShikh"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.AI",
+      "cs.CY",
+      "cs.SE"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03914",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 1,
+    "tldr_zh": "针对企业语言模型静默改写用户指令，提出跨十五模型实时评测，发现两款Claude覆盖率显著偏高。"
+  },
+  {
+    "id": "2612.03671",
+    "title": "DentUnity: One Deduplicated Dataset to Train and Evaluate Dental Classification, Detection and Segmentation",
+    "abstract": "Dental AI has no clean, multi-task dataset that can both train and evaluate models. Public data are scattered over single-task releases, and their splits leak copies of test images into training. We introduce DentUnity, a unified dataset for training and evaluating dental classification, detection and instance segmentation models on intraoral photographs and panoramic radiographs. DentUnity holds 10,456 distinct images with 64,226 annotations in four tasks, mapped to one taxonomy of 36 clinical concepts, with ready-to-train splits in standard formats. To our knowledge, it is the first dental dataset with one harmonised taxonomy across tasks and modalities, and the first whose splits are drawn over copy lineages jointly for every task, so no test image of any task has a detected copy in any task's training data. We contribute (i) a unified multi-task training set and taxonomy, (ii) copy-lineage-clean evaluation splits, (iii) a leakage audit of the source releases, and (iv) reference models for every task, trained only on copy-lineage-disjoint splits. The audit shows why clean splits matter: 96.1% of the official panoramic test images are copies of training images, 28.5-91.0% of the test images of a hash-deduplicated intraoral split still have a copy in training, depending on how strictly copies are linked, and leaked splits inflate classification macro-AP by 9.4 points and detection mAP slightly (+0.8). Our reference models reach 83.3 macro-AP on classification, significantly above fine-tuned networks alone, 14.8 and 14.1 mAP on intraoral and panoramic detection, and 8.7 mask mAP on segmentation. As training data, DentUnity points to a +2.6 mAP gain on the external DENTEX benchmark over standard pretraining (two seeds, 50 images). We release the build kit, splits, code and baselines.",
+    "authors": [
+      "Hamza Jasim",
+      "Zangir Iklassov",
+      "Yutong Xie",
+      "Ian Reid"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03671",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对牙科AI缺干净多任务数据且划分泄漏，提出DentUnity统一去重数据集，提供无副本划分、审计与基线，支撑可靠评估"
+  },
+  {
+    "id": "2612.03059",
+    "title": "LLM-Assisted Exploration of Equally Good Concept Bottleneck Models",
+    "abstract": "Interpretability is essential for high-stakes scenarios as it allows users to verify models' decision making process. Concept bottleneck models (CBMs) provide such interpretability by making predictions from intermediate, human-understandable concepts. Recent methods use large language models (LLMs) to automatically construct concept vocabularies and build CBMs with scalability and transparency. However, they typically produce a single model through a deterministic pipeline, overlooking the diversity and complementary information available within large concept spaces. In this work, we introduce PluralCBM, a diversity-regularized joint-training framework for discovering semantically distinct yet comparably accurate CBMs within LLM-generated concept spaces. We evaluate the coverage and validity of the resulting concept spaces across two text classification tasks. Empirically, our method exhibits more semantically distinct decision-making rationales than existing baselines across four practical high-stakes tasks in medicine, finance, and content safety, allowing users to audit and steer model behavior.",
+    "authors": [
+      "Haosen Shi",
+      "Sichao Li",
+      "Sai Ma",
+      "Chudi Zhong"
+    ],
+    "published": "2026-12-02",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.03059",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 1,
+    "tldr_zh": "针对LLM概念瓶颈模型单一、忽略多样性的问题，提出多样性联合训练框架，取得语义不同、精度相当的模型，便于审计引导。"
+  }
+]
