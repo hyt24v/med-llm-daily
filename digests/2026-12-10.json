@@ -1,0 +1,97 @@
+[
+  {
+    "id": "2612.12434",
+    "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+    "abstract": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity. The top-ranked RiboLoop model outperformed Evo 2 (40B) using approximately 1/260 as many parameters while maintaining high inference throughput. With identical small predictors trained on each model's frozen representations, RiboLoop predicted secondary structure best on three of four standard test sets, and led in protein-binding prediction (22 data sets), non-coding RNA classification, and splicing-event prediction. Beyond performance, sparse autoencoder analyses identified features associated with RNA function, structure, and molecular interactions. Tracing representations across loops further revealed distinct computational trajectories: RNA function predictions approached final performance within the first few loops, whereas secondary structure predictions improved more gradually. Results establish that RiboLoop is parameter-efficient for RNA property prediction and for investigating how functional and structural information emerges through iterative computation, with potential in drug discovery and therapeutic design.",
+    "authors": [
+      "Jiahao Zhang",
+      "Shiyu Jiang",
+      "Xinyue Xu",
+      "Jiayuan Ding",
+      "Hao Wang",
+      "Mohsen Guizani"
+    ],
+    "published": "2026-12-08",
+    "categories": [],
+    "source": "HuggingFace",
+    "upvotes": 21,
+    "url": "https://arxiv.org/abs/2612.12434",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 2,
+    "tldr_zh": "针对RNA模型参数效率与可解释性不足，提出循环共享层模型RiboLoop，取得多项预测领先与可解释性提升。"
+  },
+  {
+    "id": "2612.01540",
+    "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
+    "abstract": "Biomedical software can pass its tests and still produce a scientifically invalid result. Existing benchmarks offer limited coverage of this failure mode. Coding tasks drawn from public pull requests may expose solutions during pretraining, while biomedical agent benchmarks rarely test repository-level changes across languages against independent checks of scientific correctness. We introduce MedSWE-Bench, a benchmark of 81 feature-level tasks drawn from 33 open-source repositories across eight biomedical domains and eight programming languages. We construct the tasks with MedCarve, a multi-agent framework that derives tasks from repository source code, omits governing formulas from prompts, and tests whether hidden checks catch plausible scientific errors. Agents work in offline containers with repository history removed. Of the six reasoning models evaluated, GPT-6.2 Sol and Claude Fable 5 achieved the highest solve rates at 49.4% and 45.7%, respectively. All six models failed on 27 of the 81 tasks (33.3%). The two proprietary models averaged 3.1 times the solve rate of the four open-source models, which used 27 times as many prompt tokens per verified solution. Agents attempted to recover reference code in 75.1% of runs. An audit of 359 genuine failures found that 86.1% arose when agents misidentified a scientific requirement or implemented it incorrectly. More than 80% of patches in each of these two categories passed the agents' own tests, showing how a local test can reproduce the same scientific mistake as the code it checks.",
+    "authors": [
+      "Zhaoyang Zhu",
+      "Sicong Li",
+      "Zihan Liao",
+      "Luyao Ma",
+      "Zhihua Zhang",
+      "Lei Liu"
+    ],
+    "published": "2026-12-08",
+    "categories": [],
+    "source": "HuggingFace",
+    "upvotes": 16,
+    "url": "https://arxiv.org/abs/2612.01540",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对生物医学代码可过测却科学错误，提出MedSWE-Bench基准，揭示科学需求误实现率高。"
+  },
+  {
+    "id": "2612.15352",
+    "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+    "abstract": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot collaboration. Agents must operate continuously across workdays and distill interactive feedback into reusable workspace notes and control code, which tests their ability to self-improve in physical environments. We evaluate frontier multimodal large language models (MLLMs) using the same Codex harness. Our main findings are threefold: (1) In the low-level motor-only (motors) mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) substantially outperform all other models (0.3%-6.6%), and the top five models all achieve positive cross-day gains (+1.9%-6.1%). (2) Cross-day memory yields consistent improvements across model tiers (+13.2%); keeping workplace constraints as hidden context lowers Day 1 scores relative to upfront disclosure, but interactive feedback drives richer workspace accumulation, and hidden context overtakes disclosed context on Days 6-10. (3) Using the user simulator as a verifier closely tracks physical verification in overall model rankings, yet systematically overestimates subtask completion, underscoring the need to decouple dialogue feedback from physical verification.",
+    "authors": [
+      "Jiaji Deng",
+      "Hao Chen",
+      "Yue Wu",
+      "Zhaoyang Liu",
+      "Bolin Ding"
+    ],
+    "published": "2026-12-09",
+    "categories": [],
+    "source": "HuggingFace",
+    "upvotes": 13,
+    "url": "https://arxiv.org/abs/2612.15352",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对具身基准忽视持续交互与跨天改进，提出RDE十工作日多场所状态化评测，取得跨天记忆增益并揭示模拟验证高估子任务。"
+  },
+  {
+    "id": "2612.08857",
+    "title": "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost",
+    "abstract": "Majority voting, or self-consistency, samples N rollouts per question and returns the most frequent answer. The budget N is fixed in advance and paid in full on every question, including the many questions where the model returns the same answer again and again. We study first-to-repeat sampling (F2R): draw rollouts one at a time and stop the moment some answer appears twice, then return that answer. F2R needs no threshold, no confidence estimate and no training, and the question distribution sets the budget. Across 15 benchmarks spanning math competitions, knowledge, medicine, reasoning and vision, and 8 models from 4B to 120B parameters spanning four model families and three architectures, F2R stops after 2.64 rollouts and recovers 79.5% of majority voting's improvement over pass@1, at 4% of its cost. Majority voting given three rollouts, slightly more compute, captures only 48%, because F2R spends two rollouts on questions the model has already settled and three or more on questions it has not. We also analyse the rule exactly, which identifies when stopping this early is safe and when it is not, and extends to the family that stops at the m-th repeat: parity with 64-vote majority voting is reached at m=5, using 11% of its rollouts.",
+    "authors": [
+      "Bar Alon",
+      "Din Alon",
+      "Lior Wolf"
+    ],
+    "published": "2026-12-05",
+    "categories": [],
+    "source": "HuggingFace",
+    "upvotes": 3,
+    "url": "https://arxiv.org/abs/2612.08857",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对多数投票固定预算浪费，提出F2R逐次采样至答案重复即停，以4%成本恢复多数投票79.5%的增益。"
+  }
+]
