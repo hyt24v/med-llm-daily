@@ -1,0 +1,857 @@
+[
+  {
+    "id": "2612.17885",
+    "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+    "abstract": "Interactive dashboards are critical for data analysis in healthcare, business, and other domains. To collaborate effectively in this setting, however, an AI model must do more than understand what a dashboard currently shows: it must predict the visual consequences of an interaction, such as filtering, selection, or navigation, before observing its outcome. In essence, it needs a reliable world model of the dashboard, allowing it to plan and evaluate candidate interactions without executing them. Yet whether recent vision-language models (VLMs) and instruction-based image editing (IIE) models can serve as such world models remains largely unexplored. To investigate this capability, we introduce DashWorld, a benchmark comprising 188 real-world dashboards across six categories and 12 languages. DashWorld includes five complementary tasks that require models to select, generate, or describe either the outcome of an interaction or the action behind an observed transition. Experiments on open- and closed-source VLMs and IIE models indicate that recognizing the outcome of an interaction is far easier than predicting it and establish DashWorld as a benchmark for advancing interactive dashboard understanding and visual world modeling.",
+    "authors": [
+      "Amirhossein Dabiriaghdam",
+      "Amirhossein Abaskohi",
+      "Mir Rayat Imtiaz Hossain",
+      "Adyesha Singhdeo",
+      "Lele Wang",
+      "Giuseppe Carenini"
+    ],
+    "published": "2026-12-11",
+    "categories": [],
+    "source": "HuggingFace",
+    "upvotes": 8,
+    "url": "https://arxiv.org/abs/2612.17885",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对仪表盘交互视觉后果预测能力缺乏评估，提出多任务真实仪表盘基准，取得识别比预测更容易的结论并推动视觉世界建模。"
+  },
+  {
+    "id": "2612.28370",
+    "title": "Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning",
+    "abstract": "Reasoning multimodal large language models (MLLMs) excel in general domains, but extending this success to 3D medical imaging remains challenging. Most existing medical MLLMs typically following a forward reasoning paradigm that progresses from image observations to sign detection and finally to disease identification. However, in 3D medical images where diagnostic-related signals are sparse and subtle, sign detection is often as difficult as recognizing disease semantics itself, forward reasoning yields only modest gains in diagnostic accuracy. This is further aggravated by 2D slice input-based medical MLLMs with inherently limited volumetric understanding. In this paper, we present MORSE, a knowledge-guided and hypothesis-driven reverse reasoning MLLM for 3D medical imaging that generates verifiable pathways and improves diagnostic performance. To provide the essential visual and linguistic grounding for reverse reasoning over 3D medical images, we first train a diagnosis-aware 3D vision tokenizer via organ-level contrastive learning to capture volumetric semantics. We then align this tokenizer with a general-purpose LLM through a lightweight transformer, using a curriculum of four increasingly complex VQA tasks to inject diagnostic capability. Finally, we ignite reverse reasoning: starting from potential diseases, the model queries the medical knowledge graph for corresponding signs and verifies their presence in the image space, transforming diagnosis into a hypothesis-verification process. MORSE outperforms competing MLLMs on EmergeCT, an internal dataset of patients with acute abdominal pain, and generalizes well to the public Merlin dataset, achieving the highest average AUC across 19 acute abdominal diseases on both datasets.",
+    "authors": [
+      "Weiwei Cao",
+      "Jianqin Liu",
+      "Shiyuan Ma",
+      "Wanxing Chang",
+      "Ruifeng Yuan",
+      "Bowen Shi"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28370",
+    "tags": [
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🖼️ 多模态医疗",
+    "medical_score": 16,
+    "tldr_zh": "针对3D医学影像信号稀疏、正向推理增益有限，提出知识引导反向推理MORSE，取得两数据集19种急腹症最高AUC。"
+  },
+  {
+    "id": "2612.29117",
+    "title": "Juno: a Volumetric Foundation Model for Breast MRI",
+    "abstract": "Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization. Existing medical imaging foundation models are trained on radiology broadly and include little or no breast MRI. No benchmark exists for evaluating such models on breast MRI tasks. We introduce Juno, a volumetric vision transformer pretrained with DINOv2-style self-supervision on 27,732 unlabeled breast MRI examinations from 11,260 patients. We evaluate the frozen representations in a unified benchmark of five datasets covering tumor, breast and fibroglandular tissue segmentation, global image attributes, lesion classification and molecular subtype prediction, and compare Juno with released general radiology and breast MRI encoders. Juno-3D-B achieves the highest mean Dice across the three primary frozen-feature segmentation tasks. Its 3D configuration exceeds its 2D counterpart on all three tasks. Whole-volume fine-tuning with increased input depth achieves mean tumor Dice similar to nnU-Net. Breast density, BMI, and implant status are accessible across several frozen encoders, while lesion detection and characterization are weakly captured, and molecular targets remain challenging under the primary protocol for all evaluated encoders. Classification shows no consistent advantage from 3D processing. Juno provides a reusable backbone for breast MRI segmentation, while the benchmark identifies tasks supported by current frozen representations and those that remain challenging. Model weights are available at https://huggingface.co/collections/NKI-AI/juno.",
+    "authors": [
+      "Vivien van Veldhuizen",
+      "Tim Veenboer",
+      "Eric Marcus",
+      "George Yiasemis",
+      "Luuk Balkenende",
+      "Ritse M. Mann"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.29117",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 12,
+    "tldr_zh": "针对乳腺MRI标注稀缺、缺乏基准，提出Juno自监督体积模型并建统一基准，取得冻结特征分割领先与可复用骨干。"
+  },
+  {
+    "id": "2612.29148",
+    "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+    "abstract": "AI-assisted clinical decision support requires large language models (LLMs) to reason and make decisions as evidence accumulates, rather than merely predict final diagnoses. However, existing benchmarks rarely provide expert reasoning traces aligned with the evidence available at each stage, making it difficult to assess how models reason and adapt to new information. To address this gap, we introduce ClinTRACE, a longitudinal clinical reasoning benchmark built from live, multi-expert discussions of real-world cases. Unlike retrospective rationales, these discussions capture physicians' reasoning before subsequent findings are revealed, providing a direct reference for evaluating how clinical reasoning evolves over time. Using a physician co-designed taxonomy and an audited data-extraction pipeline, we structure these discussions into time-aligned trajectories that link available evidence to expert interpretations, hypothesis updates, and proposed actions. The dataset includes 1,464 public cases with 84,044 atomic reasoning steps, plus 184 non-public cases reserved for evaluation. We formulate five complementary tasks to evaluate longitudinal clinical reasoning, covering progressive diagnosis and reasoning, action planning, hypothesis tracking, evidence--hypothesis relation prediction, and clinical statement typing. Evaluation of 11 general-purpose and medical LLMs reveals a substantial gap between diagnostic accuracy and the ability to capture expert reasoning. The leading model achieves 76.7% top-5 diagnostic accuracy but only 33.3% reasoning comprehensiveness. Supervised fine-tuning improves selected longitudinal reasoning capabilities and shows promising transfer beyond ClinTRACE, with diagnostic gains on two external benchmarks.",
+    "authors": [
+      "Zhiwen You",
+      "Austin C. Rezigh",
+      "Zihui Yun",
+      "Alec B. Rezigh",
+      "Saman Nematollahi",
+      "Yue Guo"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CL"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.29148",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 12,
+    "tldr_zh": "针对临床模型难以评估证据演进推理，提出ClinTRACE纵向基准，发现诊断与推理差距并初步显示微调迁移。"
+  },
+  {
+    "id": "2612.28680",
+    "title": "TRIPLET: Interactive Cross-scale Reasoning for Pathology Diagnosis",
+    "abstract": "Histopathological diagnosis requires evidence integration across magnifications, yet cross-scale reasoning supervision remains scarce because it is labour-intensive and difficult to standardize. Here we introduce TRIPLET, a process-supervised framework that models the accumulation of pathological evidence across magnifications. TRIPLET scales diagnostic reasoning through iterative model synthesis and pathologist verification, expanding a small expert-annotated seed set into 17,629 cross-scale diagnostic pathways spanning 16 organ systems. In a nine-center external evaluation, TRIPLET-generated pathways required fewer pathologist corrections than those generated by leading multimodal models and supported direct review and refinement during diagnosis. In a separate four-center study, TRIPLET-assisted reporting reduced preparation time by 10.9-25.9%, improved blinded report quality for junior pathologists while maintaining quality for senior pathologists. Beyond these gains, TRIPLET identified rare and diagnostically challenging cases for prioritized pathologist review. These findings establish expert-gated synthesis as a scalable strategy for transforming limited expert annotation into structured supervision of the diagnostic process.",
+    "authors": [
+      "Qiaochu Xue",
+      "Tianyi Zhang",
+      "Dan Hu",
+      "Yufeng Wu",
+      "Yu Xie",
+      "Chi Phan"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "eess.IV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28680",
+    "tags": [
+      "🖼️ 多模态医疗",
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "🖼️ 多模态医疗",
+    "medical_score": 7,
+    "tldr_zh": "针对病理跨尺度推理监督稀缺，提出TRIPLET过程监督合成框架，取得减少修正、缩短报告时间并提升初级病理医生报告质量。"
+  },
+  {
+    "id": "2612.28948",
+    "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+    "abstract": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench",
+    "authors": [
+      "Shihao Xu",
+      "Mingcong Zuo",
+      "Xinying Zhang",
+      "Zhenlin Zhang",
+      "Jiani Cheng",
+      "Wenbo Wang"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.AI",
+      "cs.HC"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28948",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 6,
+    "tldr_zh": "针对多轮心理咨询评估不足，提出中文CBT基准Omni-PsyBench，评测文本语音模型，提供纵向测试平台。"
+  },
+  {
+    "id": "2612.28533",
+    "title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
+    "abstract": "Recent advances in large language models (LLMs) have generated significant interest in their application to medical question answering (QA), particularly for open-ended, patient-facing scenarios. However, existing evaluation approaches for medical QA often rely on narrow benchmark datasets and limited automatic metrics that fail to assess critical aspects of model responses, including reasoning quality, factual correctness, and uncertainty. This paper presents a comprehensive benchmarking and evaluation framework for assessing LLM performance in open-ended medication-related QA. To support this evaluation, we introduce MedicineQuAD, a benchmark dataset comprising 17,592 open-ended QA pairs derived from official medication information published by the Therapeutic Goods Administration (TGA). The dataset covers 1,466 unique medications and includes six standardized patient-oriented questions with both short and long expert reference answers. Using this benchmark, we evaluate 16 widely used LLMs spanning both decoder-only and encoder-decoder architectures under a standardized zero-shot prompting setting. Model outputs are assessed using 14 complementary lexical and semantic evaluation metrics designed to capture multiple dimensions of answer quality. Experimental results show that although modern LLMs can generate fluent responses, many models still exhibit limitations in domain specificity, factual consistency, and safety-critical reasoning. These findings highlight the importance of rigorous benchmarking frameworks and domain-grounded evaluation methodologies for the safe deployment of LLM-based systems in healthcare information applications.",
+    "authors": [
+      "Ella Zarandi",
+      "Rishant Sharma",
+      "Alireza Orouji",
+      "Bahadorreza Ofoghi"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28533",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 7,
+    "tldr_zh": "针对开放医学问答评估不足，提出药物问答基准与多维评测框架，揭示LLM事实与安全推理短板。"
+  },
+  {
+    "id": "2612.28566",
+    "title": "Few-Shot Transductive Retrieval for Robust MRI Quality Checks",
+    "abstract": "Reliable MRI quality control (QC) is critical for deploying medical vision models, yet existing approaches, ranging from no-reference image quality scoring to supervised sequence-type classification, show limited robustness under distribution shift and rely heavily on metadata consistency. We revisit MRI QC through the lens of foundation models and the few-shot paradigm. Using an in-domain pretrained model we compare conventional inductive classifiers (MLP probes trained on more than 200k in-domain pseudo-labeled images) with a transductive, image-to-image retrieval framework that requires only a small number of labeled samples from the target distribution. We further extend the evaluation to public pretrained models (VISTA3D, BiomedParse) and validate cross-model generalization on both a large private multi-site dataset and the public PI-CAI prostate MRI dataset. Our experiments show that few-shot retrieval yields substantial gains on out-of-distribution data, achieving up to 98% P@1 using as few as 1 to 5 shots per site candidate samples, and outperforming inductive MLPs in most cases. We also demonstrate that complex QC requirements, such as verifying compatibility with downstream models, are best satisfied by combining multiple domain-specific, simple decoders into an ensemble rather than training monolithic classifiers. These results highlight transductive retrieval as a scalable, data-efficient, and site-adaptable paradigm for robust MRI workflow automation.",
+    "authors": [
+      "Krisztian Koos",
+      "Iman Zare Estakhraji",
+      "Istvan Megyeri",
+      "Eszter Katalin Kiss",
+      "Noel Dsouza",
+      "László Ruskó"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28566",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 6,
+    "tldr_zh": "针对MRI质控分布偏移与元数据依赖, 提出基础模型少样本直推检索, 取得最高98%P@1与跨站点适配。"
+  },
+  {
+    "id": "2612.28547",
+    "title": "Domain Adaptation in Intraoperative Hypoxemia Prediction Across Institutions and Populations",
+    "abstract": "Intraoperative hypoxemia is common in pediatric anesthesia and, without prompt intervention, can progress to cardiac arrest. Prediction models are usually developed in one institution and one patient population, so they perform less well in another hospital, where patient composition, care environment and labeling conventions differ. Even when the data format is identical, a model trained elsewhere cannot be used as it stands, and the number of local labels and the method needed to adapt it are unknown. We analyzed two cohorts with the same data format: a pediatric surgical cohort at Seoul National University Hospital (SNUH) and a mixed adult intensive-care and operating-room cohort at Massachusetts General Hospital (MGH) covering the whole of 2025. Models pre-trained on SNUH were applied to MGH without retraining, and adapters trained on 100-1,000 MGH local labels were compared under three input representations on a single fixed 8,061-event evaluation set, with five replicate training sets and five model seeds each. The area under the receiver operating characteristic curve (AUROC) fell from a mean of 0.9679 to 0.7539. Training on all 32,245 MGH events reached 0.8890, and the adapter trained on 1,000 local labels reached 0.8819, about 99% of that reference (96-98% with 300 labels): the performance of a model trained on tens of thousands of events was reproduced with hundreds to 1,000 labels. Changing the raw-signal representation to the derived-plus pre-trained one gained up to +0.0420 AUROC at all five label counts, and appending the frozen predictions to the raw signals gained up to +0.0137. The adapter was calibrated on the destination cohort (expected calibration error 0.042 vs 0.176 for the frozen model). A model pre-trained elsewhere can therefore be adapted with a small set of local labels and a destination-specific input representation.",
+    "authors": [
+      "Eugene Kim",
+      "Hyeryun Park",
+      "Dongeun Kang",
+      "Boohwi Hong",
+      "Dongheon Lee",
+      "Kichang Lee"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28547",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 6,
+    "tldr_zh": "针对跨机构与人群术中低氧血症预测迁移性能下降, 提出少量本地标签适配与输入表征改进, 取得接近全量训练且校准更优的结果。"
+  },
+  {
+    "id": "2612.28470",
+    "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+    "abstract": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice. We introduce PACE-Bench to evaluate exercise-science reasoning (Track 1) and clinical exercise prescription (Track 2). Track 1 derives 1,111 shortcut-free variants from 953 expert-curated multiple-choice questions on identical concepts, testing open terminology recall, dose calculation, close-option discrimination, missing-premise detection, and multi-step reasoning. Track 2 covers 100 consultations across four clinical risk tiers, from routine and adapted plans to medical-clearance deferral and immediate refusal. A binary safety and compliance gate zeros responses with hard safety breaches or missing required single-turn actions. A validated cross-family panel of three models applies a 100-point, five-module rubric. Across six models from three families and two generations (Gemini-4-Carbon, GPT-6.2-sol, DeepSeek-V4.1-Flash, Gemini-3.7-Flash, GPT-5.5, and DeepSeek-V4-Pro), stripping answer choices reduces matched-concept accuracy by up to 30.1 percentage points. Gemini-4-Carbon leads GPT-6.2-sol by 11.24 percentage points on Track 1 and trails by 4.03 points on Track 2. DeepSeek-V4.1-Flash (89.22) and GPT-5.5 (88.56) earn the highest raw prescription scores and attach unauthorized exercise plans in high-risk scenarios. After gating, GPT-6.2-sol ranks first at 87.85. Executable dosing and follow-up monitoring remain bottlenecks for all six models. Requiring verbatim quotes reduces false blocking to 0.0% on 100 compliant controls. Blinded specialist validation yields 98.0% agreement within $\\pm 1$ point (49/50, mean absolute error 0.270), 79.2% overall safety agreement (19/24), and 0/15 severe misses.",
+    "authors": [
+      "Chao Zhang",
+      "Yiming Wang",
+      "Cankun Zhu",
+      "Ding Luo",
+      "Zhihao Zhao",
+      "Jiefeng Wu"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28470",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 6,
+    "tldr_zh": "针对大模型运动处方评测易猜且难暴露风险，提出PACE-Bench双轨基准与安全门控，取得可靠评测并揭示随访短板。"
+  },
+  {
+    "id": "2612.28670",
+    "title": "$M^3$-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models",
+    "abstract": "Benchmark contamination can overstate the performance of medical multimodal large language models (MLLMs), yet independent evaluators rarely have access to model internals or training corpora. Generated reports alone are difficult to interpret because radiology templates, prompt sensitivity, and language familiarity can all resemble training-data reuse. We present $M^3$-DETECT, a black-box audit that uses only generated responses and organizes the analysis into three layers. Layer 1 measures recovery of distinctive content from a candidate report. Layer 2 tests whether this recovery persists across prompts and remains clinically consistent according to an external labeler. Layer 3 examines whether the signal follows the image-report association using matched, no-image, and clinical-decoy queries. Controlled correct-versus-shuffled pairing experiments and reverse queries test this attribution. Across controlled experiments, preserved image-report pairings produced a repeatable attribution signal. Shuffling suppressed this signal, and querying the image assigned during training restored it. The result was consistent across independent training runs and transferred across models and datasets, while detectability varied with exposure strength and model configuration. With frozen thresholds, the full pipeline yielded no observed false positives on held-out controls. Code available: https://github.com/Bean-Young/M3-DETECT",
+    "authors": [
+      "Yuezhe Yang",
+      "Xingbo Dong",
+      "Hao Wang",
+      "Zhe Jin",
+      "Jinman Kim",
+      "Lei Bi"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28670",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对医学多模态大模型基准污染难独立审计，提出黑盒三层响应审计，取得可重复归因信号且留出对照未见假阳性。"
+  },
+  {
+    "id": "2612.28286",
+    "title": "DIALOG DeID: Role and Privacy Aware Transcription for Clinical Interviews Beyond WER",
+    "abstract": "Clinical risk interviews depend on who said what and on meaning-critical cues such as negation, modality/uncertainty, and time. We present DIALOG-DeID, a configurable pipeline for long-form clinical dialogue that integrates ASR, diarization, automatic role mapping (clinician vs. interviewee), and transcript de-identification within a unified segment representation. We propose an evaluation recipe beyond WER by combining (i) speaker-attributed WER (sWER) to capture misattribution, and (ii) Qualifier/Temporal Preservation (QTP-F1), an auditable lexical cue metric targeting negation, modality/uncertainty, and temporal anchors. On PSYCHS-Bench, the best aggregate WER was 13.3$\\pm$1.4 while role-attributed sWER remained 33.1$\\pm$6.7; semantic audit found cue drops in 20-24% of snippets and hard negation flips in 2-4%, motivating meaning-aware evaluation for privacy-constrained clinical ASR. Code: https://github.com/GuiCamargoX/dialog-deid.",
+    "authors": [
+      "Guilherme C. Oliveira",
+      "Dominic Dwyer",
+      "Stephanie Fong",
+      "Leandro A. Passos",
+      "Dan Mo",
+      "Benjamin Dixon"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28286",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 5,
+    "tldr_zh": "针对临床访谈转写易丢角色与语义线索，提出整合转写、分离、角色映射、去标识与语义审计的流程，揭示词错率低估角色错误。"
+  },
+  {
+    "id": "2612.28042",
+    "title": "Measuring and Leveraging Input-Specific Attention Head Importance for Fine-Tuning Large Vision-Language Models in Medical Visual Question Answering",
+    "abstract": "Adapting Medical Large Vision-Language Models (Med-LVLMs) to visual question answering (VQA) is challenging, as each input requires different medical knowledge depending on the imaging modality, organ, and question type. Recent studies show that intervening on only a few attention heads can steer the model's answers in a desired direction, and that the heads important for answer generation vary across inputs. However, identifying and utilizing such heads for each input during fine-tuning remains unexplored. To address this gap, we propose the Head Importance Score (HIS), which directly quantifies each head's input-specific importance for answer generation, and build a fine-tuning framework upon it. The framework trains a lightweight Head Gate Router that predicts head importance from hidden states, using HIS as the training signal. The trained router amplifies or suppresses the output of each head so that the heads important for answer generation contribute more strongly, guiding the Med-LVLM toward more accurate answers. Head-intervention analyses confirm that HIS reliably identifies the heads important for answer generation, and experiments on two Med-LVLM backbones and three medical VQA benchmarks show that our method outperforms existing fine-tuning methods in most settings.",
+    "authors": [
+      "Huiseung Ryu",
+      "Sion An",
+      "Soopil Kim",
+      "Sang Hyun Park"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28042",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对医学VQA微调中注意力头重要性因输入而异，提出HIS与路由器框架，取得优于多数基线的准确率提升。"
+  },
+  {
+    "id": "2612.27998",
+    "title": "Decoupling Medical LLM Reasoning with AgentTool Reinforcement Learning",
+    "abstract": "Large language models (LLMs) have achieved strong performance on medical question answering, yet single-number accuracy obscures where they fail. We introduce a diagnostic framework that decomposes static medical QA into three complementary, operationally measured abilities: Knowledge, recognition of question-relevant facts; Recall, spontaneous retrieval of those facts; and Inference, answering when relevant knowledge is provided. We instantiate this framework on MedQA, MedMCQA, and MMLU-Med. Across six LLMs, recall tracks downstream accuracy most consistently, whereas recognized knowledge has a weaker and sometimes negative association with correctness. A within-question intervention further shows that higher-scoring model-generated recall improves answer accuracy by 2.4-6.5 points over lower-scoring recall under matched knowledge-point counts. Standard GRPO, meanwhile, improves mainly medium- and high-recall questions in our setting. Motivated by these findings, we propose AgentTool RL, which makes parametric recall an on-demand tool running in an isolated context. Reasoning and recall trajectories receive separate group-wise objectives, using final-answer correctness and length-regularized recall coverage, respectively. AgentTool RL increases mean measured recall after training and improves five-benchmark average accuracy over standard GRPO from 66.2% to 69.2% on Qwen3-8B and from 71.4% to 73.8% on Qwen3.5-9B. Matched-SFT and same-context controls support the contribution of recall-specific optimization and adaptive execution.",
+    "authors": [
+      "Zehan Qi",
+      "Xiaoyu Fan",
+      "Wei Xu"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CL"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.27998",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 5,
+    "tldr_zh": "针对医疗大模型问答中知识回忆不足，提出AgentTool强化学习将回忆工具化并分离优化，提升回忆与五基准平均准确率。"
+  },
+  {
+    "id": "2612.29218",
+    "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
+    "abstract": "Genetic variants that alter the location of proteins within cells can disrupt protein function and contribute to disease. Microscopy can detect protein mislocalization, but benchmarking image representations for automated detection requires data for reference (healthy) proteins and their variants, with replicates that separate biological signal from technical variation. We introduce MisLocus, a single-cell imaging benchmark for variant-induced protein mislocalization. It contains approximately 3.3 million single-cell images, covering 250 reference proteins and 1,291 variants, with experimental replicates spanning imaging wells, plates, and batches. We evaluate 19 image representations from five model families (CellProfiler, Cytoself, SubCell, MorphEM, and DINOv3), including handcrafted features, pretrained representations, and models retrained or fine-tuned on MisLocus, alongside four intensity and cell-count baselines. We assess representations along three complementary axes: detecting variant-induced mislocalizations, testing agreement between mislocalization scores and clinical pathogenicity, and organizing reference proteins by annotated subcellular localization. We find that no single representation dominates all evaluation axes. When a supervised classifier is trained for each reference-variant pair, all image representations achieve similar agreement with expert visual mislocalization annotations and clinical variant classifications. However, when evaluated directly in embedding space without classifier training (via nearest-neighbor retrieval), representations diverge sharply: a SubCell model fine-tuned on MisLocus best aligns with expert and clinical labels and best organizes proteins by subcellular localization. MisLocus establishes a controlled and reproducible framework for benchmarking how well single-cell microscopy representations detect protein mislocalization.",
+    "authors": [
+      "Johan Fredin Haslum",
+      "Alán F. Muñoz",
+      "Cihan Ruan",
+      "Anne E. Carpenter",
+      "Shantanu Singh",
+      "Runxi Shen"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "q-bio.QM",
+      "q-bio.SC"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.29218",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对蛋白错误定位检测缺基准，提出单细胞成像基准MisLocus，取得19种表征评测结果并发现嵌入空间微调SubCell更优。"
+  },
+  {
+    "id": "2612.29127",
+    "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+    "abstract": "Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised, counterbalanced crossover study using written clinical vignettes. Setting: Online, United Kingdom, August to November 2026. Participants: 156 practising doctors (60 general practitioners, 68 general practice trainees, 28 in other specialties). Interventions: Each doctor was assigned six vignettes: three with a large language model assistant that retrieved and cited the guidance, and three matched vignettes by manual search of the same guidance. Main outcome measures: Time to answer (primary); accuracy (scored 0 to 2, non-inferiority margin odds ratio 0.67), safety and confidence. Markers were masked to study arm. Results: Doctors gave 842 answers; a timer fault left time recorded for 453 (54%). Median time was 121 seconds with the assistant and 158 seconds with manual search (time ratio 0.74, 95% CI 0.63 to 0.88). Answers were fully correct in 243/420 (58%) v 196/422 (46%) (odds ratio 1.78, 1.30 to 2.44), meeting non-inferiority and superiority. Unsafe answers were less common with the assistant (3.3% v 7.6%; odds ratio for a safe answer 3.38, 1.50 to 7.64), and doctors were more confident (odds ratio 1.82, 1.27 to 2.60). In an exploratory analysis, the assistant's own advice was fully correct in 312/353 conversations (88%). Conclusion: In doctors answering written vignettes, an AI assistant that retrieved and cited national and local guidelines reduced time to answer, improved accuracy and safety, and increased confidence, compared with manual search. Time was missing for 46% of answers, so the estimate for time should be interpreted with caution.",
+    "authors": [
+      "Samuel Thio",
+      "David Tang",
+      "Gordon Forbes",
+      "James Roberts",
+      "Joseph Mayhew",
+      "Armaan Wallia"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.HC"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.29127",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 4,
+    "tldr_zh": "针对医生手动检索临床指南慢且易错，提出检索并引用指南的人工智能助手，在交叉试验中取得更快、更准、更安全的结果。"
+  },
+  {
+    "id": "2612.29091",
+    "title": "An AI-Based Simulator for Radiotherapy Plan Review Training: Development and International Validation Study",
+    "abstract": "Purpose: Rising global demand for radiotherapy requires substantially more trained clinicians. However, traditional clinic-based education is difficult to scale because it relies on one-to-one supervision and coordinating busy clinical schedules, and may offer limited case diversity and delayed feedback. To address these challenges, we developed and evaluated a web-based, artificial intelligence (AI)-driven simulator for interactive, deliberate practice in radiotherapy plan-quality review. Methods and Materials: In a two-phase educational study, the platform dynamically simulated suboptimal head and neck (HN) and gynecological (GYN) radiotherapy plans, which users reviewed and iteratively improved using natural-language directives. Phase 1 evaluated 16 local clinical physicists and radiation therapists over one week. Phase 2 enrolled 61 international radiation oncology residents over one month. The primary educational outcome was paired change in plan-review assessment scores from baseline to follow-up. Secondary outcomes included self-reported confidence and usability. Results: Among users who completed training, local participants' mean scores increased by 17.5 percentage points for GYN and 6.3 for HN plans; the ten international participants who completed the required training improved by 9.5 points for GYN and 13.3 for HN. Confidence in recognizing and addressing deficiencies increased across all survey items. Network performance and competing clinical responsibilities limited longitudinal international participation, contributing to attrition. Conclusions: An interactive, AI-driven simulator can provide accessible, low-stakes, feedback-rich deliberate practice in radiotherapy plan review, improving learner assessment performance and confidence across multidisciplinary and international cohorts.",
+    "authors": [
+      "Skylar S. Gay",
+      "Tucker J. Netherton",
+      "Angela Giselvania",
+      "J. Garin D. L. Linggo",
+      "Kartika Erida Brohet",
+      "Jeannete Parkes"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "physics.med-ph"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.29091",
+    "tags": [
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "📚 综述 / Survey",
+    "medical_score": 4,
+    "tldr_zh": "针对放疗计划审核培训难扩展、反馈慢，提出AI驱动交互式审核模拟器，取得学员评分与信心提升，支持可及训练。"
+  },
+  {
+    "id": "2612.28900",
+    "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges",
+    "abstract": "Therapeutic antibody programmes increasingly demand more than high-affinity binding: antibodies that modulate difficult targets, distinguish closely related ones, and retain function in advanced formats such as bispecifics. Designing such antibodies computationally, from sequence alone, is a long-standing goal. With Latent-X3, we present a frontier AI model that represents a significant step towards the zero-shot design of therapeutic starting points. Antibodies designed by Latent-X3 act as GPCR agonists and antagonists and as ion-channel inhibitors. Designed antibodies to a KRAS G12V peptide-MHC complex enable T-cell-mediated killing of cells displaying the cancer-associated peptide at picomolar concentrations while sparing those displaying the wild-type peptide, which differs by only a single amino acid. Forty bispecific constructs assembled from independently designed binding regions engage both targets simultaneously across three bispecific architectures and without further optimization. These advances reflect Latent-X3's design precision and reliability, demonstrated further by selective binding across seven targets, three experimental structures matching the designed antibody complexes to atomic accuracy and a 100% target-level hit rate on 24 benchmark antigens. By advancing on frontier therapeutic challenges in one model, Latent-X3 constitutes the next step towards the computational design of human-ready molecules. The model is available at https://platform.latentlabs.com.",
+    "authors": [
+      " Latent Labs Team",
+      "Daniella Pretorius",
+      "Simon Mathis",
+      "Rebecca Bartke-Croughan",
+      "Amir Motmaen",
+      "Bridget Li"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "q-bio.BM"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28900",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对治疗抗体需精准调控难靶点并兼容双特异设计，提出Latent-X3模型，取得零样本设计进展、高命中率及原子精度验证。"
+  },
+  {
+    "id": "2612.28628",
+    "title": "TRACE: Temporal Relevance Attribution for Clinical Explanations",
+    "abstract": "Irregularly sampled multivariate clinical time series are central to intensive care unit (ICU) risk prediction, yet deployable models must be both highly accurate and faithfully interpretable. Practitioners currently face a sharp trade-off: inherently interpretable architectures often rely on heuristic attention mechanisms without strict faithfulness guarantees, while rigorous post-hoc methods such as Integrated Gradients incur prohibitive computational costs. We introduce Temporal Relevance Attribution for Clinical Explanations (TRACE), a framework that resolves this tension through architecture-attribution co-design, achieving top predictive performance together with single-pass, mathematically exact attribution. TRACE structurally reduces to an affine map for any fixed input, enabling a single backward pass to exactly decompose the prediction logit into signed per-variable, per-timestep contributions with a completeness gap at floating-point round-off; its temporal coefficients are unique, with no reference input or linearization rule to choose. On PhysioNet-2012, PhysioNet-2019, and MIMIC-III, TRACE achieves the best AUROC and AUPRC among interpretable models and the highest AUPRC of all baselines. Under a graded remove-and-retrain evaluation (gROAR) that sweeps retention budgets with trend and equivalence testing, TRACE is the only interpretable model whose ranking beats a random mask at every budget, and perturbation tests without retraining confirm its ranking. Its top-k degradation is comparable to that of Integrated Gradients, yet it runs 49-78x faster and preserves machine-precision faithfulness, with a mean relative completeness gap below 10^-13 in double precision. Together, these results show that predictive accuracy, attribution faithfulness, and computational efficiency need not be traded off in clinical time-series modeling.",
+    "authors": [
+      "He-Kai Cheng",
+      "Joyce Tzu-Yu Liu"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28628",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 4,
+    "tldr_zh": "针对临床时序预测可解释性与效率权衡，提出TRACE架构与归因协同设计，取得单遍精确归因、领先性能与大幅加速。"
+  },
+  {
+    "id": "2612.28193",
+    "title": "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction",
+    "abstract": "Drug-target interaction (DTI) models are often evaluated on held-out interactions for which the drug and target have each appeared elsewhere during training. Such warm-start evaluation establishes that the exact edge is unseen, but not whether the relationship is supported by analogous training interactions. We introduce relational support, a training-relative evaluation approach that distinguishes familiarity with individual drugs and targets from familiarity with their relationships. Using 1,584,215 positive interactions derived from BindingDB, we construct a positive-edge holdout containing 80,094 warm/warm interactions with valid molecular and protein similarity representations. We quantify marginal drug and target familiarity, same-endpoint support, and cross-endpoint relational support using chirality-aware molecular fingerprints and full-length protein sequence identity. We evaluate three DTI representation families (MoLFormer+ESM-2, ChemBERTa+ESM-2, and Morgan fingerprints+ESM-2) under an identical supervised prediction head that never receives relational-support quantities as input. Across all three families, matched average precision was higher for high- than low-relational-support positives: Core-4 $SRG_X$ ranged from +0.0064 to +0.0099, with all model-level 95% bootstrap confidence intervals above zero. Higher $R_X$ was associated with lower adjusted positive-pair loss ($β_X = -0.0863$ to $-0.1933$). High-confidence false negatives were rare (7-22 of 8,010 top-confidence positives per seed) but sharply localised, with mean $R_X$ 0.363-0.369 lower than for high-confidence correct predictions. Thus, near-ceiling warm-start ranking can coexist with a small, systematically structured error tail in relationally unsupported regions. In DTI screening, relationship-level support may help identify familiar pairs needing additional validation before experimental prioritisation.",
+    "authors": [
+      "Favour O. Igwezeke",
+      "Mary A. Adewunmi"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.LG",
+      "q-bio.QM"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28193",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 4,
+    "tldr_zh": "针对DTI热启动评估难辨关系泛化与记忆，提出关系支持评估，显示高支持预测更可靠并暴露低支持错误。"
+  },
+  {
+    "id": "2612.28322",
+    "title": "Bias and Fairness Analysis of FAERS Conforming to Mehrabi et al. Framework: Evidence from Notable Pharmacovigilance Case Studies",
+    "abstract": "The U.S. Food and Drug Administration Adverse Event Reporting System (FAERS) is one of the most widely used spontaneous reporting systems for post-marketing pharmacovigilance and adverse drug reaction surveillance. Although FAERS has contributed substantially to drug safety monitoring, concerns persist regarding demographic imbalance, reporting behavior, and methodological limitations that may introduce bias into pharmacovigilance analyses. Existing studies have primarily examined individual forms of reporting bias, while comprehensive, fairness-oriented investigations across the entire pharmacovigilance data lifecycle remain limited. This study systematically analyzes bias and fairness issues in FAERS using the bias framework proposed by Mehrabi et al. and evaluates their impact on ADR signal detection. Five representative pharmacovigilance case studies, AVANDIA, TYSABRI, ZELNORM, WARFARIN, and REVATIO, were examined using FAERS data from 2004Q1 to 2019Q1. We analyzed demographic distributions, outcome severity patterns, subgroup-specific signal detection results, and seven widely used disproportionality measures, including ROR, PRR, MHRA, BCPNN, MGPS, SPRT, and Yule's Q. The results reveal that eleven of nineteen bias categories described in the Mehrabi framework are present in FAERS, and the Data-to-Algorithm stage exhibits the highest concentration of bias, containing six of seven identified bias types. Empirical analyses demonstrate that representation bias, aggregation bias, measurement bias, omitted variable bias, and evaluation bias can substantially alter detected safety signals. These findings demonstrate that fairness considerations are critical for reliable pharmacovigilance and suggest that future ADR signal-detection systems should incorporate bias-aware data processing, subgroup evaluation, and fairness-oriented validation strategies.",
+    "authors": [
+      "Yu-Sian Ge",
+      "Wen-Yang Lin"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28322",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 3,
+    "tldr_zh": "针对FAERS偏见与公平性问题，提出用Mehrabi框架分析五案例，发现偏见显著影响信号检测。"
+  },
+  {
+    "id": "2612.28257",
+    "title": "Semi-Supervised Multimodal Medical Classification Using Ensembles of Verifiers",
+    "abstract": "Multimodal (MM) learning can improve medical classification by combining complementary information from different data sources, but its performance is often limited by the availability of reliable labels. We propose a semi-supervised MM classification framework based on ensembles of verifiers. A small labeled subset is used to train simple linear classification heads on fixed pretrained feature extractors from different modalities and backbone architectures, producing multiple modality-specific verifiers. Their outputs are then combined using semi-supervised and unsupervised ensemble methods, including variants of FUSE that estimate verifier reliability from prediction statistics without requiring ground-truth labels during ensembling. We evaluate the framework on MM breast cancer (BC) imaging data comprising ultrasound (US) and mammography (MG). Two binary tasks are considered: normal versus abnormal, where abnormal includes benign and malignant findings, and malignant versus nonmalignant, where the latter combines normal and benign cases. The proposed framework achieves performance close to fully supervised references while using substantially fewer labeled samples. FUSE-based methods dominate the best-performing configurations for both classification tasks, with diversity-promoting variants providing particular benefits for malignancy detection. We further show that explicitly promoting target conditional independence is particularly beneficial for the more challenging malignancy task. Analysis of the resulting ensemble weights provides interpretability by revealing the relative contribution of individual verifiers and modalities.",
+    "authors": [
+      "Yhonatan Kvich",
+      "Safit Levy",
+      "Adi Wegerhoff",
+      "Ahuva Grubstein",
+      "Eli Atar",
+      "Yonina C. Eldar"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "eess.IV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28257",
+    "tags": [
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🖼️ 多模态医疗",
+    "medical_score": 3,
+    "tldr_zh": "针对标签稀缺的多模态医学分类，提出验证器集成的半监督框架，在乳腺影像上以少标签接近全监督且可解释。"
+  },
+  {
+    "id": "2612.28021",
+    "title": "Benchmarking the Upright CT in the World First Clinical Ultra-Compact Upright Proton Therapy System",
+    "abstract": "Purpose: To characterize imaging, mechanical, and proton-specific performance of Marie upright CT integrated into a clinically operating ultra-compact upright proton therapy system. Methods: Commissioning included CTDI measurements, mechanical testing of scanner, 6DOF platform, and chair, and isocenter alignment during chair rotation. Eight ACR phantom scans assessed longitudinal image quality. Catphan 504 scans evaluated scanner-tilt effects and compared upright CT with GE and Siemens supine CTs. The upright HU-to-SPR calibration, derived using a CIRS 062M phantom, was compared with both supine CT curves. CT-derived water-equivalent thickness (WET) was compared with 227-MeV proton range-shift measurements in ex-vivo tissues and tissue-like phantoms. Results: At 120kVp, upright CTDI was 21.45 mGy (head) and 10.54 mGy (abdomen). Mechanical performance met AAPM TG-66 criteria. Imaging-to-radiation isocenter offsets were 1.00 and 0.84 mm at 0- and 5-deg backrest angles, respectively. Across longitudinal ACR scans, all image quality metrics passed the vendor-specified criteria except that CNR was slightly below 1.0 in 2/8 scans, and polyethylene HU exceeded the acceptance limit in 6/8. Catphan evaluation showed comparable image quality among Marie upright, Siemens, and GE CT except Marie upright CT showed slightly worse low-contrast resolution. With scanner tilting from 0- to 10-deg,>5% changes in HU values were observed for polystyrene and low-density polyethylene inserts in Catphan. Upright SPRs agreed with both supine CT curves within 5% over -750 to 2000 HU. Absolute WET differences were <3% for ex-vivo tissues and bone-like phantoms, and up to 8.27% for lung-like phantoms. Conclusions: These findings support non-thoracic proton simulation, planning, and image guidance with Marie upright CT. Low-contrast detectability and SPR through lung warrant further evaluation.",
+    "authors": [
+      "Zhuoran Jiang",
+      "Samuel Graham",
+      "Adam Johansson",
+      "Veng Jean Heng",
+      "Xianjin Dai",
+      "Susan M Hiniker"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "physics.med-ph"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28021",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 3,
+    "tldr_zh": "针对直立质子系统CT性能不明，提出影像、机械与质子射程评估，取得非胸部应用验证结果，但低对比与肺区待验证。"
+  },
+  {
+    "id": "2612.29373",
+    "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+    "abstract": "Echocardiography is central to assessing cardiac structure and function. Large collections of clinical echocardiograms enable the development of foundation models through self-supervised learning. However, learning representations that capture both clinically meaningful structural features and myocardial motion remains challenging because these complementary aspects require modeling distinct spatial and temporal patterns. We introduce CARDIO, an echocardiography foundation model trained using a novel self-supervised paradigm that decouples spatial and temporal representation learning into separate stages. We pretrained CARDIO on 536K echocardiograms from 15K patients without diagnostic labels or text reports and evaluated it across seven downstream tasks. CARDIO outperformed existing echocardiography foundation models pretrained on substantially larger datasets with weak supervision. On two clinically challenging diagnoses, differentiating acute myocardial infarction (AMI) from takotsubo syndrome (TTS) and detecting atrial septal defect (ASD), fine-tuning CARDIO achieved cross-validated AUROCs of 0.851 and 0.819 respectively, compared with 0.817 and 0.809 for the best existing foundation models.",
+    "authors": [
+      "Xiyuan Wei",
+      "Siqi Guo",
+      "Fahim Ahmed Zaman",
+      "Yuyi Chen",
+      "Xiaodong Wu",
+      "Kan Liu"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.29373",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 2,
+    "tldr_zh": "针对超声心动图难兼顾结构与运动表征，提出解耦时空自监督模型CARDIO，在无标签预训练下优于现有基础模型。"
+  },
+  {
+    "id": "2612.29308",
+    "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+    "abstract": "Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline. The George B. Moody PhysioNet Challenge 2026 asked teams to predict mild cognitive impairment, Alzheimer's disease, or dementia one to six years after a clinical PSG. Submissions were evaluated using age-conditioned AUROC (AC-AUROC) on data from a held-out institution. Identical data and evaluation across teams enabled comparison of modeling choices. We analyzed 41 submissions by tracing training and inference code with large language model assistance and manual verification. A 26-item rubric captured architecture, training objectives, signal and annotation inputs, and demographics. A five-class architectural taxonomy explained 26% of performance-rank variance, and we profiled 700 library calls. Teams combining classical machine learning with custom neural networks, without pretrained foundation models, achieved the highest AC-AUROC (mean 0.70 vs. 0.61-0.65; FDR-adjusted q = 0.018). Custom representation learning had the strongest positive association with performance (FDR-adjusted q = 0.002), whereas frozen foundation models showed no detectable association. Electrooculography input was negatively associated with performance, potentially reflecting broad multimodal input without an effective integration strategy. Fusion modeling with ECG or EMG was positively associated with performance. Similarity in library calls tracked similarity in performance (Mantel r = 0.20; p = 0.002). The best submissions achieved AC-AUROC below 0.75, suggesting that a single night of PSG contains information associated with future cognitive impairment but may not yet support reliable screening.",
+    "authors": [
+      "Xavier A Velez",
+      "Audrey Weigle",
+      "Qichen Li",
+      "Zuzana Koscova",
+      "Haoqi Sun",
+      "Shenghan Wen"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "q-bio.QM",
+      "cs.LG",
+      "eess.SP"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.29308",
+    "tags": [
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🖼️ 多模态医疗",
+    "medical_score": 2,
+    "tldr_zh": "针对睡眠监测认知损害筛查，提出比较41份提交与建模选择，取得自定义表征优于冻结基础模型、单晚监测尚难可靠筛查的结果。"
+  },
+  {
+    "id": "2612.28378",
+    "title": "A Benchmark for Compact Aerial Face Recognition Across Acquisition Days",
+    "abstract": "We investigate how well compact models recognize faces recorded from unmanned aerial vehicles on different days. We introduce a benchmark with fixed training, calibration, and test sets on P-DESTRE and evaluate the transfer of verification thresholds to DroneFace. We compare ZACH-ViT and its geometric extension, hZACH-ViT, with compact multiple-instance learning models and models developed for face recognition. We trained ZACH-Linear, originally developed for low-data medical imaging, and a scaled MobileFaceNet on the same aerial face crops. With approximately 0.25 million parameters each, the two models achieved similar mean cross-day Rank-1 rates on P-DESTRE (2.38% and 2.26%, respectively, compared with 1.25% for uniform random ranking). Both models remained below 4% Rank-1 when enrollment and probe images came from separate recordings on the same day. At a calibration target of 1% false match rate (FMR), fine-tuning the released EdgeFace-XXS model reduced the false non-match rate (FNMR) on P-DESTRE but lowered Rank-1 on DroneFace. On a Xeon CPU, ZACH-Linear required one fifth of the storage of EdgeFace-XXS and had lower median latency from crop decoding through gallery search, with similar 95th-percentile latency. Rank-1 varied more across EdgeFace-XXS training regimes than between the two smaller models.",
+    "authors": [
+      "Athanasios Angelakis",
+      "Marta Gomez-Barrero"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28378",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对紧凑模型跨天无人机人脸识别难，提出P-DESTRE基准评测，取得跨天识别率约2%与小模型低存储低延迟结果。"
+  },
+  {
+    "id": "2612.28180",
+    "title": "IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR",
+    "abstract": "Virtual agents in Extended Reality (XR) increasingly need to interpret human movement, respond to language and scene context, and produce embodied actions under real-time and computational constraints. This paper presents IMA-XR, a conceptual architecture and research agenda for interactive motion agents based on Small Foundation Models (SFMs) and continual personalization. Building on an initial XR motion-agent architecture and offline prototype, IMA-XR generalizes the system perspective by integrating multimodal capture, scene-aware reasoning, motion-language processing, hybrid modular memory, and embodied execution in a closed interaction loop. It outlines a continual-learning design that combines retrieval-based in-context adaptation with parameter-efficient in-weight learning, and discusses proactive clarification and contact-aware physical interaction as architectural capabilities. Four application scenarios, sign-language assistance, humanoid robotics and assembly, industrial ergonomics, and healthcare, illustrate the intended scope. Finally, the paper proposes evaluation dimensions for motion-language quality, scene and contact consistency, real-time performance, continual adaptation, and user-centered effectiveness. The contribution is architectural and conceptual: a complete implementation and empirical validation of the integrated framework remain future work.",
+    "authors": [
+      "Bertram Taetz",
+      "Janki Dodiya",
+      "Armin Grasnick",
+      "Gabriele Bleser-Taetz"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.HC"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28180",
+    "tags": [
+      "🤖 Agent",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 1,
+    "tldr_zh": "针对XR运动代理实时交互与持续个性化需求，提出IMA-XR终身学习模块化架构，取得医疗场景的概念框架与评估思路。"
+  },
+  {
+    "id": "2612.28106",
+    "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+    "abstract": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.",
+    "authors": [
+      "Harsh Pare",
+      "Naman Jain",
+      "Jayakrishna Sahit Patnala",
+      "Sachin Kumar Singh",
+      "Siddharth Batra"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG",
+      "cs.SD"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28106",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对语音AI呼叫决策丢失声学线索且音频大模型成本高延迟大，提出DECIDE基准，取得音频决策模型评测能力。"
+  },
+  {
+    "id": "2612.29399",
+    "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+    "abstract": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce CRISP, a Controlled Reasoning Intervention with a Style-matched Perturbation. One generator writes a semantics-preserving control and a targeted semantic perturbation at approximately matched length and style. The ratio of the accuracy drop to the control's accuracy above chance has reference points at 0 and 1 and needs no baseline. Replay validity requires this replay to reproduce the model's answer. Intervention validity requires the perturbation to lower an evaluator's answer recovery. Both criteria apply to any teacher-forced intervention. Across 15 models and 9 benchmarks at a 128-token answer budget, 30/135 pairs fail replay validity and 26 more fail intervention validity. At a 4,096-token budget, we decode 22 of the failing pairs a second time. All 22 pass replay validity. So the criterion detected an answer budget that was too small. Under the small budget, the truncation baseline is negative on 6 of the failing pairs. On the pairs that fail intervention validity, the perturbation changed the recoverable answer on 28% of the checked items per pair, with an effect of 0.605 on these items. On pairs that pass both criteria, the share was 55% and the effect was 0.746. In a test on 16 such pairs of 4 models, removing the answer statements from the chains reduced the clinical estimates by 45%. At the cost of one teacher-forced condition and 3 evaluator calls per checked item, a study can establish that its numbers are interpretable before using them.",
+    "authors": [
+      "Soroosh Tayebi Arasteh",
+      "Andreas Maier",
+      "Daniel Truhn"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.29399",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对干预式思维链忠实度评估中重放与干预有效性常未验证的问题，提出CRISP控制扰动与双重校验，取得识别不可解释结果的效果。"
+  },
+  {
+    "id": "2612.28738",
+    "title": "A Foundation Model for Small-Molecule Annotation from Tandem Mass Spectra",
+    "abstract": "Tandem mass spectrometry (MS/MS) is the main route to small-molecule identification in untargeted studies, yet most spectra remain unannotated, and each step of annotation (spectral library search, molecular formula, structure retrieval, structure generation and spectrum prediction) relies on a separate model. Here we present MS2FM, a foundation model that writes a spectrum, its molecular formula, a molecular fingerprint and the molecular structure as aligned tracks of one token sequence. A single Transformer performs each task by reading some tracks and writing another, specialized by small task adapters. Trained without spectra of test molecules or their close analogs, MS2FM ranks the correct structure first for 45.1% of MassSpecGym test spectra when the formula is known, and for 60.3% when candidates are selected by mass with its own formula annotation as a prior. At 90% precision it annotates 19.4% of the test spectra. Without a candidate list it generates the correct structure for 8.2% of spectra, and when part of the structure is known, as for a metabolite of a known drug, for 16-69% of molecules, and for 36-61% in the settings tested without the molecular formula. Formula annotation built on its spectral embeddings is correct for 68.1% of spectra with measured precursor masses. At each step except spectrum prediction, MS2FM is more accurate than the strongest compared method evaluated on the same test spectra, so a single model can cover the whole annotation chain.",
+    "authors": [
+      "Xujun Che",
+      "Xiuxia Du",
+      "Depeng Xu"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28738",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 1,
+    "tldr_zh": "针对MS/MS小分子注释依赖多模型，提出统一token序列的MS2FM基础模型，取得多数步骤优于对照并覆盖注释链。"
+  },
+  {
+    "id": "2612.28510",
+    "title": "QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation",
+    "abstract": "Retrieval-Augmented Generation has rapidly emerged as a cornerstone for grounding Large Language Models (LLMs) in domain-specific knowledge. In this context, query-focused retrieval over related documents requires selecting content that is both relevant to a user query and minimally redundant, so that a bounded context window is not spent on near-duplicates. This paper investigates whether quantum and quantum-inspired reranking mechanisms can improve this relevance--redundancy trade-off, and at what computational cost. We frame our approach within a query-focused, multi-document summarisation task and propose a retrieve-then-rerank pipeline that retrieves candidate passages and reranks them using four alternatives: 1) a BGE-based baseline without explicit redundancy control; 2) Classical MMR; 3) QMMR-pure, which estimates similarities with a SWAP test; and 4) QMMR-inspired, which represents the selected set as a density matrix. The selected passages are then used either directly, as an extractive summary, or as context for an LLM to generate an abstractive summary. Experiments across six summarisation datasets covering biomedical, news, scientific, and opinion domains show that all redundancy-aware strategies reduce semantic redundancy with respect to the relevance-only baseline, by up to 35.9% in the extractive setting and up to 46.5% in the abstractive one, at the cost of a moderate drop in BERTScore. QMMR-pure yields the lowest redundancy and the best quality--redundancy balance on the news datasets in the extractive setting, whereas Classical MMR loses the least quality in most settings and offers the best balance in most abstractive ones. Redundancy-aware reranking is most beneficial in extractive settings, while LLM generation naturally mitigates redundancy in short abstractive summaries.",
+    "authors": [
+      "Mónica Sánchez-Bellido",
+      "Juan Pablo Consuegra-Ayala",
+      "Rafael Muñoz",
+      "Elena Lloret"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CL",
+      "cs.IR"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28510",
+    "tags": [
+      "🔍 RAG"
+    ],
+    "primary_tag": "🔍 RAG",
+    "medical_score": 1,
+    "tldr_zh": "针对检索增强生成中的冗余检索，提出量子启发重排控制冗余，降低语义冗余并改善相关性与冗余权衡。"
+  },
+  {
+    "id": "2612.28504",
+    "title": "One prediction, many explanations: evolutionary multi-objective evidence search over discourse units for suicide-risk detection",
+    "abstract": "Detectors of suicide risk in social-media posts must justify their output with evidence that reflects what the model uses. Most explanation methods return a single fixed-size explanation and are rarely compared at equal cost with search-based alternatives. We formulate evidence extraction for an ordinal four-level risk detector as tri-objective search over elementary discourse units (EDUs), minimizing insufficiency, incomprehensiveness and size, and solve it with multi-objective evolutionary algorithms. Units are removed through the attention mask, and counterfactual training limits out-of-distribution effects. Because posts are short (median eight EDUs), the exact Pareto front serves as ground truth for 83% of them. On 150 held-out Reddit posts, the non-dominated sorting genetic algorithm II (NSGA-II) and the sparse multi-objective evolutionary algorithm SparseEA obtained the highest hypervolume. Where enumeration fits the budget, NSGA-II recovered the exact front. Beyond it, NSGA-II outperformed local interpretable model-agnostic explanations (LIME) and parallel local search (PLS) by 0.03-0.07, a gap that PLS closed only on the longest posts with eight times the budget. With counterfactual training, 65% of the posts with an exact front admitted at least two near-disjoint minimal sufficient explanations (47% without), and explanations closer to expert annotations remained sufficient but less comprehensive. On 100 long reviews from the Movies task of the ERASER (Evaluating Rationales And Simple English Reasoning) benchmark, SparseEA outperformed both NSGA-II and LIME. Pareto fronts over discourse units thus offer faithful, inspectable evidence for suicide-risk detectors, although their clinical value remains untested.",
+    "authors": [
+      "Víctor Ramos-Osuna",
+      "Raúl Lara-Cabrera",
+      "Alberto Díaz-Álvarez"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.CL",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28504",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对自杀风险检测需可信证据，提出话语单元多目标进化搜索，取得优于LIME等基线的可检查帕累托解释。"
+  },
+  {
+    "id": "2612.28334",
+    "title": "The Language of Open Peer Review: A Longitudinal Stylometric Analysis of Reviewer Identity and Post-publication Impact",
+    "abstract": "Open Peer Review is essential to Open Science, but it is still unclear how reviewer identity disclosure affects evaluative language, how it changes over time, and what happens after publication. We examine every peer-reviewed report that BMC Medicine publishes between 2003 and 2025. We employ longitudinal, regression, and mixed-effects models to characterise reviews across eight linguistic dimensions (such as sentiment, diplomacy, depth, and readability) using computational stylometry and natural language processing. The findings show that reviewer identification has little influence on language use. Although authorial commitment and positive sentiment are marginally higher in signed reviews, these differences vanish when manuscript-level heterogeneity is considered. Linguistic changes are driven by revision dynamics rather than reviewer transparency, as evidenced by the strikingly identical trajectories across signed and anonymous reviews throughout revision rounds. Longer, more tactful, and syntactically simpler reviews at the manuscript level have a little positive correlation with later scholarly attention. Reviews grew lengthier, more optimistic, and more tactful throughout the course of the 23 years, but readability stayed constant. All things considered, reviewer transparency can be put into practice without significantly changing reviewer discourse or evaluation quality.",
+    "authors": [
+      "Pablo Dorta-González",
+      "Alejandro Rodriguez-Caro",
+      "María Isabel Dorta-González"
+    ],
+    "published": "2026-12-17",
+    "categories": [
+      "cs.DL",
+      "stat.AP"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.28334",
+    "tags": [
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "📚 综述 / Survey",
+    "medical_score": 1,
+    "tldr_zh": "针对开放评审署名影响语言与出版后影响不明，提出计算文体学纵向分析，取得署名影响有限、透明化不显著改变评审质量的结果。"
+  }
+]
