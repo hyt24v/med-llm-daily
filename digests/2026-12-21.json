@@ -1,0 +1,501 @@
+[
+  {
+    "id": "2612.30658",
+    "title": "CombiCast: Human-in-the-Loop Multi-Agent Decision Support for Combination-Therapy Partner Selection",
+    "abstract": "Choosing drug combinations requires evidence on efficacy, safety, feasibility, and suitability for the intended patients, drawn from papers, trial registries, and labels. We present CombiCast, a human-in-the-loop decision-support application that discovers, evaluates, and prioritizes potential combination partners for a user defined treatment backbone within a specified clinical context. Its multi-agent design represents complementary perspectives involved in pharmaceutical development, including scientific, translational, clinical, safety, regulatory, statistical, and development-strategy review. In the end-to-end multiple-myeloma case, agents assessed candidate combination partners across four discussion phases, linking assessments to source records and preserving rationales, disagreements, and evidence gaps. A fixed-rule Chair combined these assessments into ranked research priorities, with isatuximab and daratumumab prioritized as partners for carfilzomib-dexamethasone while unresolved patient-selection and drug-interaction questions remained visible for user review. Across 32 runs in eight cancer-treatment contexts, the generalist reproduced the peer-review team's full ordered shortlist in five of eight cases using 12-13% of the team's input-plus-output tokens. Specialist agents additionally contributed trial-planning analyses, including event-count estimates and missing planning inputs. Qualitative review by two independent clinical reviewers identified limitations in development novelty, clinical relevance, and missing considerations, underscoring the need for expert scrutiny of generated priorities.",
+    "authors": [
+      "Youhan Lee",
+      "Jongmin Sung",
+      "Yehlin Cho",
+      "Minha Hwang",
+      "Eugene J. Carragee",
+      "Kathy Ruppel"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30658",
+    "tags": [
+      "🤖 Agent",
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 11,
+    "tldr_zh": "针对联合用药伙伴选择证据整合问题，提出人类参与多智能体决策支持系统，取得低成本复现部分专家排序并保留证据分歧的意义。"
+  },
+  {
+    "id": "2612.30445",
+    "title": "RIGI-1: Hill-Climbing Medicine",
+    "abstract": "We present RIGI-1, a 122B-parameter assistant for healthcare professionals that rivals frontier models. Across nine medical benchmarks, seven of them public, RIGI-1 scores 72.9 on average, up from 64.4 for its base model, Qwen3.5-122B, and within 1.4 points of GPT-6.1 Sol, the highest-scoring model in our evaluation. RIGI-1 has the highest mean score among the open-weight medical models we evaluate, including one several times its size. On MEDEC, NOHARM, AgentClinic and SCT-Public, it scores highest of all models evaluated. Its estimated serving cost per token is about one-fifteenth of the API price for GPT-6.1 Sol. To obtain a reliable training signal for the complex, open-ended work of healthcare professionals, we develop a pipeline that turns simulated patient records, clinical guidelines and existing datasets into automatically scored tasks. Together with healthcare professionals, we design 53 task families with more than 500,000 distinct tasks. They range from calculating a risk score and drafting a clinical note to flagging an unsafe dose unprompted and reasoning over the full record of a patient. We train RIGI-1 on these tasks over eight rounds of agentic reinforcement learning, interleaved with policy distillation.",
+    "authors": [
+      "Saikiran Akkapaka",
+      "Elias Baumann",
+      "Bogdan Danciu",
+      "Imant Daunhawer",
+      "Joost van Doorn",
+      "Alice Driessen"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30445",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 10,
+    "tldr_zh": "针对复杂医疗任务训练信号不足，提出自动评分任务、强化学习与蒸馏，取得接近前沿模型且成本更低的结果。"
+  },
+  {
+    "id": "2612.30413",
+    "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
+    "abstract": "LLM doctors are increasingly popular due to their accessibility, speed and low cost. However, most benchmarks evaluating them are exam-style MCQs - where the full case history is available ab initio and 4 options are provided. Whereas, in the real clinics, patients arrive with an initial complaint, and clinicians ask questions to uncover key case information to make a diagnosis i.e. a multi-turn conversation. Several works examine the drop in performance from exam-style benchmarks to realistic multi-turn settings without 4 answer choices (i.e. free text evaluation). Recently, Multi-agent clinical LLM frameworks, which mimic a hospital -- with various agents specializing in different fields of medicine -- have emerged as the new standard for LLM medical diagnosis. However, Multi-agent frameworks have only been evaluated on exam-style benchmarks. Remedying this, we measure the deterioration of single and multi-agents when switching from these benchmarks to the realistic multi-turn free text setup across $1{,}389$ cases ($1{,}269$ MedQA and $120$ NEJM). Importantly, both frameworks are given the same limit on the number of questions they can ask. On MedQA, single-agent frameworks drop from $85.0\\%$ to $39.8\\%$, multi-agents drop from $84.6\\%$ to $46.4\\%$. This reduction in deterioration is backed by the higher fraction of patient facts uncovered through conversations. While the gap has reduced in multi-agent frameworks, it is still significant. To this end, we propose techniques including better architectures (the hub) and applying post-training techniques through GRPO-RLVR (left for future work) to improve the doctor's question asking abilities.",
+    "authors": [
+      "Aniruddha Mukherjee",
+      "Adithya Ubaradka",
+      "Hrishikesh Haritas"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.CE"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30413",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 10,
+    "tldr_zh": "针对临床大模型多轮问诊评测不足，提出hub架构并拟用GRPO-RLVR优化提问，揭示多智能体降幅更小但差距仍大。"
+  },
+  {
+    "id": "2612.30831",
+    "title": "When Less Generalizes Better: Walking Speed, Motion Representations and Clinical Meaning in Cross-Cohort Gait Grading",
+    "abstract": "Rich motion representations have expanded the possibilities of automated clinical gait assessment, yet their value for generalization across heterogeneous clinical cohorts remains unclear. We investigate the relationship between representation complexity, cross-cohort predictive performance and clinical measurement using four CARE-PD cohorts comprising 2,953 walks from 110 participants. A four-grade predictor based solely on walking speed achieved an official CARE-PD macro-F1 of 0.544, exceeding reported scores for several advanced approaches, including STRIDE (0.4425) and the concept-only BioGait classifier (0.502), in descriptive benchmark comparisons. In the primary three-grade analysis of 2,908 walks from 107 participants, matched leave-one-cohort-out evaluation with source-only model selection yielded a macro-F1 of 0.596 for walking speed alone and 0.412 when combined with pose summaries (paired difference -0.183, 95% CI [-0.240, -0.127]). This pattern persisted across established motion architectures, advanced biomechanical descriptors, hyperparameter searches and complementary performance metrics. Our movement-product analysis established the robustness of the primary finding to speed-source substitution while revealing the influence of upstream motion processing on cross-cohort performance. Clinical-label provenance further revealed that 781 walks in BMCLab corresponded to 42 clinical rating cells, demonstrating the importance of aligning predictive evaluation with the underlying clinical measurement unit. Together, these findings establish walking speed as a strong empirical reference for clinical gait grading and highlight the importance of transferable predictive information, movement-data provenance and the clinical meaning of prediction targets for cross-cohort generalization.",
+    "authors": [
+      "Ali Amini",
+      "Irfan Abbas",
+      "Ameer Hamza",
+      "Ali Beikmohammadi",
+      "Rytis Maskeliūnas",
+      "Robertas Damaševičius"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30831",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 9,
+    "tldr_zh": "针对跨队列步态分级中复杂运动表征泛化不明，提出以步行速度为基准评估，发现速度预测更稳健且复杂表征未必提升。"
+  },
+  {
+    "id": "2612.30321",
+    "title": "Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model",
+    "abstract": "We show that a frozen generalist multimodal language model (e.g., GPT) can solve 3D brain MRI segmentation and classification out of the box, without task-specific training, labeled examples, or external medical predictors. Rather than predicting voxel maps or diagnoses directly from raw images, we give the model a 3D volume and a Python interpreter inside a simple offline sandbox, where it inspects 2D slices, writes and executes classical 3D image-processing code, and visually checks its outputs. In effect, it solves each scan by synthesizing a case-specific analysis program at test time. Across nine public brain MRI benchmarks, this zero-shot approach matches or outperforms four 3D MRI foundation models and supervised baselines on most tasks, and naturally adapts to an external postoperative glioma cohort lacking contrast-enhanced scans where fixed multi-sequence networks degrade. Analyzing the generated programs and errors reveals that fine-grained subregion classification can remain challenging even when targets are accurately localized, and motivates a simple adaptive controller that substantially cuts inference cost while preserving error recovery on difficult scans. More broadly, these findings point to an alternative paradigm for medical image analysis: using generalist models to revisit classical image processing on demand, rather than training specialist discriminative networks for every new task. The code is publicly available at https://github.com/fdu-farm/Generalist-MRI.",
+    "authors": [
+      "Shuting Xu",
+      "Weidong Guo",
+      "Yangyang Li",
+      "Bingyan Li",
+      "Meng Wang",
+      "Lei Liu"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30321",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 7,
+    "tldr_zh": "针对三维脑MRI任务需专门训练，提出冻结多模态LLM在沙箱编写执行图像处理代码，取得九基准持平或超越并适配新队列的意义。"
+  },
+  {
+    "id": "2612.30310",
+    "title": "PathDense: Dense Morphological Representation Learning for Histopathology Foundation Models",
+    "abstract": "Pathology foundation models have achieved strong trans ferability in computational pathology, especially for ROI and WSI-level semantic tasks. However, dense histopathol ogy tasks require more than global semantic abstraction: they depend on fine-grained morphological features that pre serve local structures, tissue boundaries, and spatial orga nization. We identify this mismatch as the dense morphol ogy gap, where strong global representations do not neces sarily lead to strong dense morphological transfer. To ad dress this problem, we propose PathDense, a dense-oriented pathology foundation encoder that strengthens fine-grained patch-level representation learning while maintaining global pathology semantics. PathDense uses patch-size-8 tokeniza tion, token-role specialization, and cross-patch-size distilla tion with patch-size-aware overlap-weighted alignment, a bal anced summary loss, and EMA-based spatial consistency. Across 18 histopathology segmentation datasets, PathDense improves average dense transfer over leading pathology foun dation models with coarser token grids, and further surpasses existing patch-size-8baselines,suggestingthatitsadvantageis associated not only with denser tokenization but also with im proved dense representation learning. Meanwhile, PathDense remains competitive on ROI-level classification and performs competitively on the evaluated WSI-level prediction tasks. Ablations show that fine tokenization, token-role specializa tion, spatial alignment, the balanced summaryloss,andEMA based spatial consistency jointly contribute to dense transfer. Overall, our results suggest that dense-oriented pretraining can improve segmentation transfer while retaining compet itive performance on conventional pathology representation tasks.",
+    "authors": [
+      "Yiyan Luo",
+      "Minxi Ouyang",
+      "Taojie Zhu",
+      "Jiawen Li",
+      "Weiming Chen",
+      "Tian Guan"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30310",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 8,
+    "tldr_zh": "针对病理基础模型密集形态迁移不足，提出PathDense密集导向编码器，取得多数据集分割迁移提升并保持ROI分类竞争力。"
+  },
+  {
+    "id": "2612.31046",
+    "title": "Diagnosing Medical Domain Adaptation in Vision-Language Models via Partial Information Decomposition",
+    "abstract": "Medical domain adaptation improves the performance of large vision--language models (LVLMs) on medical visual question answering (VQA), yet how adaptation changes multimodal information use remains poorly understood. We introduce MedAdapt-PID, an information-theoretic framework that decomposes decision-related information into redundant, visual-unique, textual-unique, and synergistic components. We evaluate neural BATCH and discrete BROJA, identify reliability limitations in BATCH, and adopt a discrete BROJA pipeline with parameter-sensitivity and bootstrap uncertainty analyses.We apply the framework to architecture-matched base and medically adapted LVLMs across multiple medical VQA benchmarks, comparing information composition at the final output, across transformer layers, and within prediction-correctness groups. Our results show that medical adaptation changes information composition without consistently increasing total decision-related information. On average, textual-unique information decreases while visual--textual synergy increases, with more consistent synergy increases in deeper layers and among predictions corrected by adaptation. These findings demonstrate the value of PID in complementing accuracy-based evaluation and providing insights into how medical adaptation reshapes multimodal information use in LVLM decisions.",
+    "authors": [
+      "Zeruo Yang",
+      "Chao Gao",
+      "Ting-Chih Chen",
+      "Shujian Yu"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.31046",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 6,
+    "tldr_zh": "针对医疗适配如何改变多模态信息使用不清，提出PID分解框架，发现文本独特信息减少、视觉文本协同增强。"
+  },
+  {
+    "id": "2612.30989",
+    "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+    "abstract": "Large language models are increasingly deployed as collaborative partners in the clinical domain, supporting clinicians through interaction. Yet their evaluation often relies on MedQA-style benchmarks that assess LLM knowledge in non-interactive, standalone settings. This evaluation-deployment gap raises a question: does an LLM's standalone performance reflect its ability to support clinicians through interaction? Across 20 LLMs, we observe large performance drops in deployment-like interactions, even on cases that the LLMs can solve in standalone settings (e.g., Claude-Opus-5 exhibits an 11.4% drop in decision accuracy). This shows that standalone evaluation alone is not sufficient to anticipate LLMs' failures in deployment. To address deployment-time failures before deployment, we introduce MedCOBE, a simulation sandbox that evaluates LLMs via deployment-like clinician-AI interactions. MedCOBE quantifies LLMs' interaction behavior: ability to properly react to clinician input in interaction, while isolating failed behavior from knowledge limitations. The MedCOBE score correlates more strongly with collaboration outcomes than standalone accuracy does (rho = 0.820 vs. 0.409). Moreover, MedCOBE produces behavioral profiles that reveal each LLM's interaction tendencies associated with failed collaboration, i.e., frequent sycophancy towards incorrect clinician hypotheses or obstruction of correct ones. We further show that these profiles can enable targeted mitigation of collaboration failure at both model and system levels, establishing MedCOBE as both an evaluation design and an actionable insight for safer deployment in clinical contexts.",
+    "authors": [
+      "Kai Tzu-iunn Ong",
+      "Juhyun Park",
+      "Eun Young Choi",
+      "Seung-won Hwang",
+      "Daye Nam",
+      "Jinyoung Yeo"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30989",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 7,
+    "tldr_zh": "针对独立评测难预测临床模型交互失败，提出模拟沙盒量化医生AI协作行为，取得更强相关性并支持针对性缓解。"
+  },
+  {
+    "id": "2612.30917",
+    "title": "Beyond AI for Software Engineering: When Agent Skills Leave the Codebase",
+    "abstract": "Generative AI reaches people as patients, clients, and citizens, and software agents extend what it does for them through skills: natural-language instruction files that tell an agent what to do and when. The skill format was designed for software engineering (SE) tasks and carries none of the review that SE applies to code, yet millions of skill files have appeared on GitHub, and which domains they serve is unknown. If skills encode procedures from medicine or law, the format has reached people who hand professional tasks to agents and who may not be able to check what a skill instructs. We select 253,002 skills from the GitSkills dataset with a domain-keyword filter, classify them into the OECD Fields of Research and Development with zero-shot large language model prompting validated against manual annotation, and compare how widely skills in each field are copied and how often they are revised. We find that (i) 40.8% of these keyword-selected skills target professional domains outside SE, led by the social sciences, followed by the humanities, medicine, and the natural sciences; (ii) these skills resemble SE skills in structure but, in most fields, are copied to more repositories and revised less often; and (iii) medical skills are the least revised of any field. Skills on GitHub thus carry procedures from professional domains in a format that records no domain review. The format and the practices that could govern it both belong to software engineering; the review must come from the professions.",
+    "authors": [
+      "Matteo Vaccargiu",
+      "Giuseppe Destefanis",
+      "Daniel Graziotin"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.SE",
+      "cs.AI",
+      "cs.CY"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30917",
+    "tags": [
+      "🤖 Agent",
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 3,
+    "tldr_zh": "针对代理技能进入专业领域但缺审查，提出关键词筛选与大模型分类分析，取得医学技能广泛复制但修订最少的结果，提示需专业审查。"
+  },
+  {
+    "id": "2612.30914",
+    "title": "Toward LLM-PROMs: Reconstructing Standardized Vision Health Questionnaire Scores from Open-Ended Human-AI Dialogues",
+    "abstract": "Patient-reported outcome measures (PROMs) capture the patient's perspective on their health, but their repetitive, static questionnaire format burdens patients and limits compliance. We investigate LLM-PROMs, where an LLM conducts a free-form, personalized interview in place of fixed questionnaire items, and study whether standardized PROM scores can be reconstructed from the resulting dialogue. Focusing on the NEI VFQ-25 vision-related quality-of-life questionnaire, we collect a novel dataset of 522 chatbot interviews paired with the reference questionnaire, and train regression models on frozen text-embedding representations of the dialogue to predict the composite score. We systematically compare 15 embedding models, five task instruction configurations, two regression architectures, and varying training set sizes. The strongest embedding model reaches a Pearson correlation of 0.79 at a mean absolute error of 5.98 on the 0-100 scale, with well-scaled, unbiased predictions and near-optimal performance from as few as 100 training samples. Our component-wise analysis shows that the choice of embedding model matters most, that task instructions can substantially optimize the embedding space, and that simple mean pooling suffices for the regression model. These results provide first evidence that LLM-PROMs are feasible and offer practical guidance for extending the approach to other questionnaires and domains.",
+    "authors": [
+      "Tobias Schneider",
+      "Corinna Schmalohr",
+      "Lorenz Sparrenberg",
+      "Jan Henrik Terheyden",
+      "Rafet Sifa"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30914",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 4,
+    "tldr_zh": "针对固定问卷负担重，提出LLM访谈与嵌入回归重建标准化视觉问卷分数，取得r=0.79、MAE=5.98的初步可行证据。"
+  },
+  {
+    "id": "2612.30657",
+    "title": "Agentic Proofreading for Live-Cell Microscopy Tracking",
+    "abstract": "Live-cell tracking in time-lapse microscopy is an essential task in modern biomedicine for studying cell migration, proliferation, and lineage dynamics. Yet mainstream analysis software still relies predominantly on a two-stage segmentation-then-linking pipeline. In practice, upstream segmentation errors such as merged cells, split fragments, and missed detections directly trigger downstream linking and division failures that even error-aware linking algorithms alone cannot fully resolve. Reliable tracking therefore remains a human-in-the-loop process, in which researchers iteratively retrain segmentation models, manually compare linking algorithms, and correct remaining errors by hand. To help experts reduce the tedious manual proofreading required in live-cell tracking, we introduce a vision-language model (VLM) agent framework that repairs initial tracking outputs by jointly resolving segmentation, linking, and division errors. Our contribution is three-fold. (1) Method: we build an agentic repair harness that equips a VLM with tools to actively inspect cell morphology and motion trajectories and directly correct tracking errors. (2) Benchmark: we construct a multi-collection tracking-repair benchmark to systematically evaluate how current VLMs handle tracking errors across imaging modalities and cell types. (3) Model: we fine-tune a compact open-weight VLM for local deployment that narrows the gap to proprietary frontier models and generalizes to unseen datasets. We hope this work helps close the last mile between automated cell tracking and reliable downstream quantitative interpretation in biomedical studies.",
+    "authors": [
+      "Yu Zhou",
+      "Justin Sonneck",
+      "Hang Yin",
+      "Lukas Johanns",
+      "Matthias Gunzer",
+      "Jianxu Chen"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30657",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 2,
+    "tldr_zh": "针对活细胞显微追踪误差传播与人工校对繁琐，提出视觉语言模型代理修复框架，取得降低人工校对负担并提升追踪修复效果。"
+  },
+  {
+    "id": "2612.30473",
+    "title": "Palette Augmentation: When Texture Matters for Domain Generalization in Medical Image Segmentation",
+    "abstract": "Convolutional networks trained on one image domain often fail on another. A standard answer is domain randomization, which trains networks on images whose appearance is randomized. In medical images, the leading method for domain generalization, SynthSeg, fills each region of a label map with random noise, discarding texture altogether. Yet texture is sometimes what defines the target. Medical targets come in two kinds: some, such as organs, are bounded by an anatomical interface; others, such as lesions and tumors, are defined by their appearance. We introduce Palette Augmentation, which changes the contrast of a training image by remapping the real intensities of each region around a random new mean, preserving the texture information. Our benchmark has ten tasks, four with appearance-defined targets and six with interface-bounded ones, covering 18 imaging domains across MRI and CT. To isolate texture, we compare Palette with an otherwise identical flat-fill variant, which fills each region with the new mean intensity alone. Texture helps where it defines the target: compared with the flat-fill variant, Palette raises out-of-domain Dice by 1.3 to 8.7 points on all four appearance-defined tasks, and changes it by at most 0.7 on the interface-bounded ones (p=0.008 for the difference between the two groups). Added to its strongest competitor, the augmentation pipeline AugLab, Palette significantly improves it on eight of ten tasks, and the combination significantly outperforms every competitor on six. Keeping texture improves domain generalization on appearance-defined targets and costs little on interface-bounded ones.",
+    "authors": [
+      "Paul Hoareau",
+      "Hendrik Möller",
+      "Nathan Molinier",
+      "Julien Cohen-Adad"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.CV",
+      "eess.IV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30473",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对医学图像分割域泛化常丢弃纹理的问题，提出保留区域纹理的调色板增强，提升外观目标跨域精度且几乎不损界面目标。"
+  },
+  {
+    "id": "2612.31362",
+    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+    "abstract": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatially Aware Representation, where we study representations across single modalities (2D, 3D, 4D, language, audio, etc.) and their cross-modal alignment. Part III follows the full pipeline from Perception to Generation, including perception (e.g., detection, segmentation), reasoning (e.g., symbolic, geometric, LLM-driven), and generation (e.g., scene, video, world synthesis). Part IV turns to Applications, spanning embodied agents, virtual/augmented realities, geo-spatial systems, biomedical domains, intelligent assistants, and further fields such as construction, sports, and cultural heritage. Finally, Part V, Discussions and Futures, examines what spatial intelligence requires and discusses research gaps, benchmarking, and directions for real-world deployment. By synthesizing principles from AI, cognitive science, and spatial computing, this handbook aims to serve as both a reference for researchers and a practical guide for developers. We hope it inspires work toward building agents and systems that are spatially aware, robustly generalizable, and deeply grounded in real-world interactions.",
+    "authors": [
+      "Shengqiong Wu",
+      "Yu Zhao",
+      "Tianjie Ju",
+      "Jundong Xu",
+      "Bobo Li",
+      "Jingkang Yang"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.31362",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对空间智能研究跨领域且缺乏系统梳理的问题，提出五部分综述框架，整合表示、感知生成与应用，为研究者与开发者提供参考。"
+  },
+  {
+    "id": "2612.30830",
+    "title": "Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation",
+    "abstract": "Retrieval-augmented generation (RAG) leverages external knowledge bases to enhance the quality of answers produced by large language models (LLMs). However, retrieving relevant documents from large-scale databases can be time-consuming, and existing RAG methods primarily focus on improving accuracy while often overlooking latency. In this paper, we introduce Staged Parallel Speculation (SPS), a training-free RAG framework that achieves substantial latency reduction without sacrificing answer quality. Unlike many prior approaches that rely on task-specific training or model modifications, SPS is a plug-and-play method that requires no changes to the underlying models. Our framework enables the inference and retrieval systems to run in parallel during staged retrieval, thereby eliminating frequent pauses in the inference process and significantly accelerating generation. Furthermore, at each retrieval-generation stage, SPS first uses a model to generate multiple candidate answer chunks in parallel and then selects the most reliable output based on self-consistency among the candidates, thereby further improving answer quality. Extensive experiments across multiple benchmark datasets show that SPS improves performance by 54% over Standard RAG while maintaining comparable latency and consistently surpasses training-free RAG baselines by achieving higher accuracy with at most 57% lower mean latency, while still reaching 96% of the performance of finetuning-based methods, making it a practical choice for deployment in latency-sensitive applications such as agentic systems, enterprise knowledge management, or healthcare support.",
+    "authors": [
+      "Songwei Dong",
+      "Zihan Chen",
+      "Peng Wang",
+      "Cong Shen"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30830",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent",
+      "🔍 RAG"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对RAG检索延迟高，提出免训练分阶段并行推测方法，取得准确率提升与延迟降低。"
+  },
+  {
+    "id": "2612.30687",
+    "title": "Towards fast and accurate dose calculation for Very High-Energy Electron therapy: a comparison of analytical, Monte Carlo, and AI approaches",
+    "abstract": "Background: Very high-energy electron (VHEE) beams are promising for FLASH radiotherapy (RT), combining deep penetration with potential normal-tissue sparing at ultra-high dose rates (UHDR). Clinical translation requires accurate and fast dose calculation for planning, verification and, potentially, real-time delivery control. Purpose: To benchmark the accuracy and speed of VHEE dose calculation methods and assess whether a neural network-based dose engine can be an accurate, ultra-fast alternative. Methods: An ideal pencil-beam scanning VHEE beamline (100, 150, 200 MeV) was considered. Three engines were compared: a long short-term memory (LSTM) model, applied to VHEE for the first time; an analytical pencil-beam algorithm (PBA); and a fast Monte Carlo (fast-MC) algorithm in a commercial planning system. OpenTOPAS MC served as ground truth. Evaluation included (1) single pencil beams in water phantoms with inserts of 0.001-4.54 g/cm^3 (air to titanium); (2) single pencil beams at various gantry angles in 5 head-and-neck and lung CTs; (3) full plans in 10 other patients. Accuracy was assessed by 3D gamma analysis (2%/2 mm). Results: In phantoms, fast-MC and LSTM showed median gamma passing rates above 99% (minimum 95% with metallic inserts); PBA exceeded 97%, with the lowest values near high-density inserts. In patients, fast-MC and LSTM exceeded 98% for single beams and full plans, whereas PBA deviated at steep density gradients (e.g., lung-tissue interfaces). Per pencil beam, fast-MC and PBA took about 5 s, two orders of magnitude faster than reference MC, while the LSTM took about 17 ms. Conclusions: This study benchmarks analytical, MC and neural network-based VHEE dose engines in phantom and clinical geometries. The LSTM matched MC accuracy with high computational efficiency, promising for real-time UHDR-VHEE monitoring, gating and verification.",
+    "authors": [
+      "Elena Fogazzi",
+      "Samir Shivaji Schulz",
+      "Louis Ermeneux",
+      "Andreas Bratel",
+      "Eric Landstrom",
+      "Niklas Wahl"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "physics.med-ph"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30687",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 3,
+    "tldr_zh": "针对VHEE剂量计算需快而准，提出LSTM剂量引擎并对比解析与快速蒙特卡洛，取得接近MC精度、毫秒级速度。"
+  },
+  {
+    "id": "2612.30890",
+    "title": "A four-branch contrastive learning framework for metabolite identification from tandem mass spectra",
+    "abstract": "Assigning chemical structures to metabolites measured by tandem mass spectrometry (MS/MS) is essential for drug discovery from natural samples, clinical biomarker identification, and the mapping of biochemical pathways. However, structure annotation remains difficult because a single molecular formula can correspond to hundreds of isomeric candidates, and fragmentation spectra provide only a partial view of the underlying molecule. Here we introduce QuadCoMS, a four-branch contrastive learning framework that aligns molecular and spectral representations within a shared 512-dimensional embedding space. Thanks to the joint alignment of four complementary representations and an inference-time asymmetric fusion mechanism, QuadCoMS outperforms prior retrieval methods on the standardized MassSpecGym formula-constrained benchmark, achieving Recall@1 of 25.9%, Recall@5 of 53.8%, and Recall@20 of 78.4% on the held-out test split. Furthermore, encoding spectra via a data-driven peak vocabulary rather than precursor-dependent subformulae eliminates the need for prior chemical formula annotations. Systematic analysis of the 512-dimensional latent space demonstrates that the cross-modal modality gap is a structured geometric displacement that collapses under deterministic Procrustes alignment. To illustrate the potential of the model, we show that QuadCoMS reliably recovers the correct isomer among up to 256 formula-matched candidates and outline how its continuous spectral embeddings provide a direct conditioning signal for de novo generative molecular graph models beyond fixed-database retrieval.",
+    "authors": [
+      "Manuel Ruiz-Botella",
+      "Jordi Capellades",
+      "Roger Giné",
+      "Oscar Yanes",
+      "Marta Sales-Pardo",
+      "Roger Guimerà"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "q-bio.QM"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30890",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 2,
+    "tldr_zh": "针对MS/MS代谢物结构鉴定难，提出四分支对比学习对齐分子与谱嵌入，取得检索召回率提升并免分子式标注。"
+  },
+  {
+    "id": "2612.30779",
+    "title": "Anchoring Meaning, Controlling Linguistic Realization: Healthy-Control Mixing for Wernicke-Associated Transcript Generation",
+    "abstract": "Controlled pairs of healthy and aphasic responses to the same question are useful for testing clinical NLP tools and building teaching examples in speech-language pathology (SLP), without recording new patients for every scenario. However, making a language model merely sound aphasic is not real control. A model can fake disfluency simply by dropping key facts or drifting off topic. To evaluate both meaning and style separately, we formulate paired conditional control: given one interviewer question, the model generates both a healthy-control (H) response and a Wernicke-labeled (W) response. Under strictly matched LoRA training budgets, we find a counterintuitive result: replacing 20% of W training data with H data (W:H=4:1, the strongest of our three tested ratios) outperforms 100% W-only training on W generation itself. On held-out speakers, Mix 4:1 raises W BERTScore F1 by +.044, paired content preservation by +.038, and condition separation by +.107. It also beats a matched-budget W/W control and replicates across LLaMA 3 8B, Qwen3.5-9B, and Ministral-8B. Blinded SLPs likewise rate Mix 4:1 outputs higher in semantic accuracy, closer to authentic W speech patterns, and lower in potential harm. These findings support semantic anchoring as a working hypothesis, where H and W denote text-only corpus streams rather than personal diagnoses.",
+    "authors": [
+      "Yuming Zhuang",
+      "Jingyu Zhang",
+      "Lingxi Fan"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.CL"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30779",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 2,
+    "tldr_zh": "针对失语文本生成需配对且易丢失语义的问题, 提出健康对照混合训练, 提升失语样本的语义准确与临床可用性。"
+  },
+  {
+    "id": "2612.30777",
+    "title": "Pl@ntDINO: Learning from Crowdsourced Plant Images at Global Scale",
+    "abstract": "Plant monitoring increasingly relies on images collected by citizens, scientists, and farmers, but annotating them requires botanical expertise that does not scale. Self-supervised learning (SSL) can exploit such images without labels, yet general-purpose SSL models trained on web images capture only part of the fine-grained cues distinguishing plant species, varieties, and disease symptoms. We introduce Pl@ntDINO, a ViT-L foundation model for plant images, obtained by continuing DINOv3 SSL on 289 million images from the Pl@ntNet platform: 19 million community-validated observations and 270 million unvalidated identification queries. We find that prolonged training on this collection improves recognition but degrades dense features. The complete DINOv3 recipe, with plant-adapted augmentations, Gram anchoring to patch similarities from a shorter run, and high-resolution adaptation, restores them. We evaluate frozen features on 17 datasets covering species, disease, and variety identification, segmentation, detection, and counting. Without labels, Pl@ntDINO achieves the best average performance across these tasks. On species identification, it outperforms both the label-supervised BioCLIP-2 and Pl@ntNet's supervised production model, despite the latter being trained on species labels from the same validated images. Compared with DINOv3, it improves species retrieval by 25 mAP points, one-shot species recognition by 17 points, and multi-species recognition in vegetation plots by 8 F1 points, while reducing plant counting mean absolute error by 17%. Our experiments further show that pretraining image domain is decisive for recognition and that unvalidated identification queries provide valuable training data. We release Pl@ntDINO as a general-purpose backbone for plant identification, biodiversity monitoring, and agriculture.",
+    "authors": [
+      "Ilyass Moummad",
+      "Hervé Goëau",
+      "Jean-Christophe Lombardo",
+      "Pierre Bonnet",
+      "Alexis Joly"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30777",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 2,
+    "tldr_zh": "针对植物图像标注难且通用自监督细粒度不足，提出Pl@ntDINO用众包图像继续训练DINOv3，取得多任务平均最优与识别计数提升。"
+  },
+  {
+    "id": "2612.30107",
+    "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+    "abstract": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For $K$ candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and $n$ observations per model. The reference loss has a bounded $p$th moment, with $1<p<2$, while differences between candidate and reference losses on the same input have uniformly bounded $L^r$ norms, with $2\\le r\\le\\infty$. Over this class with fixed moment bounds, we establish matching minimax rates for expected simple regret, defined as the expected ES gap between the selected candidate and the best candidate. The rates are $\\sqrt{\\log K/n}$ under synchronized evaluation and $(\\log K/n)^{γ(p,r)}$ under independent evaluation, where $γ(p,r)=p(1-1/r)/(p+2-2p/r)<1/2$. The slower minimax rate under independent sampling persists with bounded loss differences, even when the reference distribution and all population quantiles at the ES level are known. In controlled experiments, we compare how many evaluations are needed to select the best model with the same accuracy. As models become closer in tail risk, this number grows faster with independent samples than with shared inputs. On held-out medical claims, synchronization raises correct-selection probability from $0.144$ to $0.831$ at equal cost. We also find gains on language model benchmarks and in selecting SPX option hedges. These results guide evaluation design: coordinating inputs across models can reduce the budget needed to achieve a given expected ES gap from the best candidate.",
+    "authors": [
+      "Tenghan Zhong"
+    ],
+    "published": "2026-12-18",
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "math.ST",
+      "q-fin.RM"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.30107",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对重尾损失下独立评估使模型选择变慢的问题，提出同步共享输入评估，给出最优率分离并降低选择预算。"
+  }
+]
