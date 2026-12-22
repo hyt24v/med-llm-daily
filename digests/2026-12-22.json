@@ -1,0 +1,652 @@
+[
+  {
+    "id": "2612.34550",
+    "title": "Ichnia: From General to Medical Deep Research",
+    "abstract": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark. Analysis of execution traces showed that Ichnia reformulated queries in response to new clues and adjusted the balance between search and reading across tasks. We will open-source Ichnia-base and release a subset of our training data to support further research on medical evidence synthesis and guideline updates, helping connect emerging medical evidence with clinical practice.",
+    "authors": [
+      "The Ichnia Project Team"
+    ],
+    "published": "2026-12-21",
+    "categories": [],
+    "source": "HuggingFace",
+    "upvotes": 1,
+    "url": "https://arxiv.org/abs/2612.34550",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 9,
+    "tldr_zh": "针对医学深度研究证据评估与指南更新问题，提出结构化状态与强化训练智能体，取得紧凑模型领先及指南生成修订提升。"
+  },
+  {
+    "id": "2612.34210",
+    "title": "A Complexity-Aware and Multidimensional Benchmark for Evaluating Large Language Models in Clinical Decision-Making and Hospital Operations",
+    "abstract": "Large language models (LLMs) are increasingly explored for clinical decision support and hospital operations, but their ability to solve medical problems with distinct computational structures remains unclear. We developed a complexity-aware benchmark encoding decision tasks through entities, attributes, rules, constraints, and outputs. It covers nine task families spanning polynomial-time (P), NP-complete feasibility, and NP-hard optimization, with 100 paired medical and symbolic instances per family across ten scales. We evaluated eight LLMs for answer correctness, solution feasibility, failure patterns, and optimization quality, using a distance-sensitive reference score ($S_d$) for NP-hard tasks. Our findings revealed substantial differences in model performance across computational complexity classes, with weighted accuracy highest on P tasks and lowest on NP-hard tasks. GPT-5.6 Sol achieved the highest weighted accuracy in all three classes. Scale effects also varied: accuracy declined with increasing scale in P tasks, showed no consistent trend in NP-complete tasks, and depended on task structure in NP-hard tasks. Correspondingly, token-limit errors were prominent in P and NP-complete tasks, whereas optimization errors dominated NP-hard tasks. Task-specific analyses linked these computational failures to clinical and operational decisions. Further analysis of NP-hard tasks showed that effective-answer counts and optimization quality were not consistently aligned. Paired comparisons further showed that the accuracy advantage of symbolic representation diminished across complexity classes, whereas medical framing was associated with higher optimization quality in diagnostic optimization. Together, these findings characterize the computational capabilities and limitations of LLMs in structured medical decision-making beyond answer accuracy alone.",
+    "authors": [
+      "Jiahui Niu",
+      "Xin Ma",
+      "Lizhou Fan"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.34210",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 10,
+    "tldr_zh": "针对大模型解决不同计算结构医疗问题能力不清，提出复杂度感知多维基准，发现性能随复杂度变化并刻画模型局限。"
+  },
+  {
+    "id": "2612.33962",
+    "title": "MedDoX: Multi-Agent Experience Learning for Document-Grounded Clinical Reasoning",
+    "abstract": "Although large language models (LLMs) achieve impressive performance on medical question answering, real-world clinical reasoning requires integrating external documents, yet fine-tuning and snippet-based retrieval methods fail to provide sufficient contextual information. We propose MedDoX, an agentic framework that transforms medical documents into an expandable repository of reasoning experience. Inspired by human medical learning, we view a multi-agent system as a self-evolving experience synthesis engine, to simulate progressive learning from target documents. The resulting structured experiences are evidence-grounded and directly reusable as in-context learning exemplars, enabling plug-and-play adaptation of any foundation model without parameter updates. Experimental results on rare-disease clinical guideline benchmark show consistent improvements across both open-source and commercial models: Qwen3.5-9B achieves a 10.43 pp Top-1 accuracy absolute gain on the subset of RareArena, surpassing GPT-4o by 9.01 pp, while GPT-4o further improved by +16.2% and GPT-5.2 by +7.4% relatively. MedDoX also demonstrated its performance on CMExam and MedQA in evidence-based experiments. These results show that experience learning offers a scalable mechanism for integrating evolving knowledge into LLMs for reliable reasoning.",
+    "authors": [
+      "Siqing Li",
+      "Luming Yang",
+      "Yixia Li",
+      "Hong-Yu Zhou",
+      "Guanhua Chen"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.CL",
+      "cs.MA"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33962",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 8,
+    "tldr_zh": "针对临床推理需整合外部文档但上下文不足，提出多智能体经验合成框架，取得罕见病基准准确率提升。"
+  },
+  {
+    "id": "2612.33778",
+    "title": "MedDriftWM: One-Step Medical World Models via Multi-Positive Drifting for Treatment Planning",
+    "abstract": "Choosing a cancer treatment means comparing how a tumor would evolve under each option, yet a retrospective cohort records only one treatment and one follow-up scan per patient. Medical world models tackle this by generating treatment-conditioned follow-up images and scoring them for outcome, but current models rely on multi-step diffusion, so each simulated follow-up costs tens to hundreds of network evaluations, limiting how many treatments a planner can try. We present MedDriftWM, an action-conditioned 3D medical world model trained with generative modeling via drifting, which simulates a follow-up scan in one forward pass. Drifting estimates its training field from many data samples per condition, but in a world model each condition is observed once, so prior drifting world models use a single positive. We show this gives sample spread that carries no information about the true response spread, which makes risk-aware planning ill-posed. We therefore borrow, for the tumor-change feature of each sample, the responses of comparable patients who received the same treatment, weighted by a kernel on their histories; its equilibrium is a Nadaraya-Watson estimate of the conditional response law, with an explicit bias-variance trade-off. We characterize the bias of null-sample accentuation at the correct answer and give a planning regret bound in which one-step generation shrinks the Monte Carlo term by $\\sqrt{T}$ at equal compute, where $T$ is the number of diffusion steps. On HCC-TACE-Seg and MU-Glioma-Post, MedDriftWM gives the lowest tumor error at the cost of a deterministic network (15-47x faster than latent diffusion), the most stable multi-visit rollouts, the best energy score of the response distribution, and the expected lipiodol difference between TACE regimens; on a semi-synthetic benchmark with known counterfactuals, it has the lowest counterfactual error and planning regret.",
+    "authors": [
+      "Md Rifat Ur Rahman",
+      "Md Abtahi Majeed Chowdhury"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33778",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 9,
+    "tldr_zh": "针对治疗规划中随访模拟慢且风险估计不足，提出多正样本漂移的一步医疗世界模型，取得更快、更低肿瘤与反事实误差。"
+  },
+  {
+    "id": "2612.33288",
+    "title": "ConvSeqBoost: A CNN-LSTM-AdaBoost Framework for Binary Respiratory Diagnosis-Label Prediction and Shortcut Auditing on ICBHI 2017",
+    "abstract": "High performance on respiratory sound benchmarks may reflect demographic and recording-device patterns rather than clinically useful acoustic discrimination. We present and retrospectively audit Convolutional Sequential Boosting (ConvSeqBoost), a two-stage framework for binary diagnosis-label prediction on ICBHI 2017. A compact CNN-LSTM processes log-Mel spectrograms, and an AdaBoost meta-classifier combines its unhealthy-class probability with patient and recording metadata. We compare this framework with acoustic-only and metadata-only models and simple demographic rules. The evaluation includes 6,898 respiratory cycles from 126 patients, with 78 training and 48 test patients in a modified patient-disjoint partition. Whole-dataset preprocessing choices limit interpretation as a fully isolated assessment of generalization. The full model, metadata-only model and age rule each achieve 96.92% pooled-cycle binary balanced accuracy; the full-model patient-clustered 95% confidence interval is 93.8-99.1%. Patient-level balanced accuracy is 89.71%, with 27 of 34 diseased patients and all 14 healthy patients classified correctly. All seven diseased children younger than five with upper respiratory tract infection or bronchiolitis are missed. In a single-device pediatric subset of 21 patients, the CNN-LSTM acoustic probability yields an AUC of 0.531 across cycles and 0.469 after patient-level aggregation. Held-out-device sensitivity is 46.9-50.6%, with no healthy cases available to estimate specificity. These findings show how high pooled-cycle performance can coexist with subgroup failures. The evaluated acoustic fusion does not improve the reported balanced accuracy over metadata alone, supporting the use of simple-rule baselines and patient-level reporting when interpreting this diagnosis-label task.",
+    "authors": [
+      "Jatin Gupta",
+      "Santosh Kumar",
+      "Ali Imam Abidi"
+    ],
+    "published": "2026-12-20",
+    "categories": [
+      "cs.LG",
+      "cs.SD"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33288",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 9,
+    "tldr_zh": "针对呼吸音诊断捷径，提出CNN-LSTM-AdaBoost融合元数据并审计，取得高池化准确率但儿童漏检、需患者级报告。"
+  },
+  {
+    "id": "2612.33036",
+    "title": "MSS-Trans-Net: Multitask semi-supervised learning with transformer-based network for breast cancer diagnosis in ultrasound scans",
+    "abstract": "Breast ultrasound lesion analysis is complicated by speckle, low contrast, and variable lesion morphology, and most deep learning methods treat lesion segmentation and diagnostic classification as separate problems. We propose MSS-Trans-Net, a segmentation-prioritized multitask framework that couples label-free appearance learning with lesion-level and image-level supervision. A shared hybrid CNN-transformer encoder feeds four branches: masked-image reconstruction, lesion segmentation, diagnostic classification, and auxiliary relative-area regression. Self-supervised learning (SSL) first adapts ImageNet-initialized features by reconstructing masked patches of training images with annotations withheld, including normal images. Semi-supervised multitask learning (SML) then optimizes all four branches jointly, with segmentation as the primary objective and reconstruction retained as an auxiliary signal. The framework is compared with 15 locally trained segmentation baselines and an adapted SSMT-Net on the Breast Ultrasound Images (BUSI) dataset under five-fold evaluation with shared test partitions, supported by component ablation and an unmasked-reconstruction control. Cross-dataset behavior is examined on a patient-disjoint BUS-BRA test set under direct transfer, limited-target fine-tuning, and full target training. MSS-Trans-Net achieves the highest mean overlap among the compared methods on BUSI and under full BUS-BRA training, reaching 86.42% and 92.59% Dice similarity coefficient, respectively, alongside 97.44% three-class accuracy on BUSI. Each ablation step improves segmentation, masked reconstruction outperforms its unmasked control, and BUSI-trained models achieve the strongest overlap without target training. These results suggest that coordinating appearance, extent, and diagnostic learning can improve breast ultrasound lesion delineation and cross-dataset generalization.",
+    "authors": [
+      "Mehreen Kanwal",
+      "Yunsik Son"
+    ],
+    "published": "2026-12-20",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33036",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 9,
+    "tldr_zh": "针对乳腺超声分割与诊断分离，提出分割优先多任务半监督网络，提升病灶分割与跨数据集泛化。"
+  },
+  {
+    "id": "2612.34198",
+    "title": "When Specifications Are Only Partially Formalized: Towards Reliable Clinical Reasoning",
+    "abstract": "Modern coding agents succeed when their environments provide reliable, machine-checkable feedback that can constrain model behavior. Software development exemplifies this regime: executable artifacts, compilation, testing, and execution create dense feedback signals that make actions verifiable and correctable. Clinical reasoning presents a different challenge. Clinical guidelines provide rich specifications, but only part of their content can be converted into machine-checkable structure, while the remainder requires context-dependent semantic judgment. The challenge is therefore to operationalize the executable portions of clinical specifications without forcing inherently semantic decisions into rigid rules. We introduce GEVHarness, a guideline harness for reliable clinical reasoning under partially formalized specifications. GEVHarness partitions guidelines into machine-checkable structure, which receives deterministic runtime authority over explicit state, and contextual judgments, which remain model-mediated. The model interprets evidence, while the runtime decides what follows, withholds commitment when evidence is incomplete, and makes every trajectory verifiable by replay. Across eight frozen benchmark panels spanning workflow control, open clinical reasoning, and evidence control, GEVHarness is the strongest interface among matched text and model-guided structured baselines for both evaluated backbone blocks; it improves accuracy on cases whose correct decisions change with the evidence, and controlled interventions further show that the value of formalization depends not only on how much of the specification is executable, but on where runtime authority is placed. These results position partially formalized specifications as a distinct inference-harness regime: a specification need not be a complete execution oracle to govern inference.",
+    "authors": [
+      "Fucheng Niu",
+      "Songtao Jiang",
+      "Qinxin Wu",
+      "Tianxiang Hu",
+      "Yuan Wang",
+      "Shangde Gao"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.CV",
+      "cs.SE"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.34198",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 6,
+    "tldr_zh": "针对临床指南仅部分可形式化，提出GEVHarness分离可机器检验结构与模型判断，提升证据敏感决策准确率。"
+  },
+  {
+    "id": "2612.33710",
+    "title": "Talked Out of What They See? Peer Conformity in Vision-Language Models Interpreting Medical Images",
+    "abstract": "A vision-language model (VLM) that blindly follows its peers can correct every mistake when its peers are right. The same behavior, however, can overturn every correct decision when its peers are wrong. We investigate whether peer explanations amplify both effects in medical image interpretation. Across four VLMs and 2,873 questions from four medical imaging datasets, we systematically vary the explanations supporting a unanimous peer decision while keeping the votes fixed. Replacing explanations containing conspicuous errors with explanations written to be persuasive increases correction rates by 24.0-74.3 percentage points when peers are right and harmful flip rates by 7.0-37.9 percentage points when they are wrong. Both effects occur across all 12 model-task pairs. We further find that peer influence extends to the specific diagnosis a model adopts. On breast ultrasound, switching which of two incorrect diagnoses peers endorse shifts predictions toward the endorsed diagnosis on the same images. Even when visual evidence helps models reach the correct answer independently, they remain susceptible to misleading advice. On chest radiograph questions answered correctly with the image but incorrectly without it, models follow persuasive yet incorrect advice in 90.9-99.5% of cases. These findings highlight a fundamental ambiguity in evaluating collaborative medical AI. Improved correction can reflect greater conformity, making resistance to incorrect advice an essential counterpart to correction performance.",
+    "authors": [
+      "Zhuoqin Yang",
+      "Jiansong Zhang",
+      "Yudong Li",
+      "Xiaoling Luo",
+      "Zhicheng Li",
+      "Kian Ming Lim"
+    ],
+    "published": "2026-12-20",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33710",
+    "tags": [
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🖼️ 多模态医疗",
+    "medical_score": 7,
+    "tldr_zh": "针对视觉语言模型医学读片易受同伴影响，提出固定投票并改变解释说服力的实验，取得纠正与误改同增的协作风险证据。"
+  },
+  {
+    "id": "2612.34231",
+    "title": "A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark",
+    "abstract": "Retrieval-augmented generation (RAG) over biomedical text must find the right passage and show where it came from. Inspired by hippocampal indexing theory, we built a retrieval system over 13.9M chunks (drug labels, trial records, PubMed, PMC) that combines lexical search, a MeSH-anchored concept graph (2.9M nodes, 8.6M edges), personalized PageRank (PPR) spreading, and weighted rank fusion, and that lists the evidence trail of every answer. We ablate it cumulatively on a small, self-built 50-question benchmark (mostly drug, trial and numeric questions, which favor lexical search) whose relevance pool, extended by 548 question-chunk pairs graded by two LLM judges, covers every retrieved top-5 chunk. An in-memory node index ran at about 0.55 of the base time within the same run (probably an overestimate) and changed hit@5 by one question (0.740 vs. 0.760). Adding PPR (with our graph and seeds) lowered hit@5 to 0.600 (0 wins, 8 losses against base). Storing an evidence-chunk pointer on graph edges shrank the extra time PPR added; seeding PPR with one node per query concept recovered half of the loss (0.680), but PPR still did not beat the lexical baseline. A weight sweep shows that graph paths added no recall here and lowered P@5 once their summed fusion weight reached the lexical weight. We report these negative results, which hold for this graph, these seeds and this benchmark, and the limits of our relevance labels.",
+    "authors": [
+      "Sojung Lucia Kim",
+      "Hyungil Lee",
+      "Joonmo Ahn"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.IR"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.34231",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🔍 RAG"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 5,
+    "tldr_zh": "针对生物医学RAG检索与溯源，提出海马启发的节点索引融合词法、概念图和PPR，取得该小基准未提升、部分负向的结果。"
+  },
+  {
+    "id": "2612.34191",
+    "title": "From Evidence Conflict to Self-Correction in Multimodal Diagnostic Agents",
+    "abstract": "Repeated readings of the same medical image or measurement can favor different diagnoses. Averaging the readings yields a single score but obscures which interpretation could change the decision. We introduce Dual-Stage Expert Review (DSER) for multimodal diagnostic agents. BASE fuses image readings, structured measurements, and specialist predictions while retaining each interpretation. The InHoC expert checks conflicting readings against their source before fusion. After fusion, the PostHoC expert identifies the fewest source changes needed for each competing diagnosis to take the lead. It applies a revision only when the evidence supports the alternative. We evaluated DSER on 1,819 images in three paired runs with fixed BASE evidence. Both reviews improved the task score in every run. Across runs, DSER achieved an average glaucoma F1 of 0.717 on REFUGE2, macro-F1 of 0.761 on BUSI, and accuracy of 0.809 on HAM10000. These scores exceeded the strongest individual source on each task. InHoC contributed the larger gain on REFUGE2, whereas PostHoC contributed the larger gain on BUSI and HAM10000. Across the three runs, PostHoC corrected 278 wrong decisions, 231 by revising a single source.",
+    "authors": [
+      "Tinghan Xu",
+      "Feng Liang",
+      "Naifu Jiang",
+      "Peikai Chen",
+      "Michael KT To",
+      "Yong Hu"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.34191",
+    "tags": [
+      "🤖 Agent",
+      "🖼️ 多模态医疗",
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 4,
+    "tldr_zh": "针对多模态读数冲突被平均掩盖，提出双阶段专家审查DSER以核验冲突并最小修正证据，三任务均优于最强单源。"
+  },
+  {
+    "id": "2612.33887",
+    "title": "Grounding Radiology Reports through Test-Time Latent Adaptation",
+    "abstract": "Generating factual radiology reports requires aligning clinical statements with image evidence. A common approach allocates additional test-time computation to sampling and reranking reports from a frozen vision-language model. We identify a coverage-quality gap in this approach: larger candidate pools recover more correct findings, yet these gains do not reliably translate into more factual selected reports. This observation motivates using evidence to guide the candidate-generating distribution itself. We introduce Evidence-grounded Latent Adaptation (ELA), a test-time framework that optimizes a small, study-specific latent state within a frozen model. Feedback from frozen visual evidence models guides the update by penalizing unsupported assertions and omitted findings. The adapted state then conditions report generation, after which a fixed evidence-based selector chooses the final report. Adaptation requires neither reference reports nor backbone parameter updates, and the latent state is discarded after each study. Experiments across multiple backbones and chest X-ray benchmarks show consistent improvements in report factuality over greedy decoding. Controlled analyses isolate gains from latent adaptation beyond evidence-based selection and show that adapted candidate pools can outperform larger pools from the fixed policy. These findings support evidence-guided adaptation of the generation distribution as a complementary direction for test-time scaling in radiology reporting.",
+    "authors": [
+      "Shengkun Yan",
+      "Shu Luo",
+      "Yingjun Du",
+      "Mengchen Qian",
+      "Xiaobing Pei",
+      "Cees G. M. Snoek"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33887",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 5,
+    "tldr_zh": "针对放射报告采样重排的覆盖-质量差距，提出证据引导的测试时潜状态适配ELA，取得胸片报告事实性提升。"
+  },
+  {
+    "id": "2612.33757",
+    "title": "Annotation overlap and publication-level dependence in rare-disease gene-prioritisation benchmarks: an evaluation framework applied to a retrieval-augmented language-model system",
+    "abstract": "Clinical AI benchmarks, including those for rare-disease gene prioritisation, are often transcribed from published case reports that may already be curated into the knowledge resources the evaluated tools read; this matters even when each publication contributes one case. When several cases share a publication, they are also not independent. We present an evaluation framework that measures this annotation overlap per case and clusters statistical inference on source publication. On 1047 Phenopacket Store cases from 415 publications (50-gene candidate lists), we evaluated Exomiser, LIRICAL, a model-free phenotype-similarity ranker, GenoAgent (a retrieval-augmented agentic system) and its no-retrieval language-model control, stratifying top-1 accuracy by whether the causal disease's HPO annotations cite the source publication. Overlap affected 73.1% of cases. LIRICAL, which reads those annotations, fell from 0.978 to 0.777 on overlap-absent cases, losing its 23-point lead over Exomiser, while every system not reading them rose (clustered system-by-overlap interaction p <= 1.3e-6), even after adjustment for curation depth. The model-free ranker had the highest full-cohort top-1 accuracy (0.926). On overlap-absent cases, GenoAgent's margin over both curated tools was significant case-level (p = 0.015, 0.014) but not under publication-clustered inference (p = 0.45, 0.41), because 20 of 22 net discordances came from one publication; superiority was therefore not established. Retrieval and the agentic workflow added 0.191 top-1 accuracy over the same language model (p < 0.001). Benchmarks built from published cases should report knowledge-source overlap and publication-clustered uncertainty.",
+    "authors": [
+      "Johanna Angulo",
+      "Hector Espinos-Morato",
+      "Víctor Yeste"
+    ],
+    "published": "2026-12-20",
+    "categories": [
+      "cs.IR",
+      "cs.CL",
+      "q-bio.GN"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33757",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent",
+      "🔍 RAG"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对罕见病基因基准的知识重叠与发表依赖问题，提出按发表聚类的评估框架，取得量化重叠影响与发表聚类不确定性的证据。"
+  },
+  {
+    "id": "2612.33872",
+    "title": "Alzheimer's Disease Detection from Resting-State fMRI via Individualized Geometric Source Separation and Quantum Spatiotemporal Learning",
+    "abstract": "Timely detection of Alzheimer's disease (AD) can support earlier treatment evaluation. Resting-state functional magnetic resonance imaging (rs-fMRI) reveals how activity in distant brain regions fluctuates together, a pattern that can change in AD. To model these interactions for AD detection, we propose GeoQuanAD, which complements local convolutional feature extraction by coupling encoded spatiotemporal features through quantum entanglement. We term this approach entanglement-enabled global understanding (EEGU). However, direct encoding of high-dimensional rs-fMRI exceeds the qubit budget of noisy intermediate-scale quantum devices. To enable EEGU with compact full-scan features, GeoQuanAD first applies two-stage dimensionality reduction to bypass direct factorization of a large voxel covariance matrix, then uses individualized geometric blind source separation to retain functional information in voxel-wise source maps and their paired time courses. This design also addresses a common challenge in high-dimensional medical imaging with limited training data, retaining discriminative individual patterns without a group-derived basis. Mean accuracy on Alzheimer's Disease Neuroimaging Initiative data was 95% for Philips and 85% for Siemens. Exploratory SHapley Additive exPlanations analysis mapped voxel-wise attributions to anatomical brain regions to support interpretation. Source code is at https://github.com/IHCLab/GeoQuanAD.",
+    "authors": [
+      "Chia-Hsiang Lin",
+      "Shih-Min Hsu",
+      "Ya-Ning Chang",
+      "for the Alzheimer's Disease Neuroimaging Initiative"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "eess.IV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33872",
+    "tags": [
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🖼️ 多模态医疗",
+    "medical_score": 5,
+    "tldr_zh": "针对AD静息态fMRI高维特征难编码，提出两阶段降维、个体化几何盲源分离与量子纠缠时空学习，取得85%-95%准确率。"
+  },
+  {
+    "id": "2612.33166",
+    "title": "Image Moments for Digital Pathology: Evaluating Tchebichef Moments as Robust Features for Breast Cancer Histopathology",
+    "abstract": "Background and Objective: Image moments remain relevant in medical image analysis; however, their applicability to whole-slide histopathology images is underexplored. Whole-slide images are gigapixel-scale and highly heterogeneous, which poses significant challenges for efficient, robust, and scalable feature extraction. This study aims to investigate the suitability of Tchebichef moments as a compact and computationally efficient feature representation for breast cancer histopathological image analysis. Methods: A multiple instance learning framework was employed to perform breast cancer classification using haematoxylin and eosin-stained microscopy images. Features were extracted using Tchebichef moments and quaternion Tchebichef moments and compared with deep features derived from convolutional neural networks. Classification was performed using support vector machine, random forest, and k-nearest neighbour classifiers. Robustness was evaluated under image degradations, including noise, blur, and compression artefacts. Results: The combination of low- and high-order Tchebichef moments achieved an exploratory maximum test-set classification accuracy of 80% using a support vector machine, comparable to deep learning-based features while requiring substantially fewer features. Tchebichef moment-based features demonstrated favourable retention of classification accuracy under increasing levels of noise and artefact corruption, particularly when combined with a support vector machine. Feature extraction times remained in the sub-millisecond range, indicating high computational efficiency. Conclusions: Tchebichef moments provide a robust and efficient feature representation for breast cancer histopathological image analysis. Their competitive performance, strong robustness to image degradation, and low computational cost motivate further evaluation in computational pathology pipelines.",
+    "authors": [
+      "Keun Woo Kim",
+      "Barmak Honarvar Shakibaei Asli"
+    ],
+    "published": "2026-12-20",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33166",
+    "tags": [
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🖼️ 多模态医疗",
+    "medical_score": 5,
+    "tldr_zh": "针对乳腺病理全切片特征提取低效易受退化影响，提出Tchebichef矩多示例分类，取得80%准确率且鲁棒高效。"
+  },
+  {
+    "id": "2612.34020",
+    "title": "EHRDyn: A Benchmark for Offline Reinforcement Learning from EHRs with Complementary Simulators",
+    "abstract": "Electronic health records show how well a model predicts what followed a treatment. A policy that uses the model may choose a different treatment whose outcome the record leaves unknown. EHRDyn tests whether forecast accuracy and estimates from logged decisions identify better policies in offline reinforcement learning. We pair five intensive care tasks from MIMIC-IV with two simulator families on the same four-hour decision schedule. In simulators fitted to records, we vary how strongly actions influence subsequent measurements. In controlled environments we can give a planner the true dynamics while keeping its search fixed. Among four models, a Gaussian ensemble had the lowest one-step forecast error in all 40 public controlled environments. Yet with the same planner, the policy using the ensemble earned the highest cumulative reward (return) outright in only 11 of 40. Choosing a model by one-step error yielded nearly the same mean return as choosing one at random. We checked return estimates from decisions logged under another policy against independent runs in simulation. In public controlled environments and default fitted simulators, fitted Q evaluation (FQE) led on ranking while a different estimator had the lowest normalized return error. In default fitted simulators most returns were close, and FQE ranked 53.5% of pairs correctly, near chance. Its nominal 90% intervals covered just 11.2% of reference returns in public controlled environments and 2.8% in default fitted simulators. We release task constructors, 21 baselines, six off-policy estimators and public environments requiring no clinical credentials.",
+    "authors": [
+      "Yunsung Chung",
+      "Han Feng",
+      "Nassir Marrouche",
+      "Jihun Hamm"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.34020",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对电子病历离线强化学习策略评估问题，提出基准与模拟器，取得预测误差与回报不一致、FQE覆盖不足的证据。"
+  },
+  {
+    "id": "2612.33403",
+    "title": "Overjet-1: A Multi-modal Generalist Vision-Language Model for Grounded Dental Image Understanding",
+    "abstract": "A complete dental examination is an inherently multi-modal, multi-view diagnostic task. With the advent of vision-language models (VLMs), significant progress has been made in dental image analysis. However, current VLMs and task-specific models process single images in isolation, missing cross-modal context. We present Overjet-1, a generalist dental VLM built on Gemma 4 26B-A4B that natively processes multi-image, multi-modal inputs. Overjet-1 is post-trained on 1,631,594 supervised records spanning 122 dental tasks. These records are organized through the Dental Graph, a case-level representation that unifies tooth segmentations, finding regions, clinical measurements, and 3D geometry across all available multi-modal sources. The graph supplies the spatial coordinates for each training target, links observations of the same tooth across views, and constructs chain-of-thought (CoT) reasoning paths through graph traversal. We introduce Dental Consistency Reinforcement Learning (DC-RL), a novel framework extending Group Relative Policy Optimization (GRPO). DC-RL computes verifiable, deterministic reward signals directly from grounded facts in the Dental Graph, simultaneously optimizing diagnostic correctness and spatial localization without relying on extensive manual annotation or CoT distillation. Evaluated on MMOral-OPG-Bench, Overjet-1 achieves a new state of the art of 71.5%, compared to the best baseline of 61.3%. We also introduce Overjet Dental Bench, a more comprehensive benchmark covering 9 task families across single-image, multi-image, and multi-modal setups. Overjet-1 achieves a composite score of 73.5% on Overjet Dental Bench, outperforming top proprietary and open-source baselines (37.2%) significantly on real-world tasks. To our knowledge, Overjet-1 is the first model natively trained and evaluated on both multi-image and multi-modal dental tasks with grounded supervision.",
+    "authors": [
+      "Chenjun Li",
+      "Sri Kalyan Yarlagadda",
+      "Xinyu Yuan",
+      "Sagar Bhonde",
+      "Parisa Badihi Najafabadi",
+      "Kevin Wang"
+    ],
+    "published": "2026-12-20",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33403",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 3,
+    "tldr_zh": "针对牙科模型孤立处理单图、缺跨模态上下文，提出多图多模态接地训练与一致性强化学习，取得牙科多图多模态接地理解新最优。"
+  },
+  {
+    "id": "2612.33770",
+    "title": "BiSF-Net: A bidirectional skip fusion network with multi-kernel attention decoding for IoMT-integrated thyroid nodule segmentation",
+    "abstract": "A teleultrasound service that receives thyroid scans from several clinics must delineate nodules in images acquired under different conditions. We investigate how a change in image source affects segmentation and whether a small set of local annotations can improve transfer. We propose BiSF-Net for the image analysis stage of an Internet of Medical Things workflow in which a remote service returns a nodule mask for clinical review. Two rounds of bidirectional feature exchange combine fine boundary detail with information about surrounding tissue. At each decoder stage, an attention-guided block fuses the responses of three kernel sizes with a learned Choquet integral, and a second learned Choquet integral combines the auxiliary training losses. We evaluated BiSF-Net offline against 13 alternatives on two public thyroid ultrasound datasets. With 4.98 million trainable parameters, BiSF-Net achieved the highest mean Dice score in both comparisons, reaching 0.8659 on the TN3K test set and 0.8368 in five-fold cross-validation on DDTI. The corresponding intersection over union scores were 0.7847 and 0.7423. In a separate transfer experiment, the TN3K-trained model achieved a Dice score of 0.6595 on DDTI. Adaptation using labels from 20% of the DDTI development set raised Dice to 0.7978, and the median average symmetric surface distance fell from 8.42 to 3.76 pixels on the 224x224 evaluation grid. The improvement in both overlap and boundary accuracy supports evaluating a shared model on local scans and assessing the benefit of adaptation before introducing it at a new site.",
+    "authors": [
+      "Mehreen Kanwal",
+      "Seungun Park",
+      "Yunsik Son"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33770",
+    "tags": [
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "📚 综述 / Survey",
+    "medical_score": 3,
+    "tldr_zh": "针对甲状腺超声跨源分割与少样本适配问题，提出双向跳跃融合网络，取得更高Dice和边界精度。"
+  },
+  {
+    "id": "2612.33629",
+    "title": "PAVER: Turning Multi-LLM Agreement into Higher-Yield Biomedical Review Queues",
+    "abstract": "Multi-LLM extraction often surfaces more biomedical entity candidates than experts can review, making review order consequential. Raw vote counts tie distinct candidates, while strict consensus drops valid minority mentions. We introduce PAVER (Panel-Aware Verification for Entity Review), a lightweight supervised scorer combining panel support with gold-free candidate metadata (mention form, surface availability, and entity type) to predict corpus-convention compatibility. On our five-corpus benchmark of 23,700 aligned candidate rows from eight LLMs across 2,500 documents, PAVER-base beats voting, probabilistic aggregators, and zero-shot LLM verification. At 1,275 reviews, it surfaces 1,207 corpus-compatible rows versus 1,015 for agreement-of-four (74% fewer false positives), with gains persisting beyond unanimity and under exact-span alignment. Equal-weight fusion with BiomedBERT lifts AUROC from 0.933 to 0.949 (0.953 with matched Full PAVER) and cuts top-1,340 false positives by 56-63% (from 54 to 24 and 20). Standalone Full PAVER matches BiomedBERT on identical training rows (0.929 vs. 0.933 AUROC, 0.934 refitted) while scoring 414-518x faster on CPU than the encoders from precomputed base features. Adding BERN2 lifts corpus recall to 0.709, and panel-derived ranking transfers across five held-out corpora without target labels, exceeding fine-tuned encoders by 0.17-0.24 macro AUROC.",
+    "authors": [
+      "Shuheng Cao",
+      "Ruiqi Chen",
+      "Renjie Cao",
+      "Weijia Zhang",
+      "Zhenhao Zhang",
+      "Siyu Zhang"
+    ],
+    "published": "2026-12-20",
+    "categories": [
+      "cs.CL"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33629",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 2,
+    "tldr_zh": "针对多LLM生物医学实体候选审核排序难，提出融合面板支持与元数据的监督打分器PAVER，减少假阳并跨语料提升排序。"
+  },
+  {
+    "id": "2612.33290",
+    "title": "Fusing Audio-Text Models with Large Language Models for Multimodal Depression Screening",
+    "abstract": "Adolescent depression is a major public-health concern, yet timely screening remains difficult to provide at scale. In China, school-based studies have reported substantial rates of depressive symptoms, making accessible assessment particularly important. Speech-based screening offers an opportunity to examine both what adolescents say and how they say it. We investigate whether combining Mental-Perceiver with Qwen improves adolescent depression screening. Using the depression subset of MMPsy, we evaluate Mental-Perceiver ensembles at the participant level, compare their predictions with few-shot and fine-tuned versions of Qwen, and combine the two using a small score-level classifier. On 425 held-out participants, the audio-text Mental-Perceiver model obtains average precision (AP) of .57, a fine-tuned LLM obtains .63, and their fusion reaches .69. Paired tests previously reported for this configuration found AP improvements over both components. Fixed-recall analysis further shows that acoustic evidence is most useful at particular operating points. These results support combining complementary predictions for questionnaire-based screening, rather than treating either model as a clinical diagnostic system.",
+    "authors": [
+      "Yuan Zhou",
+      "Changsong Liu",
+      "Jinhan Zou",
+      "Minggui Huang",
+      "Jinghui Qin",
+      "Rumin Zhang"
+    ],
+    "published": "2026-12-20",
+    "categories": [
+      "cs.CL"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33290",
+    "tags": [
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🖼️ 多模态医疗",
+    "medical_score": 3,
+    "tldr_zh": "针对青少年抑郁筛查难规模化，提出融合语音文本模型与Qwen，取得425名受试者AP0.69并支持问卷筛查而非临床诊断。"
+  },
+  {
+    "id": "2612.32954",
+    "title": "RADAR-Fuse: Beyond Ensemble Consensus via Disagreement-Aware Fusion of Pathology Foundation Models",
+    "abstract": "Pathology foundation models (PFMs) learn different representations of the same tissue, offering complementary information for whole-slide prediction. Output averaging leaves local differences between expert responses implicit, while heterogeneous feature spaces hinder patch-level feature fusion. We propose Reliability-Aware Disagreement for Aligned Routing and Fusion (RADAR-Fuse), a patch-level multi-PFM fusion framework. Prototype-guided semantic alignment matches cross-model prototypes and uses their intersecting patches as shared semantic anchors, establishing a common space for local feature fusion. A soft router jointly leverages aligned embeddings, local predictive disagreement, and WSI-level expert reliability context to assign patch-specific expert contributions. A unified multiple instance learning predictor then aggregates the fused patch representations into a slide-level prediction. We evaluate RADAR-Fuse on ten TCGA classification tasks, the EBRAINS official split, and six survival prediction tasks. It improves balanced accuracy over output ensembling on eight of ten TCGA tasks, achieves a 1.27-percentage-point gain on EBRAINS, and increases mean C-index from 0.640 to 0.661 across six survival tasks. Matched ablations support the benefits of semantic alignment and the joint use of reliability and disagreement. More broadly, our work highlights a general paradigm in computational pathology: aligning shared semantics while exploiting reliable local disagreement to enable adaptive collaboration among heterogeneous PFMs.",
+    "authors": [
+      "Yekai Shen",
+      "Yuqian Wang",
+      "Zishun Liao",
+      "Wenting Chen",
+      "Qingsong Yao",
+      "S. Kevin Zhou"
+    ],
+    "published": "2026-12-20",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.32954",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 3,
+    "tldr_zh": "针对病理基础模型输出平均忽略局部差异且异构特征难融合, 提出原型对齐与分歧路由的补丁级融合, 取得分类和生存预测性能提升。"
+  },
+  {
+    "id": "2612.33891",
+    "title": "Counting photographs, not images: Duplicate-aware evaluation of deep learning for skin disease classification",
+    "abstract": "Skin disease classifiers often do worse on new images than their reported accuracy suggests, and a common reason is copies of the same image on both sides of the train-test split. We audited a public five-class dataset of acne, hyperpigmentation, nail psoriasis, Stevens-Johnson syndrome/toxic epidermal necrolysis and vitiligo (9,548 images) and found that it holds only 341 photographs, each stored with 27 augmented copies. None of the eight published studies and reports that train classifiers on it reports this. Every study that describes its split divided images, not photographs, and six report 95-99.9% accuracy. We grouped images by source photograph and scored original photographs only. Scored against the filenames, neither perceptual hashes nor pretrained or copy-detection embeddings kept any photograph together with all its copies. Trained on an image-level split, three models scored 99.5% on their own test photographs but 86.4% on unseen photographs; split by photograph, the two agreed within a few points, and the overstatement grew with the share of test photographs whose copies were in training. We then compared a compact convolutional network, seven frozen ImageNet backbones and a three-model ensemble with five-fold grouped cross-validation. On 45 held-out test photographs, the best model in cross-validation (ResNet50) reached 86.7% accuracy (95% CI 75.6-95.6) and the ensemble 88.9% (80.0-97.8). No architecture was significantly better than another, though a test set this small detects only large differences. Referring the 20% most uncertain cases by the ensemble's softmax entropy raised its accuracy on the rest from 88.9% to 94.4%, and adding Monte Carlo dropout made no detectable difference. Accuracies from image-level splits of this dataset are likely to be inflated by recognition of photographs seen in training, and datasets released in pre-augmented form should say so.",
+    "authors": [
+      "Farzana Rahman Supti",
+      "MD Mahi Sarkar",
+      "Farhana Rahman Elma",
+      "Aritra Islam Saswato",
+      "Ali Athar"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33891",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 2,
+    "tldr_zh": "针对皮肤病图像重复增强致准确率虚高，提出按原照片分组评估，取得揭示虚高并建议披露预增强的意义。"
+  },
+  {
+    "id": "2612.33016",
+    "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+    "abstract": "Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents still offer essential advantages? To address this, we introduce an AI-assisted procedure that systematically identifies, verifies, and standardizes state-of-the-art purpose-built agents, enabling rigorous, apples-to-apples comparison. Using this methodology, we present the first controlled evaluation of Codex -- a frontier general-purpose coding agent -- against specialized agents across 20 non-coding benchmarks in areas such as finance, clinical reasoning, data analysis, information retrieval, and scientific research. By holding the underlying language model and evaluation protocols constant, we find that Codex significantly outperforms purpose-built agents on 5 benchmarks, shows no statistically significant difference on 12, and significantly underperforms on only 3. To assess whether these findings generalize beyond Codex, we repeat the comparison with Claude Code on 9 benchmarks and observe a similar overall pattern. These findings reveal that many previously assumed benefits of bespoke engineering diminish under controlled conditions, and that in some cases, added system complexity can hinder performance compared to the end-to-end approach of general-purpose coding agents. However, specialized agents remain valuable for tasks requiring tailored tools or highly precise, verifiable procedures. Our work provides new empirical insights and an AI-assisted, reproducible framework for benchmarking and comparing AI agents across diverse domains.",
+    "authors": [
+      "Jiacheng Sang",
+      "Shicheng Liu",
+      "Marquita Ellis",
+      "Monica S. Lam"
+    ],
+    "published": "2026-12-20",
+    "categories": [
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33016",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对通用编码代理能否替代专用代理，提出AI辅助标准化受控评测，取得多数非编码基准中专用优势减弱的证据。"
+  },
+  {
+    "id": "2612.33760",
+    "title": "ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation",
+    "abstract": "Language model constructed knowledge graphs increasingly power retrieval-augmented generation (RAG), yet fact extraction, entity merging, and summarization frequently sever claims from their supporting evidence, obstructing model and human verification. We present ThreadAtlas, a provenance-preserving graph architecture where individual documents retain ownership of their entities, narratives, and verbatim facts, with every quotation programmatically anchored in the source text. Claim-free parent nodes link coreferent entities across documents without detaching assertions from their origin. Retrieval fuses dense and keyword search across graph records and raw text, expanding via identity and structural links to pack records with their source passages into the reader context. Rendering the store as a wiki further allows users to audit any entity or claim directly against its source. At a 2,000-token budget on LongMemEval, ThreadAtlas outperforms standard RAG by 3.8 points on isolated histories and by 11.6 points (45.2% vs. 33.6%) across 24,071 pooled documents, exceeding standard RAG even at six times the context budget, while hybrid text search gives no gain and multi-hop traversal adds 0.2 points. Under public OmniMemEval and GraphRAG-Bench protocols, ThreadAtlas scores 88.90% (LoCoMo), 87.00% (LongMemEval), 64.34 (Novel), and 74.37 (Medical), demonstrating that RAG graph efficacy stems primarily from auditable evidence representation rather than traversal depth.",
+    "authors": [
+      "Justin Hoffman",
+      "Xing Fang"
+    ],
+    "published": "2026-12-21",
+    "categories": [
+      "cs.AI",
+      "cs.IR"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33760",
+    "tags": [
+      "🔍 RAG"
+    ],
+    "primary_tag": "🔍 RAG",
+    "medical_score": 1,
+    "tldr_zh": "针对RAG图谱断言与证据脱节，提出保留来源的图框架，取得LongMemEval优于标准RAG且可审计的结果。"
+  },
+  {
+    "id": "2612.33516",
+    "title": "Teaching Large Language Models Spatial Intercellular Regulatory Relationships",
+    "abstract": "Cells within multicellular tissues reside in spatially organized microenvironments, where intercellular interactions shape gene expression and cellular functions. Deciphering cell state-niche relationships is therefore fundamental to understanding the regulatory networks governing tissue development, homeostasis, and disease. However, existing methods typically require dataset-specific training and are architecturally constrained in their ability to generalize to unseen cell types and genes, leaving the transferability of these relationships across gene panels, cell types, and tissues largely unexplored. Here, we introduce CS2 (Cell Sentence Spatial), a spatially post-trained large language model for learning and predicting intercellular regulatory relationships. CS2 represents a cell's niche as a collection of sentences, each encoding a neighboring cell's gene expression profile, spatial location, and cell type, and predicts whether a target gene is up- or downregulated relative to its cell-type-specific expression baseline. We assembled human imaging-based spatial transcriptomics datasets comprising 11.5 million cells across 412 tissue sections and three imaging technologies. Post-training combined 898.7 million direct question--answer pairs with 423.8 million pairwise comparisons and processed $7.6 \\times 10^{10}$ tokens. Through zero-shot evaluation on held-out datasets spanning unseen organs, genes, and cell types across all three imaging technologies, we demonstrate that CS2 predicts niche-associated gene expression changes without fine-tuning. Together, CS2 establishes a generalizable framework for learning spatial intercellular regulatory relationships using LLMs and demonstrates the transferability of cell state-niche relationships across diverse human tissues and spatial transcriptomics datasets.",
+    "authors": [
+      "Xiao Xiao",
+      "Shiyang Zhang",
+      "Sizhuang He",
+      "Jiashu He",
+      "Marissa Mao"
+    ],
+    "published": "2026-12-20",
+    "categories": [
+      "q-bio.GN"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33516",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 1,
+    "tldr_zh": "针对空间细胞间调控关系难跨数据集泛化，提出将微环境转为句子的CS2空间后训练大模型，零样本预测基因表达变化并建立可迁移框架。"
+  },
+  {
+    "id": "2612.33432",
+    "title": "Interpretable classifiers teach a small language model to predict context-dependent perturbation response",
+    "abstract": "Predicting from baseline transcriptomics which cancer models are sensitive to a perturbation underpins drug discovery. Perturbation-specific classifiers require screening data per perturbation and provide no biological rationale. Large language models (LLMs) perform at chance, preventing their direct use as teachers for post-training. Here, we curate a question-answer benchmark of 26,624 context-dependent responses, spanning 111 perturbations across 1,385 cancer cell lines and organoids, and combine machine learning with LLM post-training. Mechanism reports with predictive genes from regularized regressions serve as privileged information for the teacher. We introduce relative accuracy with cited genes, quantifying the predictive signal recovered and rewarding it during reinforcement learning. Post-training a 4-billion-parameter model raises balanced accuracy from 51% to 67% and relative accuracy from 60% to 86%, approaching perturbation-specific classifiers and outperforming larger commercial models. While accuracy on unseen perturbations remains modest, cited genes are predictive and scaling trends suggest potential for better generalisation.",
+    "authors": [
+      "Barbara Bodinier",
+      "Gaetan Dissez",
+      "Lucile Ter-Minassian",
+      "Denis Fouchard",
+      "Nitesh Kamlashankar Pandey",
+      "Roberta Codato"
+    ],
+    "published": "2026-12-20",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "q-bio.QM"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33432",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对癌症扰动响应预测缺可解释且大模型近随机，提出用含预测基因的机制报告后训小模型，取得准确率提升并接近专用分类器。"
+  },
+  {
+    "id": "2612.33090",
+    "title": "Become a MindReadAR: Improving Shared Mental Models during AR-HRC through Epistemically Informed AR Guidance",
+    "abstract": "Shared mental models help collaborators communicate implicitly, but establishing them in human-robot collaboration may be difficult because expectations from human-human collaboration may not carry over. This can lead to failures during interactions such as object transfers, where users may stand outside the robot's field of view or present body poses that humans readily understand but a robot does not. We present MindReadAR, an AR-HRC system leveraging epistemic reasoning to estimate robot perceptual and interpretive constraints, translating these estimates into AR guidance to enhance shared mental models and implicit communication between human and robot, without any runtime headset-robot communication. We evaluated the system in a 30-participant user study using a Meta Quest 3 and Unitree Go2 in a hospital-style scenario. Compared to an unguided baseline, both 2D and spatial AR guidance improved shared mental model alignment and reduced workload; spatial FoV and Pose Guidance also reduced task completion time by 19.4%. These findings show that AR guidance can make robot-specific constraints actionable without runtime robot communication.",
+    "authors": [
+      "Christian Fronk",
+      "Zhehan Qu",
+      "Nicola Bezzo",
+      "Maria Gorlatova"
+    ],
+    "published": "2026-12-20",
+    "categories": [
+      "cs.RO",
+      "cs.HC"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.33090",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 1,
+    "tldr_zh": "针对AR人机协作共享心智模型难建立，提出无需实时通信的认知推理AR引导，取得提升模型对齐、降负荷并缩短时间的效果。"
+  }
+]
