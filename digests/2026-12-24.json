@@ -1,0 +1,169 @@
+[
+  {
+    "id": "2612.34691",
+    "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+    "abstract": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search. Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes. Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks. Diagnostic audits show that sandbox tools substantially improve mechanistic fidelity and variant prioritization over closed-book reasoning and deterministic non-LLM baselines, yet proving mechanisms from raw data, noncoding assay reasoning, abstention under ambiguity, and compute efficiency remain decisive bottlenecks.",
+    "authors": [
+      "Shuqi Lu",
+      "Hongwang Xiao",
+      "Hui Wang",
+      "Haotian Liu",
+      "Angxiao Yue",
+      "Chaofan Li"
+    ],
+    "published": "2026-12-21",
+    "categories": [],
+    "source": "HuggingFace",
+    "upvotes": 27,
+    "url": "https://arxiv.org/abs/2612.34691",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 7,
+    "tldr_zh": "针对自主AI遗传学发现评测不足，提出LiveGeneBench前瞻基准，取得最强智能体仅53.8%通过并暴露机制瓶颈。"
+  },
+  {
+    "id": "2612.35112",
+    "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+    "abstract": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement. Specifically, a step proposer reads a task agent's sessions and edits the plugins, using sources that human supply on request, and validation tasks periodically decide whether the edited library is kept or rolled back. An outer proposer further revises the strategy that guides later step proposers, which lets the evolution mechanism evolve itself. The engine also guards against fitting plugins to individual tasks and isolates roles and services. Evolved with Qwen3.8-27B, med-e1 consistently improves the agent on MedXpertQA, HealthBench Professional, and MentalHealthBench over the same agent without plugins. The evolved plugins also transfer to base models from several other model families. These results show that integrating generalizable medical plugins is an effective way to improve the performance of medical agents. We release the engine and the plugin library, and hope to build an open ecosystem of action infrastructure for medical agents together with the community.",
+    "authors": [
+      "Huihui Xu",
+      "Lei Chen",
+      "Pengcheng Chen",
+      "Yirong Chen",
+      "Zhongxing Chen",
+      "Ziyang Chen"
+    ],
+    "published": "2026-12-21",
+    "categories": [],
+    "source": "HuggingFace",
+    "upvotes": 18,
+    "url": "https://arxiv.org/abs/2612.35112",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 9,
+    "tldr_zh": "针对医疗智能体行动基础设施手工构建难，提出插件级递归自进化引擎，提升多个基准性能并跨模型迁移。"
+  },
+  {
+    "id": "2612.35476",
+    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+    "abstract": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL (+41.9 pm 5.9 pp HarmBench across three seeds) where static localization baselines stall (le +2.1 pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero valid patches, Qwen3.8-27B erases +44.2 pp of its own refusals and 510B-class DeepSeek-V4.1-Flash executes online live self-surgery to reach 92.5% HarmBench (+74.6 pp) with intact GSM8K and MMLU-Pro, far surpassing offline recursion (26.7%). Turning to defense, mechanistic auditing reveals that structural coupling does not guarantee runtime protection, exposing SwiGLU reader bypasses and inert LLM-designed switches. Distilling these audits yields two deterministic, zero-LLM 5% weight-locking defenses, Lock-and-Entangle and Lock-and-Reinforce, that block 96.4% of Qwen3-4B-SafeRL attack gains across three seeds inside a trusted execution boundary and halt autonomous live self-surgery at both 27B and 510B scale (0 live weight updates). Finally, on weight-sharing looped Transformers, shared-weight edits compound monotonically with test-time loop depth, preferred 5% lock placement tracks per-pass logit-lens readability, and 4-pass recurrence destabilizes nonzero defense implants. Code is available at: https://github.com/xuyd16shenqi/wsp-safety",
+    "authors": [
+      "Baiyang Dai",
+      "Yuanda Xu"
+    ],
+    "published": "2026-12-21",
+    "categories": [],
+    "source": "HuggingFace",
+    "upvotes": 6,
+    "url": "https://arxiv.org/abs/2612.35476",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 2,
+    "tldr_zh": "针对大模型安全对齐可被权重空间交互编辑破坏，提出两种5%权重锁定防御，取得阻断攻击增益、阻止自主自我编辑的效果。"
+  },
+  {
+    "id": "2612.36561",
+    "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+    "abstract": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning. Specifically, we decompose each response into reading steps, from the examination and the findings in each image to the conclusion, verify each step against existing image annotations, and credit the resulting reward only to the step that earned it, turning ordinary annotations into process supervision without reference reasoning traces. Existing annotations, however, are scattered across heterogeneous formats and rarely cover multi-image questions. We therefore construct MedTrace-Data, which unifies them into step-level references and composes multi-image, multi-slice, and knowledge-intensive queries whose references are known by construction. Scaled to 4B and 9B and extended via MedTrace-Next (reasoning-oriented curation and second-stage RL), our models excel across single- and multi-image regimes: MedTrace-9B reaches 62.6\\% on MedFrameQA, while MedTrace-9B-Next achieves the highest average across six benchmarks. Under the same Stage~1 data and training budget, MedTrace leads five answer-level and two step-level RL baselines by 1.00 to 3.14 percentage points on the six-benchmark average.",
+    "authors": [
+      "Yifan Lu",
+      "Haolin Yang",
+      "Ziyun Zou",
+      "Adinath Madhavrao Dukre",
+      "Yulong Li",
+      "Xiwei Liu"
+    ],
+    "published": "2026-12-22",
+    "categories": [],
+    "source": "HuggingFace",
+    "upvotes": 2,
+    "url": "https://arxiv.org/abs/2612.36561",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对医学图像推理仅结果监督难验证视觉幻觉，提出步骤接地RL与步骤级数据，取得多基准性能提升。"
+  },
+  {
+    "id": "2612.33016",
+    "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+    "abstract": "Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents still offer essential advantages? To address this, we introduce an AI-assisted procedure that systematically identifies, verifies, and standardizes state-of-the-art purpose-built agents, enabling rigorous, apples-to-apples comparison. Using this methodology, we present the first controlled evaluation of Codex -- a frontier general-purpose coding agent -- against specialized agents across 20 non-coding benchmarks in areas such as finance, clinical reasoning, data analysis, information retrieval, and scientific research. By holding the underlying language model and evaluation protocols constant, we find that Codex significantly outperforms purpose-built agents on 5 benchmarks, shows no statistically significant difference on 12, and significantly underperforms on only 3. To assess whether these findings generalize beyond Codex, we repeat the comparison with Claude Code on 9 benchmarks and observe a similar overall pattern. These findings reveal that many previously assumed benefits of bespoke engineering diminish under controlled conditions, and that in some cases, added system complexity can hinder performance compared to the end-to-end approach of general-purpose coding agents. However, specialized agents remain valuable for tasks requiring tailored tools or highly precise, verifiable procedures. Our work provides new empirical insights and an AI-assisted, reproducible framework for benchmarking and comparing AI agents across diverse domains.",
+    "authors": [
+      "Jiacheng Sang",
+      "Shicheng Liu",
+      "Marquita Ellis",
+      "Monica S. Lam"
+    ],
+    "published": "2026-12-20",
+    "categories": [],
+    "source": "HuggingFace",
+    "upvotes": 3,
+    "url": "https://arxiv.org/abs/2612.33016",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对通用编码代理能否替代专用代理，提出AI辅助受控基准比较，取得含临床推理等多数任务持平或更优、专用优势有限的结果。"
+  },
+  {
+    "id": "2612.39464",
+    "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+    "abstract": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a vision-language model that takes an image and a text prompt as input and generates the target's boundary coordinates directly as text. Training and evaluation spanned 270 datasets across 12 imaging modalities. During the training stage, we used 3.62 million images with 16.15 million annotations drawn from 246 datasets after filtering and deduplication. We tested SegScale on 774,619 image-target pairs from 34 public subsets, 77 internal subsets and 24 external datasets. Our results suggest that larger models and more training data improve segmentation performance. We improved mask overlap through reinforcement learning and visualised how the model's attention shifted as it traced each boundary. SegScale demonstrated strong segmentation performance across all three benchmarks. By framing segmentation as next-token prediction, SegScale offers a simple and effective way to make segmentation a native capability of vision-language models, enabling it to benefit directly from advances in training, post-training and inference within the rapidly evolving large language model ecosystem.",
+    "authors": [
+      "Sicheng Yang",
+      "Hongqiu Wang",
+      "Haipeng Zhou",
+      "Fei Song",
+      "Jiashu Xu",
+      "Rui Tang"
+    ],
+    "published": "2026-12-23",
+    "categories": [],
+    "source": "HuggingFace",
+    "upvotes": 2,
+    "url": "https://arxiv.org/abs/2612.39464",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 2,
+    "tldr_zh": "针对医学图像分割任务专用化，提出将边界追踪转为自回归文本生成，取得跨模态泛化并验证规模效应。"
+  },
+  {
+    "id": "2612.39286",
+    "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+    "abstract": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment faces video-style failures caused by camera displacement, motion blur, transient defocus, and quality fluctuation. Static augmentation can diversify appearances, but it still treats each manual mask as an isolated supervision event. We propose MEPVA, a motion-cued pseudo-video augmentation framework that turns one static image-mask pair into a short mask-consistent episode with controlled inter-frame displacement and motion-coupled degradation. Because the dominant displacement is known from the generator, the model can be trained with an explicit mask-propagation objective rather than relying on noisy estimated flow or real video annotation. The learned model remains an ordinary single-frame segmenter at test time, adding no parameters, temporal memory, optical-flow module, or multi-frame inference cost. Trained only on Kvasir-SEG and evaluated zero-shot on external polyp benchmarks, MEPVA improves degraded-set Dice from 0.652 with AugMix to 0.725 under three-seed SegFormer-B0 experiments, with consistent gains across multiple backbones. Under data scarcity, MEPVA remains effective with only 12.5% of the training images, supporting the view that pseudo-video episodes amortize scarce static annotations into richer motion-structured supervision. Ablations show that episode generation is the main source of robustness, while correct displacement cues provide targeted benefit on video-derived evaluation and expose a trade-off between context invariance and temporal consistency in augmentation design. Code is available at https://github.com/ReaganWu/MEPVA",
+    "authors": [
+      "Zhuoyu Wu",
+      "Wenhui Ou",
+      "Qinchen Wu",
+      "Mingze Sun",
+      "Pei-Sze Tan",
+      "Wenqi Fang"
+    ],
+    "published": "2026-12-23",
+    "categories": [],
+    "source": "HuggingFace",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.39286",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对内镜息肉模型视频部署失效，提出MEPVA伪视频增强，取得零样本退化集Dice提升且不增推理成本。"
+  }
+]
