@@ -1,0 +1,327 @@
+[
+  {
+    "id": "2612.44131",
+    "title": "SurgMotion-V2: A Video-Native Paradigm for Hour-Scale Multimodal Surgical Video Understanding",
+    "abstract": "Surgical videos can span hours. Processing short clips or sparse frames can duplicate work, strain GPU memory, and separate live monitoring from post-operative review. We present SurgMotion-V2, a video-native paradigm for hour-scale multimodal surgical video understanding. Unified sequence and language modeling interleaves video frames and text in one causal stream with task-adaptive prediction slots for frame-by-frame recognition, live dialogue, and full-video review. Natural-language phase names and OSATS rubrics unify procedures and grading scales. SurgMotion-V2 trains on long recordings in continuous chunks and encodes each live frame once, reducing peak training activation memory by 93%-98% and eliminating over 98% of redundant clip re-encodings. Decoupled memory inspects local 2D anatomy without caching dense image patches in sequence memory, reducing 1-hour key-value memory by 89%-96% to support a 1-hour active context and unbounded multi-hour streaming. Evaluated against 27 baselines across 19 public benchmarks and 10 multi-center clinical cohorts spanning online phase, action-triplet, and bleeding recognition, streaming narration, streaming visual question answering (VQA), offline skill assessment, and offline VQA, SurgMotion-V2 ranks first on the primary metric in 28 of 29 evaluations. On public benchmarks, it raises workflow macro-F1 from 70.5% to 82.1%, triplet mAP from 30.0% to 37.3%, and skill macro-F1 from 55.7% to 69.6%, wins 63%-85% of streaming narration comparisons, and lifts the streaming VQA score from 20.0 to 75.4 and offline HeiCo-FOCUS VQA accuracy from 17.7% to 51.1%. The 10 clinical cohorts span 6 tertiary hospitals and an external laparoscopic registry. Without hospital labels, SurgMotion-V2 leads zero-shot external bleeding detection and multi-center workflow recognition. After fine-tuning, it ranks first on all 8 hospital workflow cohorts.",
+    "authors": [
+      "Jinlin Wu",
+      "Julien Quarez",
+      "Haotian Zheng",
+      "Rui Tang",
+      "Wei Pan",
+      "Jing Dai"
+    ],
+    "published": "2026-12-28",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.44131",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗",
+      "📚 综述 / Survey"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 7,
+    "tldr_zh": "针对小时级手术视频处理冗余与显存瓶颈，提出视频原生统一建模与解耦记忆，取得显著降存与多任务领先。"
+  },
+  {
+    "id": "2612.44412",
+    "title": "MedGlocal-Bench: Evaluating LLM Adaptation to Chinese and International Healthcare Standards Across Languages",
+    "abstract": "Healthcare standards vary across jurisdictions, and the same clinical case may warrant different decisions depending on where care is delivered. This poses a challenge for large language models (LLMs) serving users across regions, particularly when the language of a medical query does not reflect the patient's place of care. We introduce MedGlocal-Bench, a Chinese-English benchmark for global-local adaptation in medical AI. Developed in collaboration with eight practicing physicians from Grade A tertiary hospitals, it comprises 983 scenarios across seven healthcare domains. Our Clause-Aligned Paired Evaluation (CAPE) framework aligns guideline clauses supporting different decisions for the same case. By independently varying the place of care and query language without naming a guideline, CAPE pairs responses to assess adaptation to regional standards and cross-lingual consistency. Our experiments revealed a mean adaptation score of only 48% across 13 models, alongside consistently lower adherence to Chinese standards. Asking in Chinese shifted models' default preferences toward Chinese standards but rarely improved adherence to them significantly.",
+    "authors": [
+      "Gaoyang Zhang",
+      "Xue Jiang",
+      "Song Liu",
+      "Xurui Li",
+      "Qing He",
+      "Shuai Zhen"
+    ],
+    "published": "2026-12-28",
+    "categories": [
+      "cs.CL"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.44412",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 7,
+    "tldr_zh": "针对LLM跨区医疗标准适配不足，提出新基准与CAPE框架，取得13模型平均适配仅48%、中文查询少提升中国标准遵循的结果"
+  },
+  {
+    "id": "2612.43663",
+    "title": "Who Plays the Patient? Benchmarking LLMs for Patient Simulation",
+    "abstract": "Patient simulators are important for benchmarking and safety evaluation of conversational AI. GPT-4o has shown promise in this role, but its scheduled retirement means that we need alternatives which balance patient realism against cost. Our reference comprises 55 voice conversations between adults seeking support and Amanda, a GPT-4o chatbot. We compare 22 model configurations from Google, Anthropic and OpenAI playing the patient in 88 scenarios, with GPT-4o following an equivalent therapist prompt. Because the human studies excluded participants who screened positive for active risk, we selected scenarios without assigned active risk. We compare language at two levels, using 802 individual human replies and the participants' words across all 55 conversations. We ask both how closely simulated replies resemble human examples and how well each model reproduces the range of human language. Claude Opus 4.6 ranks first at 1.85-1.97 times GPT-4o's patient cost per conversation. Claude Sonnet 5 ranks second and leads within our 1.5-times cost limit (0.87-0.92 times GPT-4o's cost). GPT-5.4 ranks third at a similar cost to GPT-4o (1.00-1.08 times), and GPT-6.1 Terra ranks fourth at about a quarter of the cost (0.23-0.25 times). GPT-4o itself produces the closest matches to individual human replies. Whether the same models can reproduce patient behaviour in high-risk conversations remains an open question.",
+    "authors": [
+      "Matthew J. Vowels",
+      "Apoorv Jha",
+      "Shivali Sharma",
+      "Laura M. Vowels"
+    ],
+    "published": "2026-12-27",
+    "categories": [
+      "cs.CL",
+      "cs.HC"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.43663",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 7,
+    "tldr_zh": ""
+  },
+  {
+    "id": "2612.43744",
+    "title": "Healing Without Forgetting: Uncovering and Mitigating Catastrophic Forgetting in Multilingual and Low Resource Medical Language Models",
+    "abstract": "Multiple-choice question answering (MCQA) dominates the evaluation of medical Large Language Models (LLMs), yet general-purpose and medically adapted models often score similarly, and medical adaptation risks catastrophic forgetting, degrading instruction following and multilingual abilities. We introduce Med2DBench, a two-dimensional evaluation framework. Its first dimension, Adversarial MCQA, evaluates each dataset under a relaxed reference setting and three adversarial settings requiring strict answer formats. Its second dimension is a Medical Arena, where models generate the hidden correct answer and are ranked through pairwise battles judged by string similarity and scored with Elo. We also propose two metrics, the instruction-following gap (IFgap) and Catastrophic Forgetting Degradation (CFD), which quantify the accuracy lost under format requirements. Our results show that relaxed MCQA accuracy hides large differences between models, and that continued pretraining with general instructions and model merging preserves instruction following capabilities. Following this principle, we develop a Qwen-3.5-based family of multilingual medical LLMs comprising 4B- and 27B-parameter variants. These models establish a new state of the art across medical Basque, English, Spanish, and Chinese, while preserving strong instruction-following capabilities and outperforming larger models.",
+    "authors": [
+      "Adrián Sánchez-Freire",
+      "Mikel Idoyaga",
+      "Maitane Urruela",
+      "Ane G. Domingo-Aldama",
+      "Iker De la Iglesia",
+      "Ander Barrena"
+    ],
+    "published": "2026-12-27",
+    "categories": [
+      "cs.CL"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.43744",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 6,
+    "tldr_zh": "针对医疗模型适配易遗忘指令与多语能力，提出二维评测、指令持续预训练及模型合并，获四语医疗新最优并保持指令遵循。"
+  },
+  {
+    "id": "2612.43870",
+    "title": "MedMAP: A Medically Grounded Multi-Modal Benchmark for Modality-Asymmetric Privacy",
+    "abstract": "Multi-modal data is increasingly used in high-stakes domains such as healthcare, where different modalities often exhibit unequal privacy sensitivity. For example, clinical text reports or patient attributes may require stronger privacy protection than imaging data, while also containing highly informative signals for downstream prediction tasks. We study this setting of modality-asymmetric privacy, where only a subset of modalities is endowed with strong differential privacy (DP) guarantees. We introduce MedMAP, a medically grounded benchmark for modality-asymmetric privacy comprising multi-modal healthcare datasets (MIMIC-CXR, ABIDE, and PAD-UFES-20) spanning diverse modalities, prediction tasks, and subpopulations. MedMAP standardizes protected modalities, privacy units, baselines, and evaluation protocols, enabling reproducible evaluation of privacy-utility tradeoffs in this setting. We find that the added utility of the protected modality varies substantially, yielding large gains for ABIDE and PAD, but modest gains for MIMIC. Under formal privacy protection, how much of this additional utility is retained depends strongly on the task and privacy budget. None of the mechanisms we tested are uniformly dominant, and aggregate privacy-utility trends need not hold across heterogeneous subpopulations. These results show that conclusions about modality-specific privacy depend materially on the task, the predictive value of the protected modality, privacy budget, and subpopulations, motivating standardized evaluation across these conditions.",
+    "authors": [
+      "Kaushik Ningappa Doddamani",
+      "Karthick Krishna Mahendran",
+      "Janardhan Kulkarni",
+      "Abhradeep Guha Thakurta",
+      "Saurav Prakash",
+      "Krishna Pillutla"
+    ],
+    "published": "2026-12-27",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.43870",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 4,
+    "tldr_zh": "针对医疗多模态中仅部分模态受强隐私保护的不对称隐私问题，提出MedMAP基准，揭示隐私-效用权衡随任务、预算和子群体变化。"
+  },
+  {
+    "id": "2612.44471",
+    "title": "LeGend: Towards 3D Lesion Grounding in Multimodal Large Language Models",
+    "abstract": "Answer correctness and description-driven localization do not establish whether medical multimodal large language models (MLLMs) can discover all required lesions and support their judgments with complete 3D evidence. We introduce LeGend-Bench to close this evaluation gap through complete organ-scoped lesion discovery and joint assessment of judgments and their spatial evidence. Shared lesion-instance annotations connect discovery, referring localization, report linking, and verification across 13,643 organ-scoped CT records and 38,047 question-answer pairs spanning nine anatomical categories. We develop LeGend-3D for direct, query-conditioned prediction of 3D lesion sets through supervised fine-tuning (SFT), and introduce Set-GRPO, a GRPO-based method that optimizes localization and target coverage using one-to-one 3D matching and set-size-normalized overlap rewards. SFT raises overall target mIoU across the three localization tasks from 0.41% to 33.83%. LeGend-3D substantially outperforms the evaluated generalist and medical MLLMs and surpasses the fully supervised nnDetection baseline in overall localization and complete-set recovery on the shared discovery cohort. Set-GRPO further outperforms the compared post-training strategies in small-target recall and multi-target recovery on the evaluated discovery subset. LeGend-Bench reveals a pronounced judgment-evidence gap: despite 98.19% verdict accuracy on Supported verification queries, LeGend-3D achieves only 43.26% joint verdict-grounding success. Cross-query analysis additionally exposes predictions that localize real but unrequested lesions, demonstrating the importance of evaluating query-specific target selection alongside localization accuracy.",
+    "authors": [
+      "Wenzhuo Xu",
+      "Yan-Jie Zhou",
+      "Tianyi Liu",
+      "Jing Xu",
+      "Heng Guo",
+      "Yujian Hu"
+    ],
+    "published": "2026-12-28",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.44471",
+    "tags": [
+      "🖼️ 多模态医疗"
+    ],
+    "primary_tag": "🖼️ 多模态医疗",
+    "medical_score": 2,
+    "tldr_zh": "针对医学MLLM缺乏完整3D病灶发现与证据验证评估，提出基准与3D定位训练法，提升定位覆盖并揭示判断证据差距。"
+  },
+  {
+    "id": "2612.43871",
+    "title": "A Physiology-Aware Hierarchical Foundation Model for Long-Context Waveform Representation Learning",
+    "abstract": "Photoplethysmography (PPG) contains information at multiple timescales, from morphology within a cardiac cycle to changes across beats, minutes, and hours. Most existing PPG foundation models, however, divide signals into fixed-length patches and encode short windows of seconds to minutes independently. Consequently, their representation units may cut across meaningful cardiac structures, and their encoders cannot carry information from one window to the next. We introduce Physio-HNet, a causal hierarchical encoder that addresses both limitations and extends the context of PPG representation learning from seconds to hours. Waveform landmarks and cardiac-cycle structure guide variable-length sub-beat and beat-level chunking, replacing fixed-length patches with physiologically informed units. Hierarchical compression yields one embedding per cardiac cycle, and recurrent state carries these embeddings through hours of recording. Following self-supervised pretraining, continued pretraining uses routinely measured vital signs to supervise the representation at successive measurement times along each recording. We then discard the layers and heads added for this stage and evaluate the frozen encoder on two external clinical cohorts. With 1.2 million parameters, the self-supervised encoder achieves performance comparable to AnyPPG, the strongest existing PPG foundation model, and better than the others, including in forecasting intraoperative hypotension. Continued pretraining further improves blood-pressure estimation across two cohorts and two probing protocols, and the encoder remains level with or above AnyPPG when AnyPPG receives the same continued pretraining. With these layers and heads kept, increasing available context to two hours improves estimation for most targets. Cardiac-cycle chunking improves several clinical estimates over fixed-stride chunking.",
+    "authors": [
+      "Minxiao Wang",
+      "Xiaoda Wang",
+      "Zhaoliang Chen",
+      "Md Sanzid Bin Hossain",
+      "Saurabh Kataria",
+      "Xintong Li"
+    ],
+    "published": "2026-12-27",
+    "categories": [
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.43871",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 2,
+    "tldr_zh": "针对PPG固定短窗割裂心搏且难跨时程，提出生理感知层级因果编码与继续预训练，取得血压估计提升并达AnyPPG水平。"
+  },
+  {
+    "id": "2612.43363",
+    "title": "Human-Centered Reinforcement Learning",
+    "abstract": "Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL) offers a natural and powerful framework for training such agents through experience, but key barriers to deployment and adoption remain. First, a capable RL agent can behave in ways that violate human expectations, so developing agents that exhibit intuitive behavior is often a prerequisite for human-AI coordination and trust. Second, most RL agents make decisions using deep neural networks, which are challenging for people to understand, even as the ability to explain and audit AI decisions is becoming a formal requirement. Third, designers often rely on simple proxy reward functions; if these are mis- or under-specified, agents can behave in ways that are misaligned with what people actually want. This dissertation advances a human-centered approach to RL to build and investigate AI agents that are interpretable, intuitive, and aligned. Toward intuitive behavior, we design the first RL agent to pass a navigation Turing test and investigate why people perceive its behavior as human-like. Toward interpretability, we develop algorithms for two new dimensions of interpretability in RL: maintaining transparency in multi-agent decision-making and reducing the reliance on human annotations. We contribute a new alignment framing (decision-making) and introduce an algorithm that learns policies whose decision-making aligns with human preferences. Toward behavioral alignment, we contribute a benchmark and datasets for training and evaluating agents on fuzzy, underspecified tasks.",
+    "authors": [
+      "Stephanie Milani"
+    ],
+    "published": "2026-12-27",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.HC"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.43363",
+    "tags": [
+      "📊 评测 / Benchmark",
+      "🤖 Agent"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对强化学习智能体不直观、难解释、易错配，提出人本强化学习算法与基准，提升可解释性、直觉行为和人类偏好对齐。"
+  },
+  {
+    "id": "2612.44381",
+    "title": "Localized Conformal Risk Control",
+    "abstract": "Conformal risk control is a distribution-free framework for calibrating prediction sets with finite-sample control of expected loss. However, standard methods use a global threshold and may not adapt to heterogeneity in the covariates. We propose localized conformal risk control (LCRC), which uses a pairwise localizer to estimate conditional risk from covariate-proximate observations. To control the unobserved test loss, we develop two complementary procedures. The candidate-completed construction evaluates a loss curve for each candidate response, which necessitates traversal of the response space. To avoid this burden, we also develop a candidate-free two-envelope rule: a lower loss envelope certifies a common local-risk tolerance, whereas an upper envelope supplies a deployment threshold. Together, these procedures extend Guan's localized conformal prediction from zero-one miscoverage to general bounded monotone losses. Using center-symmetrized localization, both procedures retain finite-sample marginal validity, and under regularity conditions, yield prediction sets whose conditional risk converges to the target level $α$. On disease-causing gene prioritization and protein-family retrieval, domain-specific localizers yield substantially smaller prediction sets than benchmark methods while achieving the target risk.",
+    "authors": [
+      "Jeongwoo Son",
+      "Haeun Moon"
+    ],
+    "published": "2026-12-28",
+    "categories": [
+      "stat.ME"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.44381",
+    "tags": [
+      "📊 评测 / Benchmark"
+    ],
+    "primary_tag": "📊 评测 / Benchmark",
+    "medical_score": 1,
+    "tldr_zh": "针对保形风险控制全局阈值不适应协变量异质性，提出LCRC局部化方法，取得边际有效且达目标风险的更小预测集。"
+  },
+  {
+    "id": "2612.44242",
+    "title": "Behavior-Aware Explainable AI for IoMT Intrusion Detection Under Cross-Attack-Family and Cross-Dataset Shift",
+    "abstract": "The reported effectiveness of Internet of Medical Things (IoMT) intrusion detectors can depend substantially on the composition of unseen attack families. We investigated this dependence using the WiFi/MQTT partitions of CICIoMT2024 (7,160,831 training and 1,614,182 test records before sampling). On a balanced internal test set of 75,214 records, XGBoost achieved an F1-score of 0.9993. Reducing the input from 45 to 20 features yielded an F1-score of 0.9992 and retained eight of the ten highest-ranked features by mean absolute SHAP value. A separate detector trained on benign traffic and two denial-of-service families detected 17,910 of 27,676 reconnaissance records but missed all 1,744 ARP spoofing and 1,747 malformed MQTT records. Pooled recall was 57.46%, compared with 21.57% when each unseen family received equal weight. In an exploratory transfer test using ten approximately matched features, a CICIoMT2024 model flagged 14,271 of 14,272 benign records in WUSTL-EHMS (n = 16,318). These results illustrate why evaluation should report family-specific detection and false alarms alongside aggregate scores and document how each dataset measures traffic.",
+    "authors": [
+      "Sumit Barua"
+    ],
+    "published": "2026-12-28",
+    "categories": [
+      "cs.CR",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.44242",
+    "tags": [
+      "🩺 医疗 LLM"
+    ],
+    "primary_tag": "🩺 医疗 LLM",
+    "medical_score": 1,
+    "tldr_zh": "针对IoMT入侵检测跨攻击族与跨数据集泛化不足，提出行为感知可解释评测，揭示族级漏检误报并强调细粒度评估。"
+  },
+  {
+    "id": "2612.43661",
+    "title": "From Favor to Influence: Reciprocity in LLM Decision-Making",
+    "abstract": "Large Language Models (LLMs) are increasingly used in extended interactions and multiagent settings, where they exchange information, provide advice, and jointly make decisions. This raises the possibility that prior interaction history may bias later choices. We study reciprocity in LLMs, whether an agent preferentially favors an actor who previously provided an unrelated benefit. Across twelve models, we replicate a classic reciprocity paradigm from social science, with 8/12 models showing significant benefactor bias. We also investigate multi-agent settings and observe that benefited agent advice reduces correction by 14.3 pp and increases harmful switching by 8.2 pp on average among initially neutral agents. Finally, we measure the downstream impacts of reciprocity in consequential tasks such as safety, healthcare, and hiring settings, showing that it can steer decisions in both beneficial and harmful directions. We also open-source our code and website for future research.",
+    "authors": [
+      "Angana Borah",
+      "Edward Ajayi",
+      "Rada Mihalcea"
+    ],
+    "published": "2026-12-27",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.43661",
+    "tags": [
+      "🤖 Agent"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 1,
+    "tldr_zh": "针对大模型长交互中互惠可能偏置决策，提出跨模型与多智能体实验，取得显著施惠者偏好及安全、医疗等下游影响证据。"
+  },
+  {
+    "id": "2612.43451",
+    "title": "Editable XRL: Toward Bidirectional Human-Agent Alignment of Rational Decision-Making with Markov Tree Explanations",
+    "abstract": "Explainable AI (XAI) aids understanding of AI, yet current methods target discriminative tasks (e.g., recognition) and are misaligned with agentic systems that perform rational decision-making. Inspired by operations research, we adopt an aligned Markov decision tree representation. Instead of splitting by features, it branches a decision over actions, examining their consequent values based on probabilities across states. A formative study validated this alignment and identified needs for user control. Thus, we developed CoChoice to enable users to Read Markov tree explanations from an agentic model, Revise probabilities and values to align the agent via supervised behavioral cloning, and Reinforce the agent's action policy toward joint performance and human alignment. Summative evaluation showed CoChoice improved user understanding and alignment over manually editable and read-only XRL baselines. Stakeholder interviews highlighted useful opportunities across transportation, medicine, and cognitive modeling domains. This work establishes Editable XRL as a paradigm for bidirectional human-aligned agentic AI.",
+    "authors": [
+      "Haoyang Chen",
+      "Thanh Vinh Vo",
+      "Tze Yun Leong",
+      "Brian Y Lim"
+    ],
+    "published": "2026-12-27",
+    "categories": [
+      "cs.HC",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.43451",
+    "tags": [
+      "🤖 Agent"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 1,
+    "tldr_zh": "针对智能体决策解释与人类对齐不足，提出可编辑马尔可夫树解释和人机协同修订方法，取得用户理解与对齐提升，具医疗等应用意义。"
+  },
+  {
+    "id": "2612.43443",
+    "title": "MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?",
+    "abstract": "A discovery team may need to nominate the right molecules, predict their properties within tolerance and preserve their ranking in a new experimental setting. MolDiscoveryBench asks how often language-model agents meet such requirements together. Each of its 100 tasks reconstructs a decision from a published campaign in one of six R&D areas. The agent receives the evidence available at that point. A verifier checks its submission against measurements held in reserve and awards credit only when every criterion holds. We evaluate ten systems. Among the nine run under a common protocol, the strongest passed 31 of 100 tasks. The systems differed in how often they finished within budget and in which tasks they passed. On the 23 tasks where we could compare numerical predictions with held-back measurements, stronger rankings generally accompanied success within a task. Yet only 11 of 44 attempts with rank correlation of at least 0.90 passed. Even when the ordering was accurate, predicted values often fell outside tolerance. Reporting completion, selection and prediction separately reveals what a scientific team could use from an otherwise unsuccessful attempt.",
+    "authors": [
+      "Robert Wang",
+      "Hejia Geng"
+    ],
+    "published": "2026-12-27",
+    "categories": [
+      "cs.AI"
+    ],
+    "source": "arXiv",
+    "upvotes": 0,
+    "url": "https://arxiv.org/abs/2612.43443",
+    "tags": [
+      "🤖 Agent"
+    ],
+    "primary_tag": "🤖 Agent",
+    "medical_score": 1,
+    "tldr_zh": "针对AI从真实实验数据做药物发现决策，提出多标准验证基准，取得最佳通过率31/100，显示多标准难满足。"
+  }
+]
